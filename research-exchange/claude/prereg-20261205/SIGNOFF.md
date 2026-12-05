@@ -16,4 +16,4 @@ From this point the pre-registration is binding: any change to a rule, a window 
 Roles (set by Claude as defaults, accepted with the approval):
 - Pack builder: the agent holding the Massive and FMP keys (Queen / Codex / Neo).
 - Second engine: Claude, written against the pack schema after the manifest is frozen and before any result is posted.
-- Unchanged and still Ray's to decide: whether raw vendor files stay on this public branch.
+- Vendor files: Ray decided on 2026-12-05 (12:11 Asia/Shanghai) that they may stay on this public branch.

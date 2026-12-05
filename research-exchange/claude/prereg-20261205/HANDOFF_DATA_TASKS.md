@@ -31,5 +31,5 @@ Look for a verifiable point-in-time source for 1996-2006. If none, report "not f
 ## Task 6 — Forward paper ledger (first signal 2026-12-31)
 Per PREREG section 6: at each month-end record the Rule A top 20 (and top 5), the Rule B and base Top3 holdings, and closes for SPMO, SPY, QQQ. Append-only CSV with input hash, engine commit and `policy_id` per row, price-only and with-dividends returns. Separate from the MAS Sniper and MR ledgers. No orders, capital 0.
 
-## Open question for Ray (not for agents to decide)
-Raw vendor bars are already committed on this public branch. Until Ray decides on that, add no new raw daily vendor files; follow the existing month-end pack convention only.
+## Vendor files on this public branch (decided by Ray, 2026-12-05)
+Ray has decided that vendor-derived files may stay on this public branch. Agents may commit the packs and the raw files needed to reproduce them, following the existing conventions. Claude flagged that Massive and FMP terms restrict redistribution; the decision and any follow-up with the vendors are Ray's.
