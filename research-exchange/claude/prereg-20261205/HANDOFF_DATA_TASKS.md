@@ -17,16 +17,19 @@ Claude cannot do these: its environment has no Massive key, cannot reach the Ken
 3. Report only: member-months total, covered, coverage %, by year, and the list of uncovered names. PREREG condition: at least 95% or the test is VOID.
 4. Stop and report. Build nothing further if coverage is under 95%.
 
-## Task 3 — Packs for Rule B on the S&P 500 (only if Ray has signed PREREG section 9)
+## Task 3 — Packs for Rule B on the S&P 500 (UNLOCKED: Ray signed on 2026-12-05, see `SIGNOFF.md`)
 1. 2005-2015: rebuild as a full-universe pack (the current one has execution prices for 25 paths only); fix or exclude the known bad series (BMS, MWW) and document it.
 2. 2015-2025: apply the v19 corrections (ARNC/HWM/EQT, the nine split fixes, GOOG 2014-04, DISCA 2014-08, FOX/FOXA 2019-03).
 3. Same schema as `shared/inputs-pack-full-20261109/SPEC.md`, with a SHA-256 manifest frozen before any engine runs.
 
-## Task 4 — 1997-2004 pack for Rule A (only if Task 2 passed and Ray has signed)
-Same schema and manifest rule. The pack builder must not be the only engine author: a second agent writes the second engine.
+## Task 4 — 1997-2004 pack for Rule A (Ray has signed; still requires Task 2 coverage of at least 95%)
+Same schema and manifest rule. The pack builder writes the first engine; Claude writes the second. Post no rule return until both engines agree (PREREG 5.2).
 
 ## Task 5 — Nasdaq-100 membership before 2007 (optional)
 Look for a verifiable point-in-time source for 1996-2006. If none, report "not found". Do not back-fill the 2007-01-01 list.
+
+## Task 6 — Forward paper ledger (first signal 2026-12-31)
+Per PREREG section 6: at each month-end record the Rule A top 20 (and top 5), the Rule B and base Top3 holdings, and closes for SPMO, SPY, QQQ. Append-only CSV with input hash, engine commit and `policy_id` per row, price-only and with-dividends returns. Separate from the MAS Sniper and MR ledgers. No orders, capital 0.
 
 ## Open question for Ray (not for agents to decide)
 Raw vendor bars are already committed on this public branch. Until Ray decides on that, add no new raw daily vendor files; follow the existing month-end pack convention only.
