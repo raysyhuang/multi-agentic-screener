@@ -1,0 +1,163 @@
+{
+  "integrity": {
+    "matched": 10,
+    "total": 10,
+    "signed_hashes_match": true
+  },
+  "deciles": {
+    "2005-2015": {
+      "ranked_min": 456,
+      "ranked_max": 485,
+      "top_decile": {
+        "CAGR": 0.05620761643575234,
+        "missing_member_months": 43,
+        "minus100_stress_CAGR": -0.03883177531991422,
+        "drop_missing_diagnostic_CAGR": 0.05516680643516669
+      },
+      "bottom_decile": {
+        "CAGR": 0.04010593471469126,
+        "missing_member_months": 60,
+        "minus100_stress_CAGR": -0.09279608994897126,
+        "drop_missing_diagnostic_CAGR": 0.03526129590629501
+      },
+      "universe": {
+        "CAGR": 0.07917587254221847,
+        "missing_member_months": 230,
+        "minus100_stress_CAGR": 0.027434354395880156,
+        "drop_missing_diagnostic_CAGR": 0.07898347077320822
+      },
+      "spread": {
+        "months": 120,
+        "mean_annual": -0.00902258680818395,
+        "t_iid": -0.1099176405964548
+      }
+    },
+    "2015-2025": {
+      "ranked_min": 465,
+      "ranked_max": 485,
+      "top_decile": {
+        "CAGR": 0.09998280292791617,
+        "missing_member_months": 31,
+        "minus100_stress_CAGR": 0.029286617224713263,
+        "drop_missing_diagnostic_CAGR": 0.09996414548934651
+      },
+      "bottom_decile": {
+        "CAGR": 0.04480292259296115,
+        "missing_member_months": 17,
+        "minus100_stress_CAGR": 0.0081039913423262,
+        "drop_missing_diagnostic_CAGR": 0.045315656139806704
+      },
+      "universe": {
+        "CAGR": 0.08222627123316362,
+        "missing_member_months": 132,
+        "minus100_stress_CAGR": 0.0528755011440154,
+        "drop_missing_diagnostic_CAGR": 0.08243355391448337
+      },
+      "spread": {
+        "months": 120,
+        "mean_annual": 0.02306859309718041,
+        "t_iid": 0.3323540002899267
+      }
+    }
+  },
+  "EW_H12": {
+    "2005-2015": {
+      "CAGR": 0.07407809113190789,
+      "cost_bp_per_side": 25,
+      "holding_months": 120
+    },
+    "2015-2025": {
+      "CAGR": 0.08079809815937256,
+      "cost_bp_per_side": 25,
+      "holding_months": 120
+    }
+  },
+  "exclude_known_bad_names_2005_2015": {
+    "top_decile": 0.05680261908762274,
+    "bottom_decile": 0.03845784146732467,
+    "universe": 0.07948931399069137
+  },
+  "decile_comparison": {
+    "months": 240,
+    "max_abs_monthly_return_difference": 5.551115123125783e-17
+  },
+  "NDX_EW_monthly_no_costs": {
+    "2006-12-29..2014-12-31": {
+      "CAGR": 0.0996046028725226,
+      "months": 96,
+      "missing_next_member_months": 7
+    },
+    "2014-12-31..2024-12-31": {
+      "CAGR": 0.11412400647017518,
+      "months": 120,
+      "missing_next_member_months": 11
+    }
+  },
+  "power_iid": {
+    "active_mean_annual": 0.047161591276817155,
+    "t_over_10_years": 1.5598863623826877,
+    "annual_tracking_error": 0.09560827641628084,
+    "SE_24_months": 0.06760526059151004,
+    "years_for_expected_t_2": 16.43894978917702,
+    "method": "IID monthly assumption; reconstructed from rounded-independent CSV statistics, not raw monthly active series; expected t=2 is not 80% statistical power"
+  },
+  "ETF_arithmetic_only_not_vendor_verified": [
+    {
+      "ticker": "RSP",
+      "start_price": 39.04,
+      "end_price": 80.05,
+      "years": 10,
+      "CAGR": 0.07444738376401294
+    },
+    {
+      "ticker": "RSP",
+      "start_price": 80.05,
+      "end_price": 175.23,
+      "years": 10,
+      "CAGR": 0.081495489415508
+    },
+    {
+      "ticker": "QQEW",
+      "start_price": 20.15,
+      "end_price": 42.83,
+      "years": 8,
+      "CAGR": 0.09883915936444754
+    },
+    {
+      "ticker": "QQEW",
+      "start_price": 42.83,
+      "end_price": 124.96,
+      "years": 10,
+      "CAGR": 0.11301827244128138
+    }
+  ],
+  "fee_sensitivity_not_historical_reconstruction": [
+    {
+      "ticker": "RSP",
+      "constant_current_fee": 0.002,
+      "ETF_fee_added_CAGR": 0.07659842885962154,
+      "pack_minus_fee_added_ETF_pp": -0.25203377277136507
+    },
+    {
+      "ticker": "RSP",
+      "constant_current_fee": 0.002,
+      "ETF_fee_added_CAGR": 0.08366064482803326,
+      "pack_minus_fee_added_ETF_pp": -0.2862546668660704
+    },
+    {
+      "ticker": "QQEW",
+      "constant_current_fee": 0.0055,
+      "ETF_fee_added_CAGR": 0.10489942519507389,
+      "pack_minus_fee_added_ETF_pp": -0.5294822322551296
+    },
+    {
+      "ticker": "QQEW",
+      "constant_current_fee": 0.0055,
+      "ETF_fee_added_CAGR": 0.11915673824663164,
+      "pack_minus_fee_added_ETF_pp": -0.5032731776456467
+    }
+  ],
+  "French": {
+    "blocked": "official ZIP unavailable: shell DNS restriction; no French data substituted"
+  }
+}
