@@ -9,6 +9,8 @@ Every "return" below is simulated noise. Nothing here is evidence for or against
 Round-2 review of draft v1.1 (ChatGPT, relayed by Ray in chat on 2026-12-21; the review text is not in the repo):
 run the precision simulation before approval on synthetic outcomes, resolve the event-weighted versus episode-weighted inference discrepancy, evaluate small-cluster interval coverage, and leave the trading rules and the unseen next-open outcomes alone.
 
+Round-3 review of draft v1.2 (ChatGPT, relayed by Ray on 2026-12-21): the interval was found by bisection, which assumes the accepted values form one unbroken stretch and that the search starts from a rejected value. Check both. See "Interval safeguards" below.
+
 ## Short answer
 
 1. **v1.1's interval method should be replaced.** Its primary interval, the whole-episode percentile bootstrap, covered the truth 87.7 to 93.0% of the time instead of 95%. The t check on episode means kept the false-PASS rate down by vetoing it, but that check tests a different quantity (the average episode, not the average trade), and in the base scenario the pair cost 4 to 15 points of power.
@@ -17,6 +19,7 @@ run the precision simulation before approval on synthetic outcomes, resolve the 
 4. **At the formal read the test sees large edges only.** With 10 episodes and 450 entries, a true edge of +1% per trade PASSes in 30.5% of cohorts (20.8% under a harsher assumption) and +2% in 79.1% (60.0%). The reported 95% interval is about +/-1.4% (+/-1.8%).
 5. **A second look pays only if the test runs to 20 episodes,** which took 10.0 to 14.3 years in the ten start years where the record is long enough.
 6. **Claim 2 (return over QQQ) could not be calibrated** without opening outcomes. Under an assumed noise level it PASSes about half as often as claim 1 at edges of 1 to 2%.
+7. **The interval needs a scan before the bisection (round 3).** At the expected shape the accepted values broke into separate stretches in 41 of 18,000 synthetic cohorts and the verdict changed in 3. With badly unbalanced episodes it happened in more than half. The final draft scans first, reports the hull and reads the verdict from it.
 
 ## Inputs
 
@@ -148,6 +151,28 @@ The wild bootstrap leans on episode-level sums being symmetric around the mean. 
 | 20 | 900 | left-skewed | 3.9% / 1.3% | 5.1% / 1.7% | 3.5% / 1.4% |
 
 The total two-sided error stays near 5%, split unevenly: about 1.5% on one side and 3.7 to 4.0% on the other. Skew toward large gains makes a false PASS less likely and a false FAIL more likely; skew toward large losses does the reverse.
+Stated plainly: with left-skewed noise the false-PASS rate was 3.8 to 3.9%, above the nominal 2.5%. This limit is carried into the final draft.
+
+### Interval safeguards (added after the round-3 review)
+
+`wcr_scan.c` evaluates the wild-bootstrap p-value at 801 values around the estimate (the mean plus k x 0.1 CR1 standard errors, k = -400 to 400) for each synthetic cohort, then refines the two outer ends by bisection. `inversion_check.py` builds the cohorts: 3,000 per cell, base and stress scenarios, true edge 0 and +1%, normal and left-skewed noise.
+
+| Episodes | Entries | Shape | Cohorts | No rejection 40 standard errors out | Accepted values not one unbroken run | Verdict changed by reading it from the interval |
+|---|---|---|---|---|---|---|
+| 10 | 450 | historical sizes | 18,000 | 0 (0.00%) | 41 (0.23%) | 3 (0.02%) |
+| 10 | 450 | one episode holds 60% | 18,000 | 0 (0.00%) | 0 (0.00%) | 0 (0.00%) |
+| 10 | 450 | one episode holds 80%, three hold one entry each | 18,000 | 0 (0.00%) | 10510 (58.39%) | 339 (1.88%) |
+| 6 | 150 | historical sizes | 18,000 | 126 (0.70%) | 2298 (12.77%) | 129 (0.72%) |
+| 6 | 150 | one episode holds 60% | 18,000 | 0 (0.00%) | 0 (0.00%) | 0 (0.00%) |
+| 6 | 150 | one episode holds 80%, three hold one entry each | 18,000 | 11316 (62.87%) | 15170 (84.28%) | 511 (2.84%) |
+
+- At the expected shape (10 episodes, historical sizes) the scan always ended in rejection, the accepted values broke into separate stretches in 0.23% of cohorts, and reading the verdict from the interval instead of from p(0) changed it in 3 of 18,000.
+- Every one of the 982 changed verdicts, in all shapes, moved toward INCONCLUSIVE. The interval rule never passed or failed a cohort that p(0) did not.
+- With one episode holding 80% of the entries and three episodes holding one entry each, the accepted values were not one stretch in 58% of cohorts. Sign patterns that flip only the tiny episodes barely move the statistic, so they keep counting as "at least as extreme".
+- With six episodes, below the floor of ten, the accepted values can run past 40 standard errors, so a fixed search range is not safe either.
+- The power and coverage tables above read the verdict from p(0). At the expected shape the two readings differ by less than 0.1 point.
+
+Rule taken into the final draft: scan first; require rejection at both ends and widen the range if it is missing; report the hull of the accepted values; flag any break; read PASS and FAIL from the hull.
 
 ### One read against two looks
 
@@ -217,14 +242,18 @@ Counted from episode structure only. Start years share episodes, so the fourteen
 - `precision_sim.py`, `precision_results.json`, `precision_stdout.txt`: main grid. Seed 20261221. About 2 minutes.
 - `precision_sim2.py`, `precision_results2.json`, `precision2_stdout.txt`: stress and assumed scenarios, skew, looks, inverted-interval width. Seed 20261222. About 3 minutes.
 - `make_tables.py`: prints every table above from the result files.
-- `wcr_reference.py`: the test of draft v1.2 section 7 written from its text at entry level, checked against the simulation code (same p-value on 300 random cohorts). Random numbers only.
+- `wcr_reference.py`: the test and the scan-first interval of the final draft (v1.3 section 7), written from its text at entry level. Same p-value as the simulation code on 300 random cohorts; same interval ends and flags as `wcr_scan.c` on 24 cohorts. Random numbers only.
+- `wcr_scan.c`, `inversion_check.py`, `inversion_check.json`, `inversion_check_stdout.txt`: the interval-safeguard scan. Seed 20261223. About 1 minute.
 
 Rerun from the folder that holds this file:
 
 ```
 python3 precision_sim.py structure.json precision_results.json
 python3 precision_sim2.py structure.json precision_results.json ../results/verify_results.json precision_results2.json
-python3 make_tables.py precision_results.json precision_results2.json structure.json structure_feasibility.json
+gcc -O3 -march=native -o wcr_scan wcr_scan.c -lm
+python3 inversion_check.py structure.json precision_results.json ./wcr_scan inversion_check.json
+python3 make_tables.py precision_results.json precision_results2.json structure.json structure_feasibility.json inversion_check.json
+python3 wcr_reference.py
 ```
 
 `structure.py` needs the panel built by `../code/build_ndx.py` and a Cboe VIX file: `python3 structure.py u1_panel.npz vix-daily.csv structure.json`.

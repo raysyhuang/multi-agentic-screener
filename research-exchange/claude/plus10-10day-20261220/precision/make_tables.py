@@ -1,6 +1,6 @@
 """Prints the markdown tables used in precision/README.md from the result files, so no number is typed by hand."""
 import sys, json, pandas as pd, numpy as np
-MAIN, SUP, STRUCT, FEAS = sys.argv[1:5]
+MAIN, SUP, STRUCT, FEAS = sys.argv[1:5]; INV = sys.argv[5] if len(sys.argv) > 5 else None
 M = json.load(open(MAIN)); D = pd.DataFrame(M['rows']); S = json.load(open(SUP)); ST = json.load(open(STRUCT)); F = pd.DataFrame(json.load(open(FEAS)))
 p = lambda x, k=1: ('%%.%df' % k) % (100 * float(x))
 H = D[D.pattern == 'historical']
@@ -39,3 +39,8 @@ print('matched H per qualifying episode: min %d, quartiles %.0f / %.1f / %.0f, m
 print('ex-ante 10-session sigma of matched H entries: median %s%%, quartiles %s%% / %s%%' % (p(hm.s10.median()), p(hm.s10.quantile(.25)), p(hm.s10.quantile(.75))))
 print('entries per matched signal date: %.2f | matched H entries with 5 controls: %s%%' % (len(hm) / hm.date.nunique(), p((hm.n_controls == 5).mean(), 0)))
 print('published-table episode-effect SD: %s%%' % p(S['episode_sd_from_published_table'], 2))
+if INV:
+    D10 = pd.DataFrame(json.load(open(INV))['rows']); label = {'historical': 'historical sizes', 'concentrated': 'one episode holds 60%', 'extreme': 'one episode holds 80%, three hold one entry each'}
+    print('\n### T10 interval safeguards: scan of 801 values per cohort\n'); print('| Episodes | Entries | Shape | Cohorts | No rejection 40 standard errors out | Accepted values not one unbroken run | Verdict changed by reading it from the interval |'); print('|---|---|---|---|---|---|---|')
+    for (G, N, pat), g in D10.groupby(['G', 'N', 'pattern'], sort=False):
+        n = 3000 * len(g); print('| %d | %d | %s | %s | %d (%s%%) | %d (%s%%) | %d (%s%%) |' % (G, N, label[pat], format(n, ','), g.not_bracketed.sum(), p(g.not_bracketed.sum() / n, 2), g.disconnected.sum(), p(g.disconnected.sum() / n, 2), g.verdict_differs.sum(), p(g.verdict_differs.sum() / n, 2)))

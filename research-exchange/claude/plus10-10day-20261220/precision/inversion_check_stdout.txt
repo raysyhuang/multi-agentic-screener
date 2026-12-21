@@ -1,0 +1,39 @@
+ G    N pattern       scen    noise          edge | not bracketed | disconnected | verdict differs | PASS by p(0) | PASS by interval | widest half-width (CR1 SE)
+10  450 historical    base    normal        +0.0% |        0      |        4     |        0        |     2.33%    |       2.33%      |   15.7
+10  450 historical    base    left-skewed   +0.0% |        0      |       10     |        0        |     3.87%    |       3.87%      |   13.3
+10  450 historical    base    normal        +1.0% |        0      |        8     |        2        |    30.60%    |      30.53%      |   12.2
+10  450 historical    base    left-skewed   +1.0% |        0      |        8     |        1        |    34.53%    |      34.50%      |   13.0
+10  450 historical    stress  normal        +1.0% |        0      |        8     |        0        |    22.13%    |      22.13%      |   12.3
+10  450 historical    stress  left-skewed   +1.0% |        0      |        3     |        0        |    28.80%    |      28.80%      |   11.0
+10  450 concentrated  base    normal        +0.0% |        0      |        0     |        0        |     2.47%    |       2.47%      |    6.2
+10  450 concentrated  base    left-skewed   +0.0% |        0      |        0     |        0        |     3.70%    |       3.70%      |    5.9
+10  450 concentrated  base    normal        +1.0% |        0      |        0     |        0        |    30.77%    |      30.77%      |    6.0
+10  450 concentrated  base    left-skewed   +1.0% |        0      |        0     |        0        |    32.00%    |      32.00%      |    6.0
+10  450 concentrated  stress  normal        +1.0% |        0      |        0     |        0        |    21.07%    |      21.07%      |    6.0
+10  450 concentrated  stress  left-skewed   +1.0% |        0      |        0     |        0        |    26.77%    |      26.77%      |    5.9
+10  450 extreme       base    normal        +0.0% |        0      |     1778     |       47        |     2.70%    |       2.03%      |   15.9
+10  450 extreme       base    left-skewed   +0.0% |        0      |     1647     |       38        |     3.10%    |       2.23%      |   15.3
+10  450 extreme       base    normal        +1.0% |        0      |     1737     |       65        |    14.77%    |      12.60%      |   16.1
+10  450 extreme       base    left-skewed   +1.0% |        0      |     1696     |       67        |    16.47%    |      14.23%      |   15.1
+10  450 extreme       stress  normal        +1.0% |        0      |     1858     |       76        |    12.10%    |       9.73%      |   16.0
+10  450 extreme       stress  left-skewed   +1.0% |        0      |     1794     |       46        |    16.00%    |      14.47%      |   15.7
+ 6  150 historical    base    normal        +0.0% |       24      |      391     |       12        |     1.70%    |       1.50%      |   40.0
+ 6  150 historical    base    left-skewed   +0.0% |       21      |      372     |        8        |     1.63%    |       1.50%      |   40.0
+ 6  150 historical    base    normal        +1.0% |       25      |      393     |       26        |    11.13%    |      10.27%      |   40.0
+ 6  150 historical    base    left-skewed   +1.0% |       17      |      364     |       28        |    12.33%    |      11.43%      |   40.0
+ 6  150 historical    stress  normal        +1.0% |       19      |      382     |       18        |     8.17%    |       7.57%      |   40.0
+ 6  150 historical    stress  left-skewed   +1.0% |       20      |      396     |       37        |    11.37%    |      10.13%      |   40.0
+ 6  150 concentrated  base    normal        +0.0% |        0      |        0     |        0        |     1.57%    |       1.57%      |   10.3
+ 6  150 concentrated  base    left-skewed   +0.0% |        0      |        0     |        0        |     2.17%    |       2.17%      |   10.3
+ 6  150 concentrated  base    normal        +1.0% |        0      |        0     |        0        |     9.60%    |       9.60%      |   10.4
+ 6  150 concentrated  base    left-skewed   +1.0% |        0      |        0     |        0        |    11.23%    |      11.23%      |   10.3
+ 6  150 concentrated  stress  normal        +1.0% |        0      |        0     |        0        |     7.97%    |       7.97%      |   10.3
+ 6  150 concentrated  stress  left-skewed   +1.0% |        0      |        0     |        0        |    10.77%    |      10.77%      |   10.4
+ 6  150 extreme       base    normal        +0.0% |     1874      |     2533     |       74        |     1.00%    |       0.17%      |   40.0
+ 6  150 extreme       base    left-skewed   +0.0% |     1876      |     2572     |       80        |     2.10%    |       0.57%      |   40.0
+ 6  150 extreme       base    normal        +1.0% |     1855      |     2507     |      103        |     4.47%    |       1.40%      |   40.0
+ 6  150 extreme       base    left-skewed   +1.0% |     1902      |     2559     |      100        |     5.43%    |       2.37%      |   40.0
+ 6  150 extreme       stress  normal        +1.0% |     1898      |     2475     |       77        |     4.77%    |       2.70%      |   40.0
+ 6  150 extreme       stress  left-skewed   +1.0% |     1911      |     2524     |       77        |     5.40%    |       3.07%      |   40.0
+
+cohorts scanned: 108000 | not bracketed at 40 standard errors: 11442 | disconnected acceptance set: 28019 | verdict by interval differs from verdict by p(0): 982 | widest half-width seen: 40.0 CR1 standard errors
