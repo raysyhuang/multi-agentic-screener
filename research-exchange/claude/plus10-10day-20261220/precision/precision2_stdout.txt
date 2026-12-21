@@ -1,0 +1,62 @@
+published by-year table: 15 years with n>=20, Q = 54.6 on 14 df, implied episode-effect SD = 1.20% (calibrated scenarios use 0.89%)
+
+=== (1) one formal read: base against stress, historical episode sizes, wild cluster bootstrap (and jackknife for width) ===
+ G     N  scenario                       false PASS  coverage  half-width   P(PASS) at +0.5%  +1.0%  +1.5%  +2.0%  +3.0%
+10   300  base (low dependence)              2.1%     95.2%     1.48%           9.2%         26.0%  48.3%  70.6%  93.4%
+10   300  stress (episode SD 1.5%)           2.4%     95.7%     1.88%           7.5%         18.8%  35.5%  54.7%  84.8%
+10   300  QQQ-relative (assumed)             2.6%     94.9%     2.33%           6.4%         14.0%  24.8%  40.3%  70.7%
+10   450  base (low dependence)              2.2%     95.4%     1.34%          10.5%         30.5%  57.4%  79.1%  97.1%
+10   450  stress (episode SD 1.5%)           2.9%     94.8%     1.78%           8.5%         20.8%  39.8%  60.0%  88.6%
+10   450  QQQ-relative (assumed)             2.4%     95.2%     2.24%           6.9%         15.4%  28.1%  42.8%  73.8%
+15   650  base (low dependence)              2.6%     95.0%     1.07%          15.2%         44.5%  74.7%  92.5%  99.8%
+15   650  stress (episode SD 1.5%)           2.6%     94.8%     1.40%           9.9%         28.6%  54.8%  76.6%  96.4%
+15   650  QQQ-relative (assumed)             2.3%     95.0%     1.78%           8.2%         20.3%  38.4%  58.9%  87.6%
+20   900  base (low dependence)              2.2%     95.3%     0.91%          18.3%         54.8%  85.6%  97.0%  99.9%
+20   900  stress (episode SD 1.5%)           2.2%     95.2%     1.20%          13.1%         37.3%  66.8%  86.5%  98.8%
+20   900  QQQ-relative (assumed)             2.2%     95.5%     1.53%           9.0%         25.1%  47.6%  69.4%  93.1%
+30  1300  base (low dependence)              2.7%     94.8%     0.74%          25.2%         72.3%  95.7%  99.7% 100.0%
+30  1300  stress (episode SD 1.5%)           2.7%     94.7%     0.97%          17.0%         50.0%  81.2%  95.0%  99.8%
+30  1300  QQQ-relative (assumed)             2.7%     94.8%     1.24%          12.4%         34.5%  63.5%  85.1%  98.6%
+
+=== (2) skewed noise at mu = 0: does the symmetry assumption matter? (nominal 2.5% each side, 95% coverage) ===
+G=10 N= 450 right-skewed | wild bootstrap: false PASS 1.6% false FAIL 3.7% | jackknife: 2.5% / 5.6% | episode-weighted t: 1.7% / 3.9%
+G=10 N= 450 left-skewed  | wild bootstrap: false PASS 3.8% false FAIL 1.5% | jackknife: 5.7% / 2.4% | episode-weighted t: 3.0% / 1.4%
+G=20 N= 900 right-skewed | wild bootstrap: false PASS 1.5% false FAIL 4.0% | jackknife: 2.1% / 5.3% | episode-weighted t: 1.5% / 3.4%
+G=20 N= 900 left-skewed  | wild bootstrap: false PASS 3.9% false FAIL 1.3% | jackknife: 5.1% / 1.7% | episode-weighted t: 3.5% / 1.4%
+
+=== (3) one read against two looks (look 1 at 10 episodes with p < 0.01, look 2 at 20 episodes with p < 0.04) ===
+base (low dependence)          true edge +0.0% | one read at 10 episodes   2.5% | one read at 20 episodes   2.4% | two looks: early PASS   0.5%, PASS by look 2   2.2%
+base (low dependence)          true edge +1.0% | one read at 10 episodes  29.5% | one read at 20 episodes  54.0% | two looks: early PASS  10.8%, PASS by look 2  52.0%
+base (low dependence)          true edge +1.5% | one read at 10 episodes  54.7% | one read at 20 episodes  85.1% | two looks: early PASS  25.7%, PASS by look 2  83.9%
+base (low dependence)          true edge +2.0% | one read at 10 episodes  75.9% | one read at 20 episodes  97.4% | two looks: early PASS  46.3%, PASS by look 2  97.0%
+stress (episode SD 1.5%)       true edge +0.0% | one read at 10 episodes   2.5% | one read at 20 episodes   2.7% | two looks: early PASS   0.5%, PASS by look 2   2.6%
+stress (episode SD 1.5%)       true edge +1.0% | one read at 10 episodes  20.0% | one read at 20 episodes  36.4% | two looks: early PASS   6.7%, PASS by look 2  35.0%
+stress (episode SD 1.5%)       true edge +1.5% | one read at 10 episodes  38.8% | one read at 20 episodes  64.8% | two looks: early PASS  16.3%, PASS by look 2  63.1%
+stress (episode SD 1.5%)       true edge +2.0% | one read at 10 episodes  58.5% | one read at 20 episodes  86.0% | two looks: early PASS  30.8%, PASS by look 2  85.5%
+QQQ-relative (assumed)         true edge +0.0% | one read at 10 episodes   2.4% | one read at 20 episodes   2.8% | two looks: early PASS   0.5%, PASS by look 2   2.7%
+QQQ-relative (assumed)         true edge +1.0% | one read at 10 episodes  14.5% | one read at 20 episodes  25.6% | two looks: early PASS   4.4%, PASS by look 2  24.1%
+QQQ-relative (assumed)         true edge +1.5% | one read at 10 episodes  27.3% | one read at 20 episodes  47.8% | two looks: early PASS  10.2%, PASS by look 2  46.2%
+QQQ-relative (assumed)         true edge +2.0% | one read at 10 episodes  43.0% | one read at 20 episodes  69.1% | two looks: early PASS  19.3%, PASS by look 2  67.9%
+
+=== (3b) other ways to split the same 5%% over two looks (look 1 at 10 episodes, look 2 at 20). Bonferroni splits: total error <= 5%% whatever the dependence ===
+scenario                        split (look1/look2)   true edge:   0%% [PASS | FAIL]      +1.0%% [early | total]   +1.5%% [early | total]   +2.0%% [early | total]
+base (low dependence)            4.0% /  1.0%                   2.4% |  2.2%           25.8% |  37.8%           50.5% |  71.1%           72.1% |  90.8%
+base (low dependence)            2.5% /  2.5%                   2.3% |  2.1%           18.5% |  46.0%           40.8% |  79.3%           62.5% |  95.5%
+base (low dependence)            1.0% /  4.0%                   2.2% |  2.5%           10.8% |  52.0%           25.7% |  83.9%           46.3% |  97.0%
+stress (episode SD 1.5%)         4.0% /  1.0%                   2.3% |  2.4%           17.1% |  25.0%           34.9% |  50.0%           54.4% |  74.4%
+stress (episode SD 1.5%)         2.5% /  2.5%                   2.4% |  2.4%           12.2% |  30.6%           26.6% |  58.2%           45.5% |  81.8%
+stress (episode SD 1.5%)         1.0% /  4.0%                   2.6% |  2.5%            6.7% |  35.0%           16.3% |  63.1%           30.8% |  85.5%
+QQQ-relative (assumed)           4.0% /  1.0%                   2.2% |  2.1%           12.0% |  16.7%           24.0% |  34.2%           39.0% |  55.3%
+QQQ-relative (assumed)           2.5% /  2.5%                   2.3% |  2.2%            8.7% |  20.9%           17.8% |  41.6%           30.5% |  63.0%
+QQQ-relative (assumed)           1.0% /  4.0%                   2.7% |  2.4%            4.4% |  24.1%           10.2% |  46.2%           19.3% |  67.9%
+
+=== (4) width of the test-inversion interval (the interval the pre-registration reports) against the jackknife width ===
+G=10 N= 300 base (low dependence)          inversion half-width: mean 1.58%, median 1.52% | jackknife half-width: mean 1.47% | coverage of the inverted interval 95.2%
+G=10 N= 300 stress (episode SD 1.5%)       inversion half-width: mean 1.92%, median 1.86% | jackknife half-width: mean 1.85% | coverage of the inverted interval 95.2%
+G=10 N= 300 QQQ-relative (assumed)         inversion half-width: mean 2.39%, median 2.30% | jackknife half-width: mean 2.31% | coverage of the inverted interval 95.0%
+G=10 N= 450 base (low dependence)          inversion half-width: mean 1.42%, median 1.37% | jackknife half-width: mean 1.34% | coverage of the inverted interval 95.0%
+G=10 N= 450 stress (episode SD 1.5%)       inversion half-width: mean 1.81%, median 1.75% | jackknife half-width: mean 1.77% | coverage of the inverted interval 95.1%
+G=10 N= 450 QQQ-relative (assumed)         inversion half-width: mean 2.26%, median 2.17% | jackknife half-width: mean 2.23% | coverage of the inverted interval 94.4%
+G=20 N= 900 base (low dependence)          inversion half-width: mean 0.95%, median 0.92% | jackknife half-width: mean 0.91% | coverage of the inverted interval 95.7%
+G=20 N= 900 stress (episode SD 1.5%)       inversion half-width: mean 1.25%, median 1.20% | jackknife half-width: mean 1.19% | coverage of the inverted interval 94.8%
+G=20 N= 900 QQQ-relative (assumed)         inversion half-width: mean 1.60%, median 1.54% | jackknife half-width: mean 1.53% | coverage of the inverted interval 94.9%

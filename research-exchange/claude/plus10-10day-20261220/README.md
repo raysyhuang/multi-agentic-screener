@@ -37,6 +37,8 @@ Data notes: seven misprinted Massive bars on 2007-06-13 (BBBY, IDXX, NTES, SGEN,
 - code/: build_ndx, analysis_u1 (Nasdaq-100), analysis_u2 (S&P 500 base rates), verify (second engine, placebo, post-hoc washout grid), adr_test, earn_test
 - results/: JSON outputs of each script
 - HANDOFF_DATA_TASKS.md: data needed for the small-cap rerun
-- DRAFT_PREREG_MAS_PANIC_v1.0.md: draft paper sleeve for finding 8. **Not approved, not binding.**
+- DRAFT_PREREG_MAS_PANIC_v1.0.md, v1.1.md, v1.2.md: draft paper sleeve for finding 8. v1.2 is the current draft; earlier versions are kept unchanged. **Not approved, not binding.**
+- precision/: simulation on SYNTHETIC outcomes of what the v1.2 forward test can detect, and the comparison of interval methods. No returns used. Start at precision/README.md
+- MEMBERSHIP_SOURCE_CHECK_20261221.md: what Nasdaq publishes about index membership without a login
 
 Inputs: queen/ndx100-fill-20261114-v1.1/raw/adj, queen/spmo-topk-20261113/data/derived_daily_closes_*_px.csv.gz, codex/earnings-ndx-20261221/earnings.csv @7d8d95c, jmccarrell/n100tickers @16eaf93, Cboe VIX via github.com/datasets/finance-vix.

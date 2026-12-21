@@ -1,0 +1,75 @@
+sessions 4998, stressed 884, episodes 35, qualifying (>=1 matched H entry) 34
+ledger S signals 3073 on 417 dates | ledger H entries 1304 | matched H 1297 on 268 dates | unmatched H 7
+ id    start  last_stress  stressed   S   H  H_matched  H_dates  tickers  qualifying  completed
+  0 20070803     20070917        16  35  23         23        6       23        True       True
+  1 20071107     20071127        12  68  27         26        7       26        True       True
+  2 20080108     20080331        42  57  33         33       17       31        True       True
+  3 20080702     20080717         9  14  11         11        5       11        True       True
+  4 20080909     20091105       246 365 146        146       49       91        True       True
+  5 20100122     20100210         7  13  10         10        3       10        True       True
+  6 20100506     20100831        58 150  78         78       17       56        True       True
+  7 20110316     20110317         2  10  10         10        1       10        True       True
+  8 20110729     20111215        94 301 118        118       21       93        True       True
+  9 20120518     20120604         3  12  11         11        2       11        True       True
+ 10 20141015     20141016         2  52  37         37        2       37        True       True
+ 11 20150821     20150929        14 222  90         90        4       82        True       True
+ 12 20160108     20160212        11 135  68         68        8       58        True       True
+ 13 20160624     20160624         1   4   4          4        1        4        True       True
+ 14 20180205     20180212         6 141  61         61        5       61        True       True
+ 15 20181024     20181024         1  27  27         27        1       27        True       True
+ 16 20181218     20190103        10  26  14         12        5       12        True       True
+ 17 20200224     20200728       104 750 183        181       16       97        True       True
+ 18 20200831     20201112        50  70  37         37       14       37        True       True
+ 19 20201221     20210308        14  37  30         30        4       30        True       True
+ 20 20210512     20210512         1   1   1          1        1        1        True       True
+ 21 20210920     20210920         1   3   3          3        1        3        True       True
+ 22 20211126     20211206         6  30  19         19        5       19        True       True
+ 23 20220120     20220317        30  59  30         30       12       28        True       True
+ 24 20220422     20220718        53 137  56         54       19       51        True       True
+ 25 20220826     20221109        47  81  33         33       19       33        True       True
+ 26 20221212     20221212         1   0   0          0        0        0       False       True
+ 27 20230313     20230317         3   7   6          6        2        6        True       True
+ 28 20240805     20240807         3  50  25         25        3       25        True       True
+ 29 20241218     20241218         1   3   3          3        1        3        True       True
+ 30 20250310     20250428        18 139  60         60        7       54        True       True
+ 31 20251016     20251016         1   2   2          2        1        2        True       True
+ 32 20251120     20251120         1   4   4          4        1        4        True       True
+ 33 20260306     20260407        14  29  15         15        6       14        True       True
+ 34 20261105     20261106         2  39  29         29        2       29        True      False
+
+matched H entries per qualifying episode: median 26, mean 38, max 181 | largest episode share 14%, top 3 share 34%
+ex-ante 10-session sigma of matched H entries: median 6.6%, IQR 5.0-8.7%
+
+floors 300 / 50 / 10: years needed from a 1 January start (structure only)
+  start 2007: 5.5 years (entries 466, dates 128, episodes 10)
+  start 2008: 7.8 years (entries 544, dates 121, episodes 10)
+  start 2009: 9.2 years (entries 487, dates 64, episodes 10)
+  start 2010: 8.2 years (entries 487, dates 64, episodes 10)
+  start 2011: 8.1 years (entries 438, dates 50, episodes 10)
+  start 2012: 8.9 years (entries 528, dates 58, episodes 10)
+  start 2013: 8.3 years (entries 547, dates 60, episodes 10)
+  start 2014: 7.3 years (entries 547, dates 60, episodes 10)
+  start 2015: 6.4 years (entries 511, dates 59, episodes 10)
+  start 2016: 5.8 years (entries 424, dates 56, episodes 10)
+  start 2017: 5.3 years (entries 401, dates 64, episodes 10)
+  start 2018: 4.3 years (entries 401, dates 64, episodes 10)
+  start 2019: 4.3 years (entries 394, dates 93, episodes 10)
+  start 2020: 3.3 years (entries 394, dates 93, episodes 10)
+
+floors 600 / 100 / 20: years needed from a 1 January start (structure only)
+  start 2007: 14.3 years (entries 1013, dates 188, episodes 20)
+  start 2008: 13.8 years (entries 968, dates 177, episodes 20)
+  start 2009: 13.6 years (entries 881, dates 142, episodes 20)
+  start 2010: 12.6 years (entries 881, dates 142, episodes 20)
+  start 2011: 12.3 years (entries 832, dates 143, episodes 20)
+  start 2012: 13.1 years (entries 732, dates 125, episodes 20)
+  start 2013: 12.4 years (entries 781, dates 130, episodes 20)
+  start 2014: 11.4 years (entries 781, dates 130, episodes 20)
+  start 2015: 10.9 years (entries 746, dates 129, episodes 20)
+  start 2016: 10.0 years (entries 660, dates 126, episodes 20)
+  start 2017: not reached by 2026-11-12 (entries 603, dates 123, episodes 19)
+  start 2018: not reached by 2026-11-12 (entries 603, dates 123, episodes 19)
+  start 2019: not reached by 2026-11-12 (entries 503, dates 112, episodes 16)
+  start 2020: not reached by 2026-11-12 (entries 503, dates 112, episodes 16)
+
+300/50/10 reached within 6 years in 6 of 14 start years; within 9 years in 13; median 6.8 years
