@@ -16,13 +16,15 @@ The one new number in this draft uses VIX levels only (no stock data, no returns
 | 3 | What counts as an entry | First eligible signal per ticker while flat. Repeats go to ledger S only | fixed |
 | 4 | Primary control | Up to 5 same-date non-washout members nearest in log sigma(T), within 0.25 | fixed |
 | 5 | Claim 1 | H net return minus its frozen control mean, 95% interval above 0 | fixed |
-| 6 | Claim 2 | **Ray to choose (D1):** absolute net return (Codex) or return over QQQ (Claude) | open |
-| 7 | Formal read | **Ray to choose (D2):** Codex floors (300 / 50 / 10) or a lighter floor | open |
+| 6 | Claim 2 | H net return minus QQQ over the same window, 95% interval above 0; absolute net return reported and must not FAIL | decided by Ray 2026-12-21 |
+| 7 | Formal read | 300 matched entries, 50 signal dates, 10 qualifying episodes (Codex floors) | decided by Ray 2026-12-21 |
 | 8 | Interval method | Whole-episode bootstrap, with an episode-level t check that can only downgrade | **for round-2 review (D3)** |
-| 9 | Sector control | Kept only if a point-in-time sector source exists (D4) | open |
-| 10 | Administrative end | Proposed 2032-12-31, outcome INSUFFICIENT DATA if floors unmet (D5) | open |
-| 11 | Unresolved outcomes | Block the formal read above 2% of entries (D6) | open |
-| 12 | One-pick overlay | Dropped from v1.1 (D7) | open |
+| 9 | Sector control | Dropped: no point-in-time sector source | decided by Ray 2026-12-21 |
+| 10 | Administrative end | 2032-12-31, outcome INSUFFICIENT DATA if floors unmet | decided by Ray 2026-12-21 |
+| 11 | Unresolved outcomes | Block the formal read above 2% of filled H entries | decided by Ray 2026-12-21 |
+| 12 | One-pick overlay | Dropped | decided by Ray 2026-12-21 |
+| 13 | Membership snapshot source | Not yet named (D8) | open, blocks approval |
+| 14 | Precision plan before approval | Not yet decided (D9) | open |
 
 ## 1. Status of the evidence
 
@@ -84,7 +86,6 @@ A control with no fill is dropped from that event's mean. If none remains, the e
 
 Diagnostics, never part of a gate:
 - B-control: same as A but ranking both sides on sigma(T-5), because the drop itself raises sigma(T).
-- C-control: A plus same sector. Only if D4 is resolved with a point-in-time source.
 - D-control: QQQ over the identical window.
 - Interaction: (stressed spread) minus (calm spread from ledger C), same definitions, resampled jointly by calendar block so dependence is kept. Two separate significance labels are not evidence of an interaction.
 
@@ -99,9 +100,8 @@ Costs: 20 bp per round trip, deducted once from H and once from each control. Gr
 Returns are price only on both sides. Dividends are ignored on both sides and this is stated in every report. No variable slippage model in v1.1.
 
 Claim 1, relative selection edge: equal-weight mean over matched H entries of (net return minus frozen A-control mean net return).
-Claim 2: per D1.
- - Codex: equal-weight mean net return over all filled H entries, matched or not.
- - Claude: equal-weight mean of (H net return minus QQQ return over the same window), all filled H entries. The absolute figure is reported beside it and must not FAIL.
+Claim 2, edge over the index: equal-weight mean of (H net return minus QQQ price return over the same open-to-close window), over all filled H entries, matched or not. QQQ carries no cost.
+Guard on claim 2: the equal-weight mean absolute net return over all filled H entries is reported with its own interval. If that interval FAILS (upper bound < 0), claim 2 cannot PASS.
 
 Each claim gets one two-sided 95% interval. PASS if the lower bound > 0. FAIL if the upper bound < 0. Otherwise INCONCLUSIVE.
 Sizing research may be proposed only if both claims PASS. If one fails, the report names it. No capital authorisation follows from any outcome here.
@@ -113,10 +113,10 @@ Milestones:
 |---|---|
 | 30 closed H entries | Check timestamps, fills, admission, matching. No performance statement |
 | 150 closed H entries and 3 completed qualifying episodes | Descriptive monitoring. No acceptance, no parameter change, no extension decided on outcomes |
-| Formal read (per D2) | One read, after a fixed cutoff and after every pending outcome has matured |
+| 300 matched closed H entries, 50 distinct matched signal dates and 10 completed qualifying episodes | One formal read, after a fixed cutoff and after every pending outcome has matured |
 
 Cutoff: the first completed episode boundary at which all floors are met. Every eligible entry up to that boundary is included.
-If the floors are unmet at the administrative end date (D5), the outcome is INSUFFICIENT DATA. An INCONCLUSIVE or INSUFFICIENT cohort is not re-tested. A new attempt is a new version and a new cohort.
+If the floors are unmet at the administrative end date, 2032-12-31, the outcome is INSUFFICIENT DATA. An INCONCLUSIVE or INSUFFICIENT cohort is not re-tested. A new attempt is a new version and a new cohort.
 
 Inference (proposal, D3):
 - Unit of resampling: the whole episode, with all its dates, repeated tickers, shared controls and pairs kept together.
@@ -161,7 +161,11 @@ Every report carries a reconciliation: raw signals, admitted, filled, matched, c
 | 6 Audit trail | Accept | 3, 8 | Concrete rules proposed for each hard case |
 | 7 Return for review | Done | 0, 4, 9, 10 | |
 
-## 10. Decisions for Ray
+## 10. Decisions
+
+Ray, 2026-12-21 ("use your version"): D1 Claude's form of claim 2; D2 Codex floors kept; D3 method as proposed, still open to round-2 attack; D4 sector control dropped; D5 2032-12-31; D6 2% block; D7 overlay dropped. Still open: D8 and D9. This records choices inside a draft. It is not approval of the pre-registration.
+
+Original options, kept for the record:
 
 D1. Claim 2. Codex asks the unhedged long book to have a 95% interval above zero. After VIX >= 25 that number is mostly the market's rebound or continued fall, and a handful of episodes decide it; the interval will be very wide and the claim will most likely stay INCONCLUSIVE whatever the selection edge is. Codex's underlying point is right: a positive spread can sit on a losing long book. Claude's proposal tests the hedgeable version (return over QQQ) and requires the absolute figure not to FAIL. Choose one.
 D2. Floors. Codex: 300 matched entries, 50 signal dates, 10 qualifying episodes. From VIX history that is about 4 to 9 years, probably longer because 14 of 35 past episodes lasted 3 sessions or fewer and may contribute no entry. Lighter alternative: 150 / 30 / 6, which is faster and leaves a bootstrap over 6 clusters that should not be trusted. Claude's view: keep Codex's floors and accept the wait; a faster answer here would be a weaker one.
