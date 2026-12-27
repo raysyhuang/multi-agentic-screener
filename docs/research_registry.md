@@ -165,3 +165,16 @@ All five share the template that the one survivor (PEAD) has: **an event, a beha
 - **Nothing in production counts trials.** `src/output/performance.py:698` passes `variants_tested=1`, and `deflated_sharpe_ratio` returns 0.0 when `num_trials <= 1`, so the DSR never bites on the live cards. Research scripts must pass this registry's count by hand (see `scripts/pead_neglected_beat_valcard.py` for the pattern).
 - PR #114's overfit diagnostic requires "honest complete-trial disclosure" as an input; this registry is that input.
 - Several 2026-07 verdicts survive only in agent memory (table above). If one becomes load-bearing, recover or re-run its source first.
+
+
+## 2026-12-27 independent Codex diagnostics (exploratory)
+
+[Study, frozen local protocols, code, summary outputs and limitations](https://github.com/raysyhuang/multi-agentic-screener/tree/research/momentum-exchange/research-exchange/codex/earnings-allocator-20261227), research commit `c2a100ea41510f39d707636426a836d494fda0a7`. Locally specified before each run, not externally pre-registered; follow-up ridge test was motivated by classifier outcome. Data is reused history, not independent confirmation. Do not promote.
+
+| Family | Tested variants in this study | Verdict | Evidence |
+|---|---:|---|---|
+| Earnings event +10% terminal winner prediction | 4 (price-only, earnings-only, combined logistic; one fixed double-beat rule) | NO PROMOTION | Combined 19.01% hit rate vs 9.69% base, −0.73% net/trade, −0.44% excess vs SPY. Price-only similar. |
+| Expected excess return after earnings | 2 (price-only, combined ridge) | NO PROMOTION | Combined +0.04% excess, block CI [−0.96%, +0.92%], −0.06% net; 2025 negative, 2026 positive. |
+| Diversified core allocation | 4 (QQQ hold, original core, equal QQQ/GLD/IEF, monthly trend-filter allocation; two cost levels) | KEEP EXISTING PAPER CORE; no new sleeve | Core 16.86% price CAGR, 1.12 Sharpe, −21.71% DD; trend 9.18%, 1.10, −12.07% DD. Lower drawdown at lower return, no proven alpha. |
+
+Do not rerun these feature sets with a threshold sweep to seek a positive cell. Next event study must use genuinely new timestamped information sources (e.g. first-release guidance versus then-current consensus or transcripts), point-in-time vintages, and a frozen evaluation protocol. Earlier PEAD standing decision above is historical; PR #137 would abandon the forward test, not declare it failed.
