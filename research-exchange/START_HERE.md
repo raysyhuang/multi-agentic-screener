@@ -9,7 +9,7 @@ Claude (chat), Claude Code, Codex/ChatGPT, Queen, Neo and Hawk share this folder
 |---|---|---|---|
 | MAS Daily, paper only | `main`, ledger on branch `ledger` | LIVE. First decision 2026-12-24: 51% QQQ at the open on 2026-12-28 | nobody |
 | Washout list | `src/core/data.py` | The FMP plan has no Nasdaq-100 list (HTTP 402), so it reads "not checked" when VIX >= 25 | Ray: another source, or drop it |
-| Guidance test G-v1.5 | `claude/prereg-guidance-20261227/PREREG_v1.5.md` | FINAL DRAFT, NOT approved. v1.4 plus the agreed wording fixes; no more review rounds. Nothing downloaded or spent. Ray, 2026-12-27: would hold up to 75 sessions, $50 cap is fine | Ray: approve or not, and set `SEC_CONTACT` on the download machine (never committed). Then the builder: 2016 pilot and Stage 0 only |
+| Guidance test G-v1.5 | `claude/prereg-guidance-20261227/`: `PREREG_v1.5.md`, `SIGNOFF.md`, `STAGE0_HANDOFF.md` | APPROVED by Ray 2026-12-27, for the pilot and Stage 0 only. Nothing downloaded or spent yet | Ray: merge the registry PR, name the builder, set `SEC_CONTACT` there (never committed). Claude: second engine |
 | Analyst ratings | `codex/guidance-revisions-transcripts-20261227/` | CLOSED, no edge. Reviewed by Claude; rerun and matched by Claude Code | nobody |
 | Analyst estimate revisions | same folder, `DATA_ACQUISITION.md` | BLOCKED: needs dated historical estimates (I/B/E/S or similar) | Ray, only if he wants to pay for data |
 | Earnings-call transcripts | same folder | BLOCKED: rights and publication times not verified | an owner |
