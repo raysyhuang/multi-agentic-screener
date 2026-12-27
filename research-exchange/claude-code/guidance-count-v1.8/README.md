@@ -20,3 +20,9 @@ Approved files' hashes match `SIGNOFF_v1.8-count.md`. Ray: "开始...按 SIGNOFF
 - Changes: one figure given for both bases is recorded twice; "from $9.20 to $9.70" is old and new; no segment forecasts; year words must carry the digits; continuing operations; basis is judged by the figure's own words.
 - Added after round 3, in code: a number followed by % or "percent" is never an EPS amount. Round 3 had turned "8-10 percent" growth into $8 to $10.
 - Known weak spot left: a free-cash-flow-per-share row labelled only "Per Share Estimate" is still taken for EPS.
+
+## Labels for the 200, fixed before any of them was read
+
+- SHA-256 of the label file: `13616b5d8be267b0f540f432050cb362482ad24bca54b2c1efe8c209cd4593aa` (file stays local, it quotes releases).
+- Opus and Sonnet sessions each labelled all 200, blind and apart, in five batches of 40. They agreed on 196. The other 4 had the same figures and differed only on the basis (one also on the deal flag); a third blind session settled them from the passage.
+- No human checked these labels: Ray declined. They all come from Claude models, so a blind spot the models share would not show.
