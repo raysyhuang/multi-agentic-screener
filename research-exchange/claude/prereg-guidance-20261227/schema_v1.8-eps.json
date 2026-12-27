@@ -1,0 +1,29 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["accession", "items"],
+ "properties": {
+  "accession": {"type": "string"},
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["measure", "fiscal_year", "year_quote", "basis", "form", "low", "high", "currency", "quote", "attributed_to_deal", "deal_quote"],
+    "properties": {
+     "measure": {"type": "string", "enum": ["eps", "ffo_per_share", "other_per_share"]},
+     "fiscal_year": {"type": ["integer", "null"]},
+     "year_quote": {"type": ["string", "null"]},
+     "basis": {"type": "string", "enum": ["adjusted", "gaap", "unlabelled", "constant_currency", "other"]},
+     "form": {"type": "string", "enum": ["range", "point", "at_least", "up_to"]},
+     "low": {"type": ["number", "null"]},
+     "high": {"type": ["number", "null"]},
+     "currency": {"type": ["string", "null"]},
+     "quote": {"type": "string"},
+     "attributed_to_deal": {"type": "boolean"},
+     "deal_quote": {"type": ["string", "null"]}
+    }
+   }
+  }
+ }
+}

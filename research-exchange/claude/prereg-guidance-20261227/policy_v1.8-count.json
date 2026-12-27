@@ -1,0 +1,19 @@
+{
+ "policy_id": "G-v1.8-count",
+ "status": "DRAFT_NOT_APPROVED",
+ "scope": "repaired count of full-year EPS guidance raises, 2017-01 to 2023-08; no prices; last version",
+ "reader": "as policy_v1.6-pilot.json",
+ "schema_sha256": "7659259461a08cdff2ad3577a20f8655a5f2091deca7e95894a3fd94a4cc5a76",
+ "start_prompt_sha256": "843ff890c390d70cbe5ae4144daa19d17ed971dbca251d4ddca9fe60f454bf2d",
+ "sample_sha256": "77d1c79af5528e9520f7a818a8ab737400987594e448a9739b8b5a7ffbc54591",
+ "max_calls_total": 1200,
+ "max_calls_tuning": 250,
+ "extra_spend_usd": 0,
+ "tuning": {"year": 2016, "n": 80, "with_eps": 60, "seed": 20270101},
+ "gate": {"n": 200, "seed": 20270102, "found_min": 0.90, "exact_min": 0.95, "invented_max": 0.05, "labels": "two blind Claude models, third settles; no human check", "miss": "CLOSE"},
+ "rule": {"basis_order": ["adjusted", "unlabelled", "gaap"], "sic_6798_adjusted_only": true, "min_prior_midpoint_usd": 0.20, "max_prior_age_days": 200, "raise_min": 0.01, "described_only": [0.02, 0.03]},
+ "invalid_reads_max": 0.02,
+ "decision": {"enough_min_raises": 30, "otherwise": "CLOSE"},
+ "further_versions_allowed": false,
+ "locked_window_allowed": false
+}
