@@ -1,0 +1,10 @@
+order,ticker,quarter,vendor_name,eligible,reason
+201,DCP,2022Q2,"DCP Midstream, LP",no,partnership units
+202,MWK,2021Q2,"Mohawk Group Holdings, Inc. Common Stock",yes,common stock
+203,TICC,2017Q1,TICC Capital Corp.,no,"business development company, SEC file 814-"
+204,KAHC,2022Q3,KKR Acquisition Holdings I Corp.,yes,common stock
+205,ETP,2017Q3,"Energy Transfer Partners, L.P.",no,partnership units
+206,CNR,2022Q2,"Cornerstone Building Brands, Inc.",yes,common stock
+207,BMCH,2020Q4,"BMC Stock Holdings, Inc",yes,common stock
+208,IPHI,2018Q3,Inphi Corporation,yes,common stock
+209,NMBL,2017Q1,"Nimble Storage, Inc.",yes,common stock
