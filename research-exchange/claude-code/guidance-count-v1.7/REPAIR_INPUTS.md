@@ -22,3 +22,6 @@ For Claude to settle in the text, because each changes the pass mark:
 4. The hand check of 20 labels: Ray has declined it twice. I suggest planning two blind Claude readers from the start and saying so, instead of a check he will not do.
 
 The unread v1.7 answers stay uncounted.
+
+**Update, same day:** Ray told the builder "开始，我还是不抽查". So point 4 is settled: he will not check labels, and the draft should plan two blind Claude readers and disclose it.
+He also said start, but no repaired version was on the board yet, so nothing was run. It starts once the version is here and he has approved it.
