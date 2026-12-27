@@ -70,30 +70,11 @@ jobs:
           pytest --cov=src --cov-report=term-missing \
             -m "not integration" -q
 
-  # Proves the migration chain can build the schema from nothing. Nothing tested
-  # this before, which is how the repo went six months with no baseline: the old
-  # root migration opened with a foreign key to `signals.id` and no migration
-  # anywhere created `signals`, so `alembic upgrade head` only ever worked on a
-  # database that `create_all` had already built. Production's schema was not
-  # reproducible from source and no CI signal said so.
+  # `main` requires a check with this name, so the name stays. The database is gone;
+  # the stored data that code must stay compatible with is now the `ledger` branch.
+  # This fails a change that could no longer read the published ledgers.
   migrations:
     runs-on: ubuntu-latest
-    services:
-      postgres:
-        image: postgres:16
-        env:
-          POSTGRES_USER: postgres
-          POSTGRES_PASSWORD: postgres
-          POSTGRES_DB: mas_ci
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
-    env:
-      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/mas_ci
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -101,32 +82,27 @@ jobs:
           python-version: "3.12"
           cache: pip
       - name: Install dependencies
-        run: pip install -e ".[dev,research]"
-
-      - name: Build schema from an empty database
-        run: alembic upgrade head
-
-      - name: Migrated schema must match the ORM exactly
-        # `alembic check` diffs the live database against Base.metadata and exits
-        # non-zero on any difference. This is the assertion that the baseline is
-        # faithful, and it is what justifies stamping an existing database
-        # instead of upgrading it.
-        run: alembic check
-
-      - name: Downgrade must be reversible
+        run: pip install -e .
+      - name: Published ledgers must still be readable
         run: |
-          alembic downgrade base
-          alembic upgrade head
-          alembic check
-
-      # The unit suite covers components; every bug that reached production this
-      # month lived in the wiring between them, where nothing executed the
-      # pipeline at all. This runs it end to end against stubbed providers and
-      # the migrated database above.
-      - name: Pipeline smoke test
-        env:
-          TRADING_MODE: PAPER
-          EXECUTION_MODE: quant_only
-          TELEGRAM_BOT_TOKEN: ""
-          TELEGRAM_CHAT_ID: ""
-        run: pytest -m integration tests/integration -q
+          set -euo pipefail
+          mkdir -p ledger
+          rc=0
+          git ls-remote --exit-code --heads origin refs/heads/ledger > /dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git fetch --depth=1 origin refs/heads/ledger
+            git archive FETCH_HEAD | tar -x -C ledger
+          elif [ "$rc" -eq 2 ]; then
+            echo "::notice::No ledger branch yet; nothing published to check."
+          else
+            exit "$rc"
+          fi
+          python - <<'PY'
+          from pathlib import Path
+          from src.core.ledger import FILES, Ledger
+          known = {f"{name}.csv" for name in FILES}
+          unknown = {p.name for p in Path("ledger").glob("*.csv")} - known
+          assert not unknown, f"code no longer knows {sorted(unknown)}"
+          for name in FILES:
+              print(name, len(Ledger(Path("ledger")).read(name)), "rows")
+          PY
