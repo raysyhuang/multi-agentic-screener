@@ -1,0 +1,10 @@
+355 membership
+436 panel (5, 2652, 6632)
+458 features
+508 earnings dates 115886 7414
+509 pool stock-days 209413 before earnings 228635 no SEC dates 31084
+live qualifying stock-days 25129 {2017: np.int64(876), 2018: np.int64(944), 2019: np.int64(929), 2020: np.int64(4404), 2021: np.int64(4874), 2022: np.int64(1903), 2023: np.int64(1750), 2024: np.int64(1931), 2025: np.int64(3263), 2026: np.int64(4255)}
+design qualifying stock-days 38633 {2017: np.int64(1127), 2018: np.int64(1112), 2019: np.int64(1484), 2020: np.int64(9384), 2021: np.int64(5897), 2022: np.int64(3852), 2023: np.int64(2844), 2024: np.int64(2681), 2025: np.int64(4498), 2026: np.int64(5754)}
+regime days {'bull': 1611, 'bear': 740, 'none': 200, 'choppy': 101}
+parity {'live': np.int64(400), 'design': np.int64(400)} of 400
+525 done
