@@ -1,0 +1,14 @@
+{
+ "policy_id": "G-v1.7-count",
+ "status": "DRAFT_NOT_APPROVED",
+ "scope": "count of full-year EPS guidance raises, 2017-01 to 2023-08; no prices",
+ "requires": "G-v1.6-pilot PASS published after Ray's 30-label check",
+ "reader": "as policy_v1.6-pilot.json",
+ "max_calls": 1000,
+ "extra_spend_usd": 0,
+ "sample": {"n": 600, "seed": 20261231, "frame": 60794, "replacements": false},
+ "rule": {"basis_order": ["non_gaap", "unstated", "gaap"], "gaap_excluded_sic": [6798], "min_prior_midpoint_usd": 0.20, "max_prior_age_days": 200, "raise_min": 0.01, "described_only": [0.02, 0.03], "exclude": ["attributed_to_deal", "share_split"]},
+ "eps_label_check": {"n": 100, "found_min": 0.90, "exact_min": 0.95, "ray_checks": 20, "miss": "STOP"},
+ "decision": {"enough_min_raises": 30, "otherwise": "CLOSE_not_enough_events"},
+ "locked_window_allowed": false
+}
