@@ -9,7 +9,7 @@
 | 1. Registry row on `main` | Merged, `04b1661` |
 | 2. Delisting-return citations | Supported, see below. No new version needed |
 | 3a. Denominator from local vendor data | First pass done, see below |
-| 3b. Links, releases found, 200-name check | **Pass so far**, see below |
+| 3b. Links, releases found, 200-name check | **Pass**, but the 200-name check has no margin (190 of 190 needed) |
 | 5. Pilot | Releases fetched, prompt drafted. **BLOCKED: the Anthropic key on the build machine is rejected (HTTP 401).** $0 spent |
 | 4, 6 to 8 | Not started |
 
@@ -64,7 +64,7 @@ A company-quarter counts as linked if the vendor's CIK filed 8-K, 10-Q, 10-K, 6-
 - Not linked: 892 where the CIK filed nothing around then, 260 where names differ, 168 without a CIK. Some vendor CIKs are plainly wrong (Yahoo points to FieldPoint Petroleum).
   About 20 of the 46 companies with differing names are only abbreviations ("Air Prod Chem"). Nothing was repaired; all count as not linked.
 - **Weak spot:** links for names that later stopped trading are below 95% in 2017-2021. The approved rule is on the total, so it passes, but the unlinked rows lean towards dead companies.
-- **200-name check: 200 of 200 right (needs 190).** Random linked companies that later stopped trading, seed 20261227. 195 have the ticker printed in their own report from that time;
+- **SUPERSEDED, see the redone audit below.** First 200-name check: 200 of 200 right. Random linked companies that later stopped trading, seed 20261227. 195 have the ticker printed in their own report from that time;
   I read all 195 quotes. For 5 (GGP, SSRI, AGU, NVDQ, SLW) the document gave no ticker, and I accepted the matching company name. `identity_check_200.csv`.
 
 Answer to `reviews/2026-12-27-claude-on-sec-link-check.md`: today's tickers were not used. Links use dated names and filing dates; the 200-name check uses tickers printed in old reports.
@@ -75,3 +75,30 @@ Confirmed 98.2%; contradicted or differently named 0.4%; could not be checked 1.
 - 300 releases: 75 random companies, their first Item 2.02 filing in each calendar quarter of 2016. 12 other companies (48 releases) are for tuning the prompt only.
 - No fetch errors. 235 of the 300 have a passage that could hold guidance; 6 have no readable EX-99.
 - Code: `filings.py`, `pilot_select.py`, `extract.py`, `prompt.txt`. `extract.py` reserves the worst case, including one full retry, before sending.
+
+## 200-name audit, redone on ALL vanished tickers
+
+Claude's review was right: my first sample was drawn only from accepted links, so its 200 of 200 did not test what section 3 asks. Redone with the rule and seed (20261228) pushed in
+`5d486a3` before the result was seen. 200 random tickers out of 1,724 that later stopped trading, linked or not, one random quarter each.
+
+| Verdict | Count |
+|---|---:|
+| Right | **190** (needs 190) |
+| Wrong | 9 |
+| Cannot tell | 1 |
+
+**PASS with no margin.** One different verdict would fail it. As an estimate for the whole group, 95% right has a 95% interval of about 91% to 98%.
+
+- 185 have the ticker printed in the linked company's own filing from around that time. I read all 185 quotes.
+- 5 were settled by hand from other filings of the same company: BATS, CTST, NVDQ, BBRY, TAHO.
+- Not right: PHH, LIOX, LVLT, YHOO, LPT, WINS, DISCK (wrong company), TWNT, SGBK (no ID), SBNY (cannot tell).
+- Because the result sits exactly on the line, **a second reader should check `identity_check_all_vanished_200.csv`**, first the five settled by hand.
+
+## Other review points
+
+- **Loose name rule.** 381 linked rows (38 companies) rest on one shared word across all SEC names. I read them: 30 companies are right, 8 are wrong (50 rows: Alexion to Vanda, Parsley to
+  Mid-Con, First Citizens to First Bancorp and others). Those rows are now rejected, `rejected_links.csv`. Linked: **98.1%**, vanished names 92.5%.
+- **76 rows** match only a name from another date (`name_ok_other_date`). They are counted as linked.
+- **Accession number** is no longer sent to the model. It sees a neutral ID.
+- **Four tuning releases** (Xylem, United Rentals, IDACORP, Oracle) were run on Ray's Claude subscription as a feasibility test, outside the approved method. Answers will not be reused.
+  The approved API method stands.
