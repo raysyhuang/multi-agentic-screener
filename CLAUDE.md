@@ -1,9 +1,16 @@
 # Multi-Agentic Screener — Project Rules
 
+## What this repo is (since 2026-12-27)
+One daily paper job: `python -m src.core.run`. The two rules and every strategy number are in `src/core/rules.py`.
+Why it looks like this: `docs/REDESIGN_2026-12-27.md`. The old sleeves are on `archive/mas-pre-redesign-2026-12-27`.
+- Changing a number in `rules.py` is a new strategy: register it in `docs/research_registry.md` and bump `RULES_VERSION`.
+- The ledgers live on the `ledger` branch and are append-only. Never edit, backfill or squash them.
+- Real broker fills never go into this public repo.
+- No broker code. Orders are Ray's.
+
 ## Common Errors to Avoid
-- Replay/backtest harnesses MUST mirror the live tracker's FULL execution config from settings — `trail_activate_pct=0.5`, `trail_distance_pct=0.3`, `slippage_pct=0.001` (10bp/side), gap-through fills. Three parameter-mismatch artifacts were caught in the 2026-07 MR reconciliation (trail defaulted 0/0, cost 5 vs 10bp, ticker alias); each manufactured a fake live-vs-engine gap. Default these from `get_settings()`, never hardcode.
 - Slippage/cost is NOT a post-hoc constant in the exit engine: the slippage-adjusted entry fill is the base for trail activation, so changing cost changes exit PATHS (5→10bp shifted a cohort's engine avg by −0.081pp, not −0.10pp/row). Never "adjust for costs" after the fact — rerun the engine at the correct cost.
-- Polygon uses dot-form share-class tickers (`PBR.A`, `BRK.B`); the cohort/universe normalizer uses dash form (`PBR-A`). Alias dash→dot on Polygon fetches (see `polygon_symbol_candidates` in `scripts/cohort_replay.py`) or rows silently drop.
+- Polygon uses dot-form share-class tickers (`PBR.A`, `BRK.B`); the cohort/universe normalizer uses dash form (`PBR-A`). Alias dash→dot on Polygon fetches or rows silently drop.
 - `outputs/` is gitignored — research `*_FINDINGS.md` docs and summary JSONs must be force-added (`git add -f outputs/research/...`) or they won't persist to the repo. Since the staging guard landed this also needs `ALLOW_LOCAL_FILES=1` on the commit, which is the point: force-adding into an ignored tree should be a deliberate, recorded act.
 
 ## Staging guard (install once per clone)
@@ -26,7 +33,7 @@ Both halves are required: the environment variable permits the commit, and `scri
 - Sanity check when cross-agent work is in flight: `git fetch origin && git log --oneline -3 origin/main` and confirm local `HEAD == origin/main`.
 
 ## Project Conventions
-- Keep `mas_official` and `mr_manual_sleeve` performance stats separate — blending them produced the false "MR is a coin flip" conclusion.
-- New strategy claims go through the unified exit engine (`src/backtest/exit_engine.py`) with realistic gap-through fills + concurrency-capped equity before any label/promotion. Persistent memory (MEMORY.md) holds the full research log.
-- Backtests run WITHOUT gap-through fills reproduce an ~80-90% sniper win rate that is a pure artifact (Run A). The data vendor is not the variable: swapping yfinance→Polygon at fixed config moves WR ~1pp, while the `gap_through` flag moves it ~38pp (91.1%→53.0%). See `outputs/research/HANDOFF_gap_through_diagnosis.md`.
-- **Provenance:** any artifact claiming a data source must stamp `get_last_ohlcv_provenance()` (provider, requested/returned, missing, per-ticker failures). `fetch_ohlcv` falls back Polygon→yfinance; that fallback and every dropped ticker are now RECORDED, never silent, and a `.provenance.json` manifest is written beside each Polygon cache. Use `fetch_ohlcv(..., strict=True)` when a run must be Polygon-only — it raises instead of silently producing mixed-provenance data.
+- New strategy claims need next-open or gap-through fills, costs, a matched benchmark AND the index over the same window. A rule that beats matched peers but not QQQ is not a reason to trade it.
+- Report each half of the sample separately. "Works" means works in both.
+- Backtests WITHOUT gap-through fills (`src/backtest/exit_engine.py`) once produced an 80-90% win rate that was a pure artifact.
+- **Provenance:** any artifact claiming a data source must record the provider and every missing ticker. No silent fallback.

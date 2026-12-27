@@ -1,0 +1,78 @@
+name: MAS Daily
+
+# One paper job after the US close: python -m src.core.run. It has no broker code.
+#
+# Three attempts per session, because GitHub cron often starts late and a data
+# vendor may publish late. A session that is already recorded is a no-op with no
+# message, so the later attempts cost nothing. All must start before the next open
+# (09:30 ET); the job itself refuses a late decision. Every time below is after
+# 16:20 ET in both EST and EDT.
+on:
+  schedule:
+    - cron: "37 22 * * 1-5"
+    - cron: "37 1 * * 2-6"
+    - cron: "37 6 * * 2-6"
+  workflow_dispatch:
+
+concurrency:
+  group: mas-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write  # pushes the `ledger` branch, nothing else
+
+jobs:
+  daily:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+
+      - name: Open the ledger branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Exit 2 means "no such branch". Any other failure must stop the job:
+          # mistaking an outage for a first run would start a second ledger.
+          rc=0
+          git ls-remote --exit-code --heads origin refs/heads/ledger > /dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git fetch --depth=1 origin refs/heads/ledger
+            git worktree add -B ledger ledger FETCH_HEAD
+          elif [ "$rc" -eq 2 ]; then
+            git worktree add --detach ledger
+            git -C ledger checkout --orphan ledger
+            git -C ledger rm -rfq .
+          else
+            exit "$rc"
+          fi
+
+      - name: Run the daily job
+        env:
+          POLYGON_API_KEY: ${{ secrets.POLYGON_API_KEY }}
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PYTHONUNBUFFERED: "1"
+        run: python -m src.core.run --ledger ledger
+
+      # Only after success: a failed attempt leaves no partial rows, so the next
+      # attempt redoes the whole session. Never forced: the ledger is append-only.
+      - name: Save the ledger
+        run: |
+          set -euo pipefail
+          cd ledger
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to record."
+            exit 0
+          fi
+          git commit -qm "Record MAS daily run ${GITHUB_RUN_ID}"
+          git push origin HEAD:refs/heads/ledger

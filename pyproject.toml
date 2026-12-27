@@ -1,63 +1,27 @@
 [project]
 name = "multi-agentic-screener"
-version = "0.1.0"
-description = "Quant-only short-term stock screener (mean-reversion + sniper signals)"
+version = "2.0.0"
+description = "MAS: one daily paper job. Volatility-sized QQQ core plus a stressed-market washout watchlist"
 requires-python = ">=3.12"
 dependencies = [
-    # Core
     "httpx>=0.27",
-    "pydantic>=2.0",
-    "pydantic-settings>=2.0",
-    "sqlalchemy[asyncio]>=2.0",
-    "asyncpg>=0.29",
-    "alembic>=1.13",
-    "apscheduler>=3.10",
-    "python-dotenv>=1.0",
-
-    # Data
-    "yfinance>=0.2",
-    "pandas>=2.2",
     "numpy>=1.26",
-    "pyarrow>=15.0",  # parquet engine (intraday/OHLCV caches)
-
-    # Features
-    "pandas-ta-openbb>=0.4",
-
-    # Statistics
+    "pandas>=2.2",
+    "pyarrow>=15.0",  # parquet caches used by src/data
+    "pydantic-settings>=2.0",
     "scipy>=1.12",
-
-    # Cross-engine HTTP client
-    "aiohttp>=3.9",
-
-    # API + Reporting
-    "fastapi>=0.115",
-    "uvicorn[standard]>=0.32",
-    "jinja2>=3.1",
-    "gunicorn>=22.0",
-    "slowapi>=0.1.9",
-
-    # Alerts
-    "python-telegram-bot>=21",
+    "tzdata>=2024.1",
 ]
 
 [project.optional-dependencies]
-# Research tooling — not installed on the production dyno. Deliberately NOT a
-# core dependency: only scripts/pit_universe_phase_a.py uses it.
-research = [
-    # Pinned EXACTLY, not ranged. This library decides which dates count as NYSE
-    # sessions, so it determines which dates enter a PIT vintage; a version bump
-    # that revised a historical holiday would silently change the dataset and
-    # break replay of an already-accepted vintage. The resolved version is
-    # recorded in the manifest for the same reason.
-    "pandas-market-calendars==5.3.0",
-]
+# Pinned EXACTLY: it decides which dates enter a PIT vintage (scripts/pit_universe_phase_a.py).
+research = ["pandas-market-calendars==5.3.0"]
 dev = [
-    "pandas-market-calendars==5.3.0",  # keep in step with `research`; CI runs its tests
+    "pandas-market-calendars==5.3.0",  # keep in step with `research`
     "pytest>=8.0",
-    "aiosqlite>=0.20",  # in-memory DB for persistence round-trip tests
     "pytest-asyncio>=0.24",
     "pytest-cov>=5.0",
-    "ruff>=0.8",
+    "ruff==0.7.4",  # same version as CI
 ]
 
 [build-system]
@@ -70,28 +34,10 @@ packages = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
-addopts = "-m 'not integration'"
-markers = [
-    "integration: tests requiring live API keys (run with: pytest -m integration)",
-    "sibling_repo: tests requiring sibling repos (KooCore-D, Gemini STST) cloned locally",
-]
 
 [tool.coverage.run]
 source = ["src"]
-omit = [
-    "src/data/*_client.py",
-    "src/worker.py",
-    "src/backtest/runner.py",
-    "src/backtest/multi_engine/*",
-    "src/engines/collector.py",
-    "src/engines/credibility.py",
-    "src/engines/outcome_resolver.py",
-    "src/engines/backtest_comparator.py",
-    "src/engines/koocore_adapter.py",
-    "src/agents/cross_engine_synthesizer.py",
-    "src/agents/cross_engine_verifier.py",
-    "src/utils/trading_calendar.py",
-]
+omit = ["src/data/*_client.py"]
 
 [tool.coverage.report]
 fail_under = 65
@@ -101,10 +47,7 @@ skip_empty = true
 [tool.ruff]
 target-version = "py312"
 line-length = 100
-exclude = ["KooCore-D", "Gemini STST", "scripts"]
+exclude = ["scripts"]
 
 [tool.ruff.lint]
-# E712: SQLAlchemy requires `== False`/`== True` for column comparisons (not `is`)
-# F841: Some unused variables are intentional (e.g., unpacking, future use)
-# E741: Ambiguous variable names (l, O, I) — acceptable in quant context
 ignore = ["E712", "F841", "E741", "F821"]

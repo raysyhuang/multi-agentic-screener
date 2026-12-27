@@ -1,21 +1,19 @@
 name: Pipeline Failure Alert
 
-# Hands-off safety net for the Heroku->GitHub parallel-run window. Fires whenever
-# a "Scheduled Pipelines" run finishes in failure and sends a Telegram ping so a
-# broken GitHub run (or a missing [MAS-GH] alert caused by one) never goes
-# unnoticed. Runs on GitHub infra — no dependency on any local session.
+# Sends a Telegram ping whenever a "MAS Daily" run does not finish, so silence
+# never has to be read as "no trade".
 #
 # workflow_run only triggers from the workflow file on the default branch.
 
 on:
   workflow_run:
-    workflows: ["Scheduled Pipelines (GitHub-hosted)"]
+    workflows: ["MAS Daily"]
     types: [completed]
 
 jobs:
   notify-on-failure:
-    # Only alert on genuine failures (skip success / cancelled / skipped).
-    if: ${{ github.event.workflow_run.conclusion == 'failure' }}
+    # A job that hits its time limit is reported as cancelled, so include that.
+    if: ${{ contains(fromJSON('["failure","cancelled","timed_out","startup_failure"]'), github.event.workflow_run.conclusion) }}
     runs-on: ubuntu-latest
     steps:
       - name: Send Telegram failure alert
@@ -28,12 +26,12 @@ jobs:
           RUN_STARTED: ${{ github.event.workflow_run.run_started_at }}
         run: |
           set -euo pipefail
-          TEXT="[MAS-GH] ⚠️ Scheduled pipeline FAILED
+          TEXT="MAS PAPER: daily job FAILED
           ${RUN_TITLE} (${RUN_EVENT})
           started: ${RUN_STARTED}
           ${RUN_URL}
 
-          The GitHub pipeline did not complete — its [MAS-GH] picks alert may be missing this slot. Check the run, compare against Heroku's [MAS] alert."
+          This is not a 'no trade' message. If a later attempt succeeds, the normal message follows."
           curl -sS --fail -X POST \
             "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
