@@ -1,5 +1,9 @@
 # Paper Sleeve Acceptance Criteria (pre-registered)
 
+> **CLOSED 2026-12-27 by Ray's decision.** Every sleeve this document governs (Sniper, mean reversion, PEAD) was removed
+> from `main`. The PEAD streams were abandoned before a formal read. That is not a pass and not a fail. The text below is
+> kept unchanged as the record.
+
 ## Status
 
 **PRE-REGISTERED — committed 2026-08-16, before the measurement lane produced its first scheduled results.**

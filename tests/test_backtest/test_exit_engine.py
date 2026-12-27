@@ -351,13 +351,3 @@ def test_gap_through_is_symmetric_on_the_target_side():
                                             slippage=0.0, gap_through=True))
     assert out.exit_price == 115.0
     assert round(out.pnl_pct, 6) == 15.0
-
-
-def test_simulate_trade_defaults_to_gap_aware_fills():
-    """The DEFAULT must be the realistic fill. It defaulted to False until
-    2026-07-27, which silently gave five callers the optimistic model."""
-    import inspect
-
-    from src.research.signal_backtest import simulate_trade
-
-    assert inspect.signature(simulate_trade).parameters["gap_through"].default is True

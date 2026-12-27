@@ -90,3 +90,7 @@ skills-lock.json
 *.pem
 *.key
 *.p12
+
+# Daily job worktree (lives on the `ledger` branch) and real fills (never public)
+/ledger/
+fills*.csv
