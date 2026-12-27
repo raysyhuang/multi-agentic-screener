@@ -1,0 +1,258 @@
+{
+ "NasdaqComp_1999-2006": {
+  "hold": {
+   "cagr": -1.7,
+   "sharpe": 0.1,
+   "mdd": -77.9
+  },
+  "vol15": {
+   "cagr": 3.1,
+   "sharpe": 0.28,
+   "mdd": -48.1,
+   "pass": true
+  },
+  "trend200": {
+   "cagr": 4.9,
+   "sharpe": 0.37,
+   "mdd": -50.5,
+   "pass": true
+  }
+ },
+ "SP500_1999-2006": {
+  "hold": {
+   "cagr": 1.7,
+   "sharpe": 0.18,
+   "mdd": -49.1
+  },
+  "vol15": {
+   "cagr": 0.2,
+   "sharpe": 0.08,
+   "mdd": -46.6,
+   "pass": false
+  },
+  "trend200": {
+   "cagr": 0.8,
+   "sharpe": 0.13,
+   "mdd": -26.4,
+   "pass": false
+  }
+ },
+ "DAX_1991-1998": {
+  "hold": {
+   "cagr": 19.2,
+   "sharpe": 1.15,
+   "mdd": -22.6
+  },
+  "vol15": {
+   "cagr": 16.6,
+   "sharpe": 1.19,
+   "mdd": -19.7,
+   "pass": true
+  },
+  "trend200": {
+   "cagr": 17.0,
+   "sharpe": 1.16,
+   "mdd": -18.3,
+   "pass": true
+  }
+ },
+ "SMI_1991-1998": {
+  "hold": {
+   "cagr": 24.3,
+   "sharpe": 1.56,
+   "mdd": -22.9
+  },
+  "vol15": {
+   "cagr": 21.9,
+   "sharpe": 1.57,
+   "mdd": -21.2,
+   "pass": true
+  },
+  "trend200": {
+   "cagr": 22.2,
+   "sharpe": 1.56,
+   "mdd": -19.5,
+   "pass": false
+  }
+ },
+ "CAC_1991-1998": {
+  "hold": {
+   "cagr": 11.6,
+   "sharpe": 0.71,
+   "mdd": -26.9
+  },
+  "vol15": {
+   "cagr": 7.8,
+   "sharpe": 0.58,
+   "mdd": -25.1,
+   "pass": false
+  },
+  "trend200": {
+   "cagr": 8.7,
+   "sharpe": 0.67,
+   "mdd": -22.9,
+   "pass": false
+  }
+ },
+ "FTSE_1991-1998": {
+  "hold": {
+   "cagr": 13.4,
+   "sharpe": 1.05,
+   "mdd": -18.3
+  },
+  "vol15": {
+   "cagr": 12.4,
+   "sharpe": 1.04,
+   "mdd": -17.9,
+   "pass": false
+  },
+  "trend200": {
+   "cagr": 10.1,
+   "sharpe": 0.94,
+   "mdd": -18.5,
+   "pass": false
+  }
+ },
+ "sens": {
+  "0.1/10": {
+   "cagr": 9.5,
+   "sharpe": 0.87,
+   "mdd": -21.8
+  },
+  "0.1/20": {
+   "cagr": 10.0,
+   "sharpe": 0.92,
+   "mdd": -21.3
+  },
+  "0.1/40": {
+   "cagr": 9.1,
+   "sharpe": 0.84,
+   "mdd": -23.7
+  },
+  "0.1/60": {
+   "cagr": 8.7,
+   "sharpe": 0.81,
+   "mdd": -22.7
+  },
+  "0.12/10": {
+   "cagr": 11.0,
+   "sharpe": 0.89,
+   "mdd": -24.7
+  },
+  "0.12/20": {
+   "cagr": 11.2,
+   "sharpe": 0.9,
+   "mdd": -26.4
+  },
+  "0.12/40": {
+   "cagr": 10.3,
+   "sharpe": 0.83,
+   "mdd": -27.2
+  },
+  "0.12/60": {
+   "cagr": 10.3,
+   "sharpe": 0.83,
+   "mdd": -26.0
+  },
+  "0.15/10": {
+   "cagr": 12.8,
+   "sharpe": 0.9,
+   "mdd": -29.6
+  },
+  "0.15/20": {
+   "cagr": 13.2,
+   "sharpe": 0.92,
+   "mdd": -31.0
+  },
+  "0.15/40": {
+   "cagr": 12.2,
+   "sharpe": 0.84,
+   "mdd": -32.9
+  },
+  "0.15/60": {
+   "cagr": 11.9,
+   "sharpe": 0.81,
+   "mdd": -31.3
+  },
+  "0.2/10": {
+   "cagr": 14.6,
+   "sharpe": 0.89,
+   "mdd": -35.5
+  },
+  "0.2/20": {
+   "cagr": 14.9,
+   "sharpe": 0.9,
+   "mdd": -38.9
+  },
+  "0.2/40": {
+   "cagr": 14.0,
+   "sharpe": 0.84,
+   "mdd": -38.5
+  },
+  "0.2/60": {
+   "cagr": 13.8,
+   "sharpe": 0.82,
+   "mdd": -39.2
+  },
+  "0.25/10": {
+   "cagr": 15.9,
+   "sharpe": 0.89,
+   "mdd": -38.6
+  },
+  "0.25/20": {
+   "cagr": 15.3,
+   "sharpe": 0.85,
+   "mdd": -42.2
+  },
+  "0.25/40": {
+   "cagr": 14.4,
+   "sharpe": 0.8,
+   "mdd": -44.5
+  },
+  "0.25/60": {
+   "cagr": 14.7,
+   "sharpe": 0.79,
+   "mdd": -44.8
+  }
+ },
+ "sharpe_diff": {
+  "est": 0.15,
+  "ci": [
+   -0.0,
+   0.31
+  ],
+  "p_gt0": 0.971
+ },
+ "vs_constant_exposure": {
+  "avg_exposure": 0.799,
+  "rule": {
+   "cagr": 13.2,
+   "sharpe": 0.92,
+   "mdd": -31.0
+  },
+  "constant": {
+   "cagr": 12.9,
+   "sharpe": 0.77,
+   "mdd": -45.0
+  },
+  "log_ret_diff_pp_ci": [
+   -2.14,
+   0.29,
+   2.84
+  ]
+ },
+ "forecast_accuracy": {
+  "past20d_vol_vs_next10d_vol_corr": 0.63,
+  "past10d_ret_vs_next10d_ret_corr": -0.01
+ },
+ "tail": {
+  "hold": {
+   "worst_10d": -24.0,
+   "days_below_-3pct": 119
+  },
+  "vol15": {
+   "worst_10d": -11.5,
+   "days_below_-3pct": 29
+  }
+ }
+}

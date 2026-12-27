@@ -1,0 +1,288 @@
+{
+ "E1_stress": {
+  "n": 1275,
+  "dates": 266,
+  "episodes": 33,
+  "net": [
+   0.87,
+   -1.2,
+   3.57
+  ],
+  "vs_ctl": [
+   0.72,
+   0.15,
+   1.42
+  ],
+  "vs_qqq": [
+   0.11,
+   -0.49,
+   0.94
+  ],
+  "win": 55.2,
+  "median": 1.13,
+  "worst": -51.3,
+  "2007-2016": {
+   "n": 666,
+   "net": [
+    0.48,
+    -1.39,
+    3.41
+   ],
+   "vs_ctl": [
+    0.75,
+    -0.07,
+    1.7
+   ],
+   "vs_qqq": [
+    -0.09,
+    -0.72,
+    0.9
+   ]
+  },
+  "2017-2026": {
+   "n": 609,
+   "net": [
+    1.29,
+    -2.15,
+    5.37
+   ],
+   "vs_ctl": [
+    0.68,
+    -0.07,
+    1.82
+   ],
+   "vs_qqq": [
+    0.32,
+    -0.62,
+    1.76
+   ]
+  }
+ },
+ "E1_calm": {
+  "n": 1971,
+  "dates": 1122,
+  "episodes": null,
+  "net": [
+   -0.32,
+   -0.84,
+   0.2
+  ],
+  "vs_ctl": [
+   -0.3,
+   -0.64,
+   0.02
+  ],
+  "vs_qqq": [
+   -0.75,
+   -1.05,
+   -0.46
+  ],
+  "win": 46.6,
+  "median": -0.37,
+  "worst": -34.9,
+  "2007-2016": {
+   "n": 920,
+   "net": [
+    -0.2,
+    -0.98,
+    0.56
+   ],
+   "vs_ctl": [
+    -0.19,
+    -0.58,
+    0.23
+   ],
+   "vs_qqq": [
+    -0.51,
+    -0.86,
+    -0.13
+   ]
+  },
+  "2017-2026": {
+   "n": 1051,
+   "net": [
+    -0.42,
+    -1.13,
+    0.29
+   ],
+   "vs_ctl": [
+    -0.41,
+    -0.91,
+    0.08
+   ],
+   "vs_qqq": [
+    -0.97,
+    -1.43,
+    -0.5
+   ]
+  }
+ },
+ "episodes": {
+  "n": 33,
+  "net_pos": 24,
+  "ex_pos": 22,
+  "max_share": 0.14
+ },
+ "P_hold": {
+  "all": {
+   "cagr": 15.8,
+   "vol": 22.2,
+   "sharpe": 0.77,
+   "mdd": -53.4,
+   "worst_year": -41.7,
+   "neg_years": 3
+  },
+  "2007-2016": {
+   "cagr": 11.5,
+   "vol": 21.6,
+   "sharpe": 0.61,
+   "mdd": -53.4,
+   "worst_year": -41.7,
+   "neg_years": 1
+  },
+  "2017-2026": {
+   "cagr": 20.4,
+   "vol": 22.9,
+   "sharpe": 0.93,
+   "mdd": -35.1,
+   "worst_year": -32.6,
+   "neg_years": 2
+  },
+  "turnover_per_year": 0.05
+ },
+ "P_trend200": {
+  "all": {
+   "cagr": 12.1,
+   "vol": 15.9,
+   "sharpe": 0.8,
+   "mdd": -24.0,
+   "worst_year": -14.8,
+   "neg_years": 5
+  },
+  "2007-2016": {
+   "cagr": 6.9,
+   "vol": 14.5,
+   "sharpe": 0.53,
+   "mdd": -24.0,
+   "worst_year": -10.5,
+   "neg_years": 4
+  },
+  "2017-2026": {
+   "cagr": 17.7,
+   "vol": 17.1,
+   "sharpe": 1.03,
+   "mdd": -23.2,
+   "worst_year": -14.8,
+   "neg_years": 1
+  },
+  "turnover_per_year": 5.9
+ },
+ "P_vol15": {
+  "all": {
+   "cagr": 13.2,
+   "vol": 14.6,
+   "sharpe": 0.92,
+   "mdd": -31.0,
+   "worst_year": -22.4,
+   "neg_years": 3
+  },
+  "2007-2016": {
+   "cagr": 10.2,
+   "vol": 14.2,
+   "sharpe": 0.76,
+   "mdd": -31.0,
+   "worst_year": -22.4,
+   "neg_years": 2
+  },
+  "2017-2026": {
+   "cagr": 16.3,
+   "vol": 15.0,
+   "sharpe": 1.08,
+   "mdd": -21.4,
+   "worst_year": -18.4,
+   "neg_years": 1
+  },
+  "turnover_per_year": 1.98
+ },
+ "P_washout": {
+  "all": {
+   "cagr": 3.7,
+   "vol": 13.4,
+   "sharpe": 0.34,
+   "mdd": -29.6,
+   "worst_year": -20.9,
+   "neg_years": 5
+  },
+  "2007-2016": {
+   "cagr": 3.3,
+   "vol": 13.7,
+   "sharpe": 0.3,
+   "mdd": -28.7,
+   "worst_year": -5.5,
+   "neg_years": 3
+  },
+  "2017-2026": {
+   "cagr": 4.1,
+   "vol": 13.2,
+   "sharpe": 0.37,
+   "mdd": -29.6,
+   "worst_year": -20.9,
+   "neg_years": 2
+  }
+ },
+ "P_80vol15_20washout": {
+  "all": {
+   "cagr": 11.5,
+   "vol": 12.9,
+   "sharpe": 0.91,
+   "mdd": -26.9,
+   "worst_year": -18.8,
+   "neg_years": 2
+  },
+  "2007-2016": {
+   "cagr": 9.0,
+   "vol": 12.6,
+   "sharpe": 0.75,
+   "mdd": -26.9,
+   "worst_year": -18.8,
+   "neg_years": 1
+  },
+  "2017-2026": {
+   "cagr": 14.0,
+   "vol": 13.2,
+   "sharpe": 1.06,
+   "mdd": -18.2,
+   "worst_year": -11.1,
+   "neg_years": 1
+  }
+ },
+ "P_80vol15_only": {
+  "all": {
+   "cagr": 10.6,
+   "vol": 11.7,
+   "sharpe": 0.92,
+   "mdd": -25.5,
+   "worst_year": -18.2,
+   "neg_years": 2
+  },
+  "2007-2016": {
+   "cagr": 8.3,
+   "vol": 11.4,
+   "sharpe": 0.76,
+   "mdd": -25.5,
+   "worst_year": -18.2,
+   "neg_years": 1
+  },
+  "2017-2026": {
+   "cagr": 13.0,
+   "vol": 12.0,
+   "sharpe": 1.08,
+   "mdd": -17.3,
+   "worst_year": -14.8,
+   "neg_years": 1
+  }
+ },
+ "washout_time_invested": 0.183,
+ "washout_avg_exposure": 0.097,
+ "corr_washout_vol15": 0.35
+}
