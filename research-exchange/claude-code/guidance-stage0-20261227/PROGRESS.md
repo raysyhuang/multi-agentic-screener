@@ -1,16 +1,16 @@
 # Builder progress: G-v1.5 pilot and Stage 0 (Claude Code)
 
-`PREREG_v1.5.md` governs. Order of work: `STAGE0_HANDOFF.md`. **No filing downloaded, no model call, $0 spent, no price after 2023-08-31 read.**
+`PREREG_v1.5.md` governs. Order of work: `STAGE0_HANDOFF.md`. **No model call, $0 spent, no price after 2023-08-31 read.**
 
 | Step | State |
 |---|---|
 | 1. Hashes in `SIGNOFF.md` | All match |
-| 1. `SEC_CONTACT` | NOT set on the build machine. **Blocks steps 3b to 8** |
-| 1. Registry row on `main` | PR #139 open, checks pass. **Must merge before any download** |
+| 1. `SEC_CONTACT` | Set locally by Ray |
+| 1. Registry row on `main` | Merged, `04b1661` |
 | 2. Delisting-return citations | Supported, see below. No new version needed |
 | 3a. Denominator from local vendor data | First pass done, see below |
-| 3b. Check the links against the companies' own filings; 200-name check | Needs SEC access |
-| 4 to 8 | Not started |
+| 3b. Links, releases found, 200-name check | **Pass so far**, see below |
+| 4 to 8 | Pilot being prepared |
 
 ## Delisting returns (section 5)
 
@@ -43,3 +43,25 @@ Common stock, unadjusted close >= $5 and 20-session mean dollar volume >= $5m be
 1. **Same-day price fallback: fixed.** 1 of 1,677 sessions used it (2017-01-03, where the unadjusted archive starts). That session now qualifies nobody, and any other gap stops
    the script. Rerun: one company-quarter fewer, already reflected above.
 2. **Foreign companies: agreed.** Step 3b will report the release-found rate with and without them and judge the approved one. If it fails only because of them: STOP and tell Ray.
+
+## Step 3b: links against SEC records
+
+Source: SEC bulk submissions file of 2026-12-26, SHA-256 `a3f5e97b...d0b8cb39d`. Code: `link_check.py`, `identity_check.py`. Filing lists only, no prices.
+A company-quarter counts as linked if the vendor's CIK filed 8-K, 10-Q, 10-K, 6-K, 20-F or 40-F around that quarter AND its SEC name (current or former) matches the vendor's.
+
+| Year | Company-quarters | Linked | Linked, later stopped trading | Item 2.02 found (approved measure) | Without foreign filers |
+|---|---:|---:|---:|---:|---:|
+| 2017 | 9,790 | 96.5% | 91.6% | 90.5% | 95.8% |
+| 2018 | 10,138 | 96.9% | 91.9% | 89.9% | 95.2% |
+| 2019 | 9,700 | 97.5% | 92.7% | 90.6% | 95.7% |
+| 2020 | 10,320 | 98.4% | 93.5% | 87.9% | 93.6% |
+| 2021 | 12,788 | 98.7% | 93.4% | 84.7% | 91.1% |
+| 2022 | 11,109 | 99.4% | 97.1% | 88.2% | 94.9% |
+| 2023 to August | 7,781 | 99.6% | 97.5% | 88.9% | 95.5% |
+| All | 71,626 | **98.2%** (needs 95%) | 92.9% | lowest year **84.7%** (needs 80%) | 94.4% |
+
+- Not linked: 892 where the CIK filed nothing around then, 260 where names differ, 168 without a CIK. Some vendor CIKs are plainly wrong (Yahoo points to FieldPoint Petroleum).
+  About 20 of the 46 companies with differing names are only abbreviations ("Air Prod Chem"). Nothing was repaired; all count as not linked.
+- **Weak spot:** links for names that later stopped trading are below 95% in 2017-2021. The approved rule is on the total, so it passes, but the unlinked rows lean towards dead companies.
+- **200-name check: 200 of 200 right (needs 190).** Random linked companies that later stopped trading, seed 20261227. 195 have the ticker printed in their own report from that time;
+  I read all 195 quotes. For 5 (GGP, SSRI, AGU, NVDQ, SLW) the document gave no ticker, and I accepted the matching company name. `identity_check_200.csv`.
