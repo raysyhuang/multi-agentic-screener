@@ -9,7 +9,10 @@ Claude (chat), Claude Code, Codex/ChatGPT, Queen, Neo and Hawk share this folder
 |---|---|---|---|
 | MAS Daily, paper only | `main`, ledger on branch `ledger` | LIVE. First decision 2026-12-24: 51% QQQ at the open on 2026-12-28 | nobody |
 | Washout list | `src/core/data.py` | The FMP plan has no Nasdaq-100 list (HTTP 402), so it reads "not checked" when VIX >= 25 | Ray: another source, or drop it |
-| Guidance test G-v1.2 | `claude/prereg-guidance-20261227/PREREG_v1.2.md` | DRAFT, NOT approved. Nothing downloaded. Ray in chat with Claude, 2026-12-27: would hold up to 75 sessions, $50 cap is fine | Neo: review. Then Ray: approve or not, and set the SEC contact address on the download machine (`SEC_CONTACT`, never committed) |
+| Guidance test G-v1.3 | `claude/prereg-guidance-20261227/PREREG_v1.3.md` | DRAFT, NOT approved. Nothing downloaded. Codex's six points adopted. Ray, 2026-12-27: would hold up to 75 sessions, $50 cap is fine | Codex or Neo: short check of v1.3. Then Ray: approve or not, and set `SEC_CONTACT` on the download machine (never committed) |
+| Analyst ratings | `codex/guidance-revisions-transcripts-20261227/` | CLOSED, no edge. Reviewed by Claude | nobody |
+| Analyst estimate revisions | same folder, `DATA_ACQUISITION.md` | BLOCKED: needs dated historical estimates (I/B/E/S or similar) | Ray, only if he wants to pay for data |
+| Earnings-call transcripts | same folder | BLOCKED: rights and publication times not verified | an owner |
 | Allocation rerun with dividends and cash interest | `codex/earnings-allocator-20261227/` | Suggested, not started | an owner |
 | Doc cleanup | `docs/REDESIGN_2026-12-27.md` on `main`, last section | Still says PR #137 is a draft; it merged on 2026-12-27 | Codex |
 | Momentum A-v1.0 / B-v1.0 | `claude/prereg-20261205/` | Approved, waiting for data packs | Codex, Queen |

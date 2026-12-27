@@ -1,0 +1,138 @@
+{
+ "policy_id": "G-v1.3",
+ "status": "DRAFT_NOT_APPROVED",
+ "capital": 0,
+ "universe": {
+  "min_price_as_traded": 5,
+  "min_dollar_volume_20d": 5000000,
+  "types": [
+   "CS"
+  ]
+ },
+ "signal": {
+  "metric": "full_year_revenue_midpoint",
+  "raise_min": 0.01,
+  "cut_max": -0.01,
+  "max_prior_age_days": 200,
+  "eps_cut_disqualifies": true,
+  "deal_excluded": true
+ },
+ "claims": {
+  "CNE": {
+   "exit": "close_of_next_release_reaction_session",
+   "cap_sessions": 75,
+   "min_effect": 0.015
+  }
+ },
+ "entry": "open_after_reaction_session",
+ "costs_round_trip": {
+  "high_dv": 0.002,
+  "mid_dv": 0.004,
+  "low_dv": 0.008,
+  "stress_multiple": 2
+ },
+ "peers": {
+  "max": 5,
+  "reaction_session_window": [
+   -3,
+   0
+  ],
+  "caliper_sd": 0.5,
+  "match_on": [
+   "vol20_pre",
+   "reaction_return"
+  ],
+  "same_dollar_volume_third": true,
+  "include_classes": [
+   "HOLD",
+   "NONE"
+  ]
+ },
+ "stage0": {
+  "cik_link_min": 0.95,
+  "release_found_min_any_year": 0.8,
+  "filter_audit_n": 100,
+  "filter_misses_max": 3,
+  "raise_events_min": 3000,
+  "months_min": 72,
+  "peer_coverage_min": 0.85,
+  "last_price_allowed": "close_of_R",
+  "audit_raise_n": 150,
+  "audit_raise_precision_min": 0.95,
+  "audit_raise_change_within_points": 0.2,
+  "audit_raise_change_accuracy_min": 0.95,
+  "audit_random_n": 150,
+  "audit_random_missed_raise_max": 0.1,
+  "audit_random_range_accuracy_min": 0.95,
+  "audit_random_min_true_raises": 40,
+  "audit_hard_cases_n": 60,
+  "audit_hard_cases_false_raise_max": 3,
+  "disappeared_names_checked": 200
+ },
+ "stage1": {
+  "window": [
+   "2017-01-01",
+   "2023-08-31"
+  ],
+  "halves": [
+   [
+    "2017-01-01",
+    "2019-12-31"
+   ],
+   [
+    "2020-01-01",
+    "2023-08-31"
+   ]
+  ],
+  "ci": 0.95,
+  "block_months": 3,
+  "draws": 10000,
+  "seed": 20261227,
+  "drop_top_companies": 10,
+  "doubled_cost_gate_on": "D2"
+ },
+ "stage2_locked": {
+  "window": [
+   "2024-01-01",
+   "2026-09-30"
+  ],
+  "min_share_of_stage1_effect": 0.5,
+  "pooled_ci": 0.95,
+  "min_events": 800,
+  "min_months": 24,
+  "label": "REPLICATED"
+ },
+ "previous_guidance_items": [
+  "2.02",
+  "7.01",
+  "8.01"
+ ],
+ "event_items": [
+  "2.02"
+ ],
+ "extraction": {
+  "model": "claude-haiku-5-5",
+  "mode": "batch",
+  "pilot_releases": 300,
+  "pilot_year": 2016,
+  "pilot_cap_usd": 5,
+  "total_cap_usd": 50
+ },
+ "interim_mention_without_number": "next_event_class_NONE",
+ "described_only": {
+  "C10": {
+   "exit": "close_of_10th_session"
+  }
+ },
+ "reaction_session": {
+  "public_time": "acceptance; after 17:30 ET -> 06:00 ET next business day",
+  "rule": "first regular session opening >= 5 minutes after public time"
+ },
+ "delisting_return_without_payout": {
+  "NYSE": -0.3,
+  "NYSE_AMERICAN": -0.3,
+  "NASDAQ": -0.55,
+  "stress": -1.0
+ },
+ "unresolved_max": 0.01
+}
