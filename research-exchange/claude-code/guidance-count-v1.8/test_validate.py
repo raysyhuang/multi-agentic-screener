@@ -23,7 +23,7 @@ t("whole range in brackets",why("EPS (0.40 - 0.30)",-.4,-.3),"sign cannot be set
 t("capital letters",why("The Company expects EPS of $2.25 to $2.75",2.25,2.75,"Today the Company expects EPS of $2.25 to $2.75"),("2.25","2.75")); t("changed words",why("Company expects EPS of $2.25 to $2.75",2.25,2.75,"Company now expects EPS of $2.25 to $2.75"),"quote not in passage")
 t("dash and quote marks",why("company's EPS $1.20 - $1.30",1.2,1.3,"company’s EPS $1.20 – $1.30"),("1.2","1.3"))
 t("number absent",why("EPS of $1.20 to $1.30",1.2,1.4),"number not in quote"); t("cents",why("EPS of 45 to 50 cents",.45,.5),("0.45","0.5")); t("footnote digit",why("EPS $13.40 - $14.702",13.4,14.7),("13.4","14.7"))
-t("percent is no amount",why("growth in adjusted EPS of 8-10 percent",8,10),"number not in quote"); t("percent beside an amount",why("EPS of $8.00 to $10.00, up 8% to 10%",8,10),("8","1E+1"))
+t("percent is no amount",why("growth in adjusted EPS of 8-10 percent",8,10),"number not in quote"); t("percent beside an amount",why("EPS of $8.00 to $10.00, up 8% to 10%",8,10),("8","10"))
 t("year absent",why("EPS of $1.20 to $1.30",1.2,1.3,fiscal_year=2020),"year not in its quote"); t("year quote invented",why("EPS of $1.20 to $1.30",1.2,1.3,year_quote="full year 2019"),"year quote not in passage")
 t("two-digit year",clean(dict(items=[I("FY19 EPS of $1.20 to $1.30",1.2,1.3,year_quote="FY19")]),"FY19 EPS of $1.20 to $1.30")[1],[]); t("no year stays, as null",why("EPS of $1.20 to $1.30",1.2,1.3,fiscal_year=None,year_quote=None),("1.2","1.3"))
 print(sum(R),"of",len(R)); assert all(R)
