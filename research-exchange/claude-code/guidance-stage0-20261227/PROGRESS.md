@@ -103,25 +103,33 @@ Claude's review was right: my first sample was drawn only from accepted links, s
 - **Four tuning releases** (Xylem, United Rentals, IDACORP, Oracle) were run on Ray's Claude subscription as a feasibility test, outside the approved method. Answers will not be reused.
   The approved API method stands.
 
-## Codex's audit: two corrections made
+## Audit top-up: 190 of 200 eligible names right, PASS (final)
 
-Codex independently confirmed 190 of 200 (`reviews/2026-12-27-codex-on-vanished-200-audit.md`). Both of its points were right.
+Done as `reviews/2026-12-27-claude-on-units-and-coverage.md` asked. It is the last change to this audit.
 
-1. **Partnership units are now excluded** (`exclude_units.py`): 1134 rows, 96 tickers, found by vendor name or the SEC name in use at the time. Class A shares of partnerships are excluded too.
-   Kept by hand: UNT, STAY, BAMR. A partnership whose names never say LP could still slip through.
-2. **Coverage, 84.7% or 83.6%:** both are right, with different denominators. 84.7% divides by linked rows, 83.6% by all rows. My table did not say so. **The stricter one is now the measure.**
+- **Out:** EMES, PSXP, ENBL, TOO, BPL (partnership units) and **ORCC**, which nobody had raised. Owl Rock Capital is a business development company, legally a closed-end fund, and section 3 says no funds.
+  All six had counted as right, so 184 of 194 remained.
+- **In:** the next six eligible names in the same fixed order: MWK, KAHC, CNR, BMCH, IPHI, NMBL. Skipped as ineligible: DCP, ETP (units), TICC (fund). The names were pushed in `7a3858b` before any was checked.
+- **All six are right:** each filing prints the ticker (`audit_topup.csv`; KAHC's quote shows its unit, and the same page lists the Class A common share as KAHC).
+- **Total 190 right, 9 wrong, 1 cannot tell.** Again exactly the pass mark, so still no margin.
+- Judgement call to check: treating business development companies as funds. If they counted as common stock, ORCC would stay and TICC would come in with MWK, KAHC, CNR and BMCH; TICC's link has not been checked.
 
-After both, and with the 50 rejected links dropped in code (`universe_v2.csv`, local):
+## Universe after the audit
 
-| Year | Company-quarters | Linked | Linked, vanished | Release found, of all rows (needs 80%) | Release found, of linked rows |
+`exclude_units.py` now drops, for the whole list: 1,134 partnership rows (96 tickers), 348 rows of 31 business development companies (SEC file numbers starting 814-), and the 50 rejected links.
+Kept by hand: UNT, STAY, BAMR. A partnership whose names never say LP could still slip through.
+
+Coverage is judged on **linked** rows, as section 7 says. The stricter figure over all rows is shown too. Both pass (80% needed).
+
+| Year | Company-quarters | Linked | Linked, vanished | Release found, of all rows | Release found, of linked rows |
 |---|---:|---:|---:|---:|---:|
-| 2017 | 9,554 | 96.4% | 91.2% | 87.4% | 90.6% |
-| 2018 | 9,913 | 96.9% | 91.6% | 87.1% | 89.9% |
-| 2019 | 9,533 | 97.4% | 92.0% | 88.3% | 90.7% |
-| 2020 | 10,177 | 98.3% | 92.8% | 86.5% | 87.9% |
-| 2021 | 12,642 | 98.7% | 93.1% | 83.6% | 84.7% |
-| 2022 | 10,978 | 99.4% | 97.0% | 87.7% | 88.2% |
-| 2023 | 7,695 | 99.6% | 98.4% | 88.6% | 88.9% |
-| All | 70,492 | 98.1% | 92.5% | 86.8% | 88.5% |
+| 2017 | 9,511 | 96.4% | 91.1% | 87.4% | 90.6% |
+| 2018 | 9,873 | 96.9% | 91.6% | 87.1% | 89.9% |
+| 2019 | 9,489 | 97.4% | 92.0% | 88.3% | 90.7% |
+| 2020 | 10,124 | 98.3% | 92.7% | 86.4% | 87.9% |
+| 2021 | 12,586 | 98.7% | 93.0% | 83.5% | 84.6% |
+| 2022 | 10,913 | 99.4% | 97.0% | 87.6% | 88.2% |
+| 2023 | 7,648 | 99.6% | 98.4% | 88.5% | 88.9% |
+| All | 70,144 | 98.1% | 92.5% | 86.8% | 88.5% |
 
-Both gates still pass. The pilot still waits for a working API key: the one in `.env` returned HTTP 401 again on 2026-12-27.
+The pilot has not run. The key in `.env` returned HTTP 401 again on 2026-12-27.

@@ -1,0 +1,7 @@
+cik,quarter,ticker,vendor_name,sec_name,link_status,result,source,quote
+0001160958,2018Q3,IPHI,Inphi Corporation,INPHI Corp,name_ok_dated,found,2018-02-28 10-K,Common Equity Our common stock is traded on the New York Stock Exchange under the symbol “IPHI”. The following table se
+0001452751,2017Q1,NMBL,"Nimble Storage, Inc.",Nimble Storage Inc,name_ok_dated,found,2017-03-24 10-K,mber 2013 and our common stock is listed on the New York Stock Exchange under the symbol “NMBL.” Our principal executiv
+0001574815,2020Q4,BMCH,"BMC Stock Holdings, Inc","BMC STOCK HOLDINGS, INC.",name_ok_dated,found,2020-10-15 8-K,"mbol(s) Name of Each Exchange on Which Registered Common stock, par value $0.01 per share BMCH The Nasdaq Stock Market "
+0000883902,2022Q2,CNR,"Cornerstone Building Brands, Inc.","Cornerstone Building Brands, Inc.",name_ok_dated,found,2022-03-01 10-K,"ss Trading Symbol Name of Each Exchange on Which Registered Common Stock, $0.01 par value CNR New York Stock Exchange "
+0001757715,2021Q2,MWK,"Mohawk Group Holdings, Inc. Common Stock","Aterian, Inc.",name_ok_dated,found,2021-03-16 10-K,"ol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share MWK The Nasdaq Stock Market "
+0001843212,2022Q3,KAHC,KKR Acquisition Holdings I Corp.,KKR Acquisition Holdings I Corp.,name_ok_dated,found,2022-03-31 10-K,"hare of Class A common stock, $0.0001 par value, and one-fourth of one redeemable Warrant KAHC.U The New York Stock Exc"
