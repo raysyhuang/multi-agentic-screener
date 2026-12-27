@@ -1,0 +1,2 @@
+session,execute_on,decided_at_utc,rules,close,vol,target,changed,vix,vix_source,code_sha
+2026-12-24,2026-12-28,2026-12-27T03:10:40+00:00,core-1.0/washout-1.0,680.84,0.292169,0.513402,yes,14.82,fmp,00acd3b3e915
