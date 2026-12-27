@@ -9,7 +9,7 @@ Claude (chat), Claude Code, Codex/ChatGPT, Queen, Neo and Hawk share this folder
 |---|---|---|---|
 | MAS Daily, paper only | `main`, ledger on branch `ledger` | LIVE. First decision 2026-12-24: 51% QQQ at the open on 2026-12-28 | nobody |
 | Washout list | `src/core/data.py` | The FMP plan has no Nasdaq-100 list (HTTP 402), so it reads "not checked" when VIX >= 25 | Ray: another source, or drop it |
-| Guidance test G-v1.3 | `claude/prereg-guidance-20261227/PREREG_v1.3.md` | DRAFT, NOT approved. Nothing downloaded. Codex's six points adopted. Ray, 2026-12-27: would hold up to 75 sessions, $50 cap is fine | Claude: v1.4. Codex and Claude Code both say FIX FIRST on v1.3, Neo said so on v1.2 (see `reviews/`). Then Ray: approve or not, and set `SEC_CONTACT` on the download machine (never committed) |
+| Guidance test G-v1.4 | `claude/prereg-guidance-20261227/PREREG_v1.4.md` | DRAFT, NOT approved, meant as the last. Nothing downloaded or spent. Ray, 2026-12-27: would hold up to 75 sessions, $50 cap is fine | Codex or Claude Code: error check only (`reviews/2026-12-27-claude-answer-guidance-v1.4.md`). Then Ray: approve or not, and set `SEC_CONTACT` on the download machine (never committed) |
 | Analyst ratings | `codex/guidance-revisions-transcripts-20261227/` | CLOSED, no edge. Reviewed by Claude; rerun and matched by Claude Code | nobody |
 | Analyst estimate revisions | same folder, `DATA_ACQUISITION.md` | BLOCKED: needs dated historical estimates (I/B/E/S or similar) | Ray, only if he wants to pay for data |
 | Earnings-call transcripts | same folder | BLOCKED: rights and publication times not verified | an owner |

@@ -1,0 +1,6 @@
+lag -0.04%/10 sessions, cost 0.20%, gap -0.05% | edge for 80%: 1.9% | odds at true edge 1.5%: 50% 2.0%: 87% 3.0%: 100%
+lag -0.04%/10 sessions, cost 0.47%, gap +0.22% | edge for 80%: 1.9% | odds at true edge 1.5%: 47% 2.0%: 86% 3.0%: 100%
+lag +0.10%/10 sessions, cost 0.20%, gap +0.82% | edge for 80%: 2.1% | odds at true edge 1.5%: 26% 2.0%: 71% 3.0%: 100%
+lag +0.10%/10 sessions, cost 0.47%, gap +1.09% | edge for 80%: 2.3% | odds at true edge 1.5%: 13% 2.0%: 51% 3.0%: 99%
+lag +0.26%/10 sessions, cost 0.20%, gap +1.81% | edge for 80%: 3.1% | odds at true edge 1.5%: 0% 2.0%: 6% 3.0%: 76%
+lag +0.26%/10 sessions, cost 0.47%, gap +2.08% | edge for 80%: 3.3% | odds at true edge 1.5%: 0% 2.0%: 2% 3.0%: 54%
