@@ -1,0 +1,23 @@
+{
+ "policy_id": "G-v1.6-pilot",
+ "status": "DRAFT_NOT_APPROVED",
+ "scope": "2016 pilot only; all other rules from G-v1.5",
+ "base_policy_sha256": "8d874d75f36ece2cc7ff38dd81394f4e4aff5822ccca4921a1c59ba7afa0066a",
+ "schema_sha256": "574ee0540c6b0c1263660fbf8b61ae6d45f6397bb93a866316e8dcdef5a20ebf",
+ "extraction": {
+  "model": "gpt-6-luna",
+  "mode": "codex_exec_chatgpt_signin",
+  "effort": "low",
+  "web_search": "disabled",
+  "shell_tool": false,
+  "tool_use_in_call": "REJECT_RECORD",
+  "parallel_calls": 1,
+  "max_calls_total": 500,
+  "extra_spend_usd": 0,
+  "usage_limit_reached": "WAIT_AND_RESUME",
+  "substitute_model": "STOP"
+ },
+ "labels": {"seed": 20261229, "min_releases": 100, "min_true_guidance": 40, "labeller": "fresh Claude Code session, blind; not GPT-based", "ray_checks": 30},
+ "pass": {"found_min": 0.90, "exact_min": 0.95, "invented_max": 0.05, "repeat_n": 50, "repeat_class_changes_max": 2, "invalid_or_tool_max": 0.01},
+ "full_run_allowed": false
+}
