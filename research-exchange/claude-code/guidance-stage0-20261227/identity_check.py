@@ -1,13 +1,16 @@
-"""G-v1.5 section 3: 200 companies that later stopped trading. Is the ticker printed in the linked company's own 10-K/10-Q of that time?
+"""G-v1.5 section 3, second audit: 200 tickers drawn from ALL that later stopped trading, linked or not (the first audit wrongly drew only from accepted links).
+Unit: ticker, then one random quarter. This script only gathers evidence; each case is settled by hand as right, wrong or cannot tell. Only "right" counts.
+Is the ticker printed in the linked company's own 10-K/10-Q of that time?
 Usage: MAS_ROOT=... identity_check.py link_check.csv submissions.zip outdir . Random sample, fixed seed, one quarter per company."""
 import sys,os,csv,json,zipfile,random,re,html
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from sec_client import open_url
 L,Z,OUT=sys.argv[1:4]; z=zipfile.ZipFile(Z); by={}
 for r in csv.DictReader(open(L)):
-    if r["later_stopped"]=="1" and r["status"].startswith("name_ok"): by.setdefault(r["cik"],[]).append(r)
-rng=random.Random(20261227); S=[rng.choice(by[c]) for c in rng.sample(sorted(by),200)]
+    if r["later_stopped"]=="1": by.setdefault(r["ticker"],[]).append(r)
+rng=random.Random(20261228); S=[rng.choice(by[c]) for c in rng.sample(sorted(by),200)]
 def pick(r):
+    if not r["cik"]: return []
     j=json.loads(z.read(f"CIK{int(r['cik']):010d}.json")); P=[j["filings"]["recent"]]+[json.loads(z.read(f["name"])) for f in j["filings"]["files"] if f["filingTo"]>="2016-01-01" and f["filingFrom"]<="2024-06-30"]
     q=int(r["quarter"][:4])*4+int(r["quarter"][5]); c=[]
     for p in P:
@@ -34,7 +37,7 @@ def look(x):
     return r,"not_found",last if cs else "no filing",""
 sel=[(r,pick(r)) for r in S]
 with ThreadPoolExecutor(6) as ex: res=list(ex.map(look,sel))
-w=csv.writer(open(OUT+"/identity_check.csv","w")); w.writerow("cik quarter ticker vendor_name sec_name result source quote".split())
-for r,a,b,q in res: w.writerow((r["cik"],r["quarter"],r["ticker"],r["vendor_name"],r["sec_name"],a,b,q))
-n=[x for x in res if x[1]!="found"]; print("found",200-len(n),"not found",len(n))
-for r,a,b,q in n: print(" ",r["quarter"],r["ticker"],"|",r["vendor_name"],"|",r["sec_name"],"|",b)
+w=csv.writer(open(OUT+"/identity_check_v2.csv","w")); w.writerow("cik quarter ticker vendor_name sec_name link_status result source quote".split())
+for r,a,b,q in res: w.writerow((r["cik"],r["quarter"],r["ticker"],r["vendor_name"],r["sec_name"],r["status"],a,b,q))
+n=[x for x in res if x[1]!="found"]; print("tickers that later stopped trading",len(by)); print("found",200-len(n),"not found",len(n))
+for r,a,b,q in n: print(" ",r["cik"],r["status"],r["quarter"],r["ticker"],"|",r["vendor_name"],"|",r["sec_name"],"|",b)

@@ -9,7 +9,7 @@ Do not record:
 - wording from legal or forward-looking-statement notices
 
 Fields:
-- accession: copy the accession given.
+- accession: copy the ID given.
 - metric: revenue or eps. period_type: full_year.
 - fiscal_year_label: the year as written, for example "fiscal 2016", "full year 2016", "2016".
 - basis: for revenue, "gaap" only if the text calls that guidance GAAP; "non_gaap" if it says adjusted or non-GAAP; "organic" or "constant_currency" if the text says so; otherwise "unstated". For EPS, "gaap" if the text says GAAP, reported, or net income/earnings per share without any adjustment wording; "non_gaap" if it says adjusted, non-GAAP, core, operating or excluding items; otherwise "unstated".
