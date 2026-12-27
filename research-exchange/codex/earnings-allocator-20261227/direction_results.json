@@ -1,0 +1,208 @@
+{
+  "counts": {
+    "reports": 53126,
+    "invalid_fundamentals": 8211,
+    "warmup_or_truncated": 2648,
+    "liquidity_or_feature_missing": 9000,
+    "missing_entry_exit": 59,
+    "accepted": 33208
+  },
+  "provenance": {
+    "polygon_parquet_sha256": "2d04af2db42ab0519614522a7e8cbd0f38d9532c01b26c34f4e3933e07d25e0c",
+    "earnings_input_stream_sha256": "df16adeac9b8a3b9ea967f1869c2fc9845c071a6321223ac0e0fce38faa0b09a",
+    "price_rows": 3219830,
+    "price_tickers": 4722,
+    "first_session": "2023-07-10",
+    "last_session": "2026-09-18"
+  },
+  "results": {
+    "2025": {
+      "train_n": 13809,
+      "all": {
+        "n": 10917,
+        "hit_rate": 0.09260785930200605,
+        "win_rate_net": 0.49537418704772374,
+        "mean_net": -0.0020672430435113623,
+        "mean_net_50bp": -0.005067243043511363,
+        "mean_spy": 0.0014856151040734383,
+        "mean_excess_same_cost": -0.0015528581475848006,
+        "excess_ci_month_block": [
+          -0.006571049062014493,
+          0.005689230486329924
+        ],
+        "median_net": -0.0005666666666666025,
+        "top_contributor": "NUTX",
+        "excess_without_top": -0.001659250612457302,
+        "months": 12,
+        "unique_symbols": 3113
+      },
+      "price": {
+        "n": 932,
+        "hit_rate": 0.07832618025751073,
+        "win_rate_net": 0.4721030042918455,
+        "mean_net": -0.00794134123895962,
+        "mean_net_50bp": -0.010941341238959621,
+        "mean_spy": 0.00039413461998845823,
+        "mean_excess_same_cost": -0.00633547585894808,
+        "excess_ci_month_block": [
+          -0.01434948286050174,
+          0.002108597345051674
+        ],
+        "median_net": -0.0035582482422161204,
+        "top_contributor": "GH",
+        "excess_without_top": -0.006887172930343472,
+        "months": 12,
+        "unique_symbols": 599,
+        "selection_fraction": 0.0853714390400293,
+        "spearman_excess": 0.03351527410805349,
+        "predicted_excess_selected": 0.001426350219702299
+      },
+      "combined": {
+        "n": 916,
+        "hit_rate": 0.08187772925764192,
+        "win_rate_net": 0.48253275109170307,
+        "mean_net": -0.007739515025374472,
+        "mean_net_50bp": -0.010739515025374471,
+        "mean_spy": 7.824373857742379e-05,
+        "mean_excess_same_cost": -0.005817758763951898,
+        "excess_ci_month_block": [
+          -0.015547086499769075,
+          0.0038506129084476736
+        ],
+        "median_net": -0.0022424749163879026,
+        "top_contributor": "GH",
+        "excess_without_top": -0.0063779806919691,
+        "months": 12,
+        "unique_symbols": 612,
+        "selection_fraction": 0.08390583493633783,
+        "spearman_excess": 0.03711566324145837,
+        "predicted_excess_selected": 0.0015601702907265128
+      }
+    },
+    "2026": {
+      "train_n": 24746,
+      "all": {
+        "n": 8441,
+        "hit_rate": 0.10235754057576117,
+        "win_rate_net": 0.4779054614382182,
+        "mean_net": 0.0009509708346858059,
+        "mean_net_50bp": -0.002049029165314194,
+        "mean_spy": 0.006795184889633341,
+        "mean_excess_same_cost": -0.0038442140549475364,
+        "excess_ci_month_block": [
+          -0.013857880081277427,
+          0.006781001438287708
+        ],
+        "median_net": -0.0032332990750255624,
+        "top_contributor": "MRAM",
+        "excess_without_top": -0.004003791602426136,
+        "months": 9,
+        "unique_symbols": 3080
+      },
+      "price": {
+        "n": 638,
+        "hit_rate": 0.11755485893416928,
+        "win_rate_net": 0.47962382445141066,
+        "mean_net": 0.008176728060016202,
+        "mean_net_50bp": 0.0051767280600162014,
+        "mean_spy": 0.004000032411125626,
+        "mean_excess_same_cost": 0.0061766956488905735,
+        "excess_ci_month_block": [
+          -0.008078851844044475,
+          0.016409866722529285
+        ],
+        "median_net": -0.002409323899810521,
+        "top_contributor": "ARCT",
+        "excess_without_top": 0.004869536664185342,
+        "months": 9,
+        "unique_symbols": 560,
+        "selection_fraction": 0.07558346167515698,
+        "spearman_excess": 0.017275575263022966,
+        "predicted_excess_selected": 0.0003310424545131829
+      },
+      "combined": {
+        "n": 548,
+        "hit_rate": 0.11678832116788321,
+        "win_rate_net": 0.5054744525547445,
+        "mean_net": 0.011295661311528059,
+        "mean_net_50bp": 0.00829566131152806,
+        "mean_spy": 0.002593187844924016,
+        "mean_excess_same_cost": 0.010702473466604046,
+        "excess_ci_month_block": [
+          -0.006665609083723248,
+          0.022941093006211458
+        ],
+        "median_net": 0.0012924497528418195,
+        "top_contributor": "ARCT",
+        "excess_without_top": 0.009188516436550078,
+        "months": 9,
+        "unique_symbols": 479,
+        "selection_fraction": 0.06492121786518185,
+        "spearman_excess": 0.008583960936973726,
+        "predicted_excess_selected": 0.0008954700792205691
+      }
+    },
+    "pooled": {
+      "all": {
+        "n": 19358,
+        "hit_rate": 0.09685917966732101,
+        "win_rate_net": 0.48775699969005065,
+        "mean_net": -0.0007511595976046419,
+        "mean_net_50bp": -0.003751159597604642,
+        "mean_spy": 0.0038008376766486595,
+        "mean_excess_same_cost": -0.002551997274253302,
+        "excess_ci_month_block": [
+          -0.008010360822676362,
+          0.003484186157814362
+        ],
+        "median_net": -0.0019360049528237538,
+        "top_contributor": "MRAM",
+        "excess_without_top": -0.0026169972189879587,
+        "months": 21,
+        "unique_symbols": 3427
+      },
+      "price": {
+        "n": 1570,
+        "hit_rate": 0.09426751592356689,
+        "win_rate_net": 0.4751592356687898,
+        "mean_net": -0.0013914506575923766,
+        "mean_net_50bp": -0.004391450657592376,
+        "mean_spy": 0.0018594612382977027,
+        "mean_excess_same_cost": -0.0012509118958900802,
+        "excess_ci_month_block": [
+          -0.0093164034806987,
+          0.006131328852956974
+        ],
+        "median_net": -0.0030870291167366375,
+        "top_contributor": "ARCT",
+        "excess_without_top": -0.0017863407555471949,
+        "months": 21,
+        "unique_symbols": 937,
+        "selection_fraction": 0.08110341977477012,
+        "spearman_excess": 0.004176035151810202,
+        "predicted_excess_selected": 0.0009812506310458303
+      },
+      "combined": {
+        "n": 1464,
+        "hit_rate": 0.09494535519125682,
+        "win_rate_net": 0.491120218579235,
+        "mean_net": -0.0006143260686650564,
+        "mean_net_50bp": -0.0036143260686650565,
+        "mean_spy": 0.0010196299204612575,
+        "mean_excess_same_cost": 0.00036604401087368606,
+        "excess_ci_month_block": [
+          -0.00959711342833872,
+          0.009196678627931117
+        ],
+        "median_net": -0.0005848309219030883,
+        "top_contributor": "ARCT",
+        "excess_without_top": -0.0002070735044340709,
+        "months": 21,
+        "unique_symbols": 924,
+        "selection_fraction": 0.07562764748424423,
+        "spearman_excess": 0.006260735638428258,
+        "predicted_excess_selected": 0.0013113617416109
+      }
+    }
+  }
+}
