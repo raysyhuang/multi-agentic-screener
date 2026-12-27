@@ -1,0 +1,470 @@
+{
+ "live": {
+  "verdict": "FAIL",
+  "checks": {
+   "1_trades": true,
+   "2_edge": false,
+   "3_halves": false,
+   "4_beats_spy": false,
+   "5_no_top10": false,
+   "6_book": false
+  },
+  "all": {
+   "n": 13393,
+   "win": 47.6,
+   "net": -0.149,
+   "median": -0.2,
+   "control": -0.175,
+   "excess": 0.027,
+   "spy": 0.06
+  },
+  "ci975": {
+   "net": [
+    -0.368,
+    0.072
+   ],
+   "excess": [
+    -0.122,
+    0.204
+   ],
+   "vs_spy": [
+    -0.395,
+    -0.001
+   ]
+  },
+  "halves": {
+   "2017-2021": {
+    "n": 6398,
+    "win": 48.1,
+    "net": -0.124,
+    "median": -0.2,
+    "control": -0.057,
+    "excess": -0.067,
+    "spy": 0.06
+   },
+   "2022-2026": {
+    "n": 6995,
+    "win": 47.1,
+    "net": -0.171,
+    "median": -0.231,
+    "control": -0.284,
+    "excess": 0.113,
+    "spy": 0.059
+   }
+  },
+  "regime": {
+   "bull": {
+    "n": 11770,
+    "win": 46.9,
+    "net": -0.213,
+    "median": -0.275,
+    "control": -0.219,
+    "excess": 0.005,
+    "spy": 0.043
+   },
+   "choppy": {
+    "n": 1623,
+    "win": 52.8,
+    "net": 0.321,
+    "median": 0.325,
+    "control": 0.139,
+    "excess": 0.182,
+    "spy": 0.177
+   }
+  },
+  "without_top10": {
+   "net": -0.206,
+   "excess": -0.029
+  },
+  "cost25": {
+   "net": -0.45,
+   "excess": 0.024
+  },
+  "by_year": {
+   "2017": {
+    "n": 506,
+    "win": 43.7,
+    "net": -0.546,
+    "median": -0.627,
+    "control": -0.147,
+    "excess": -0.399,
+    "spy": -0.006
+   },
+   "2018": {
+    "n": 527,
+    "win": 41.0,
+    "net": -0.785,
+    "median": -0.747,
+    "control": -0.635,
+    "excess": -0.15,
+    "spy": -0.285
+   },
+   "2019": {
+    "n": 537,
+    "win": 55.7,
+    "net": 0.367,
+    "median": 0.403,
+    "control": -0.02,
+    "excess": 0.387,
+    "spy": 0.16
+   },
+   "2020": {
+    "n": 2364,
+    "win": 48.2,
+    "net": -0.018,
+    "median": -0.2,
+    "control": 0.231,
+    "excess": -0.249,
+    "spy": 0.153
+   },
+   "2021": {
+    "n": 2464,
+    "win": 48.9,
+    "net": -0.105,
+    "median": -0.146,
+    "control": -0.198,
+    "excess": 0.093,
+    "spy": 0.037
+   },
+   "2022": {
+    "n": 1153,
+    "win": 46.1,
+    "net": -0.386,
+    "median": -0.325,
+    "control": -0.625,
+    "excess": 0.239,
+    "spy": -0.217
+   },
+   "2023": {
+    "n": 986,
+    "win": 47.5,
+    "net": -0.059,
+    "median": -0.207,
+    "control": -0.061,
+    "excess": 0.002,
+    "spy": 0.322
+   },
+   "2024": {
+    "n": 1066,
+    "win": 46.0,
+    "net": -0.48,
+    "median": -0.332,
+    "control": -0.325,
+    "excess": -0.155,
+    "spy": 0.072
+   },
+   "2025": {
+    "n": 1672,
+    "win": 48.0,
+    "net": 0.248,
+    "median": -0.175,
+    "control": -0.166,
+    "excess": 0.414,
+    "spy": 0.089
+   },
+   "2026": {
+    "n": 2118,
+    "win": 47.4,
+    "net": -0.282,
+    "median": -0.2,
+    "control": -0.275,
+    "excess": -0.007,
+    "spy": 0.056
+   }
+  },
+  "reasons": {
+   "stop": [
+    449,
+    -7.96
+   ],
+   "target": [
+    216,
+    11.49
+   ],
+   "time_stop": [
+    1459,
+    -5.12
+   ],
+   "trading_ended": [
+    2,
+    1.18
+   ],
+   "trail_stop": [
+    11267,
+    0.58
+   ]
+  },
+  "avg_win": 3.75,
+  "avg_loss": -3.69,
+  "mean_hold": 1.98,
+  "book": {
+   "trades": 2537,
+   "total": -85.7,
+   "cagr": -18.12,
+   "sharpe": -0.5,
+   "maxdd": -89.6,
+   "spy_cagr": 13.47,
+   "spy_sharpe": 0.79,
+   "spy_maxdd": -34.1
+  },
+  "no_control": 0,
+  "no_entry": 96,
+  "over50": [
+   {
+    "date": "2020-05-27",
+    "ticker": "NERV",
+    "net": -63.38950851056501,
+    "reason": "trail_stop"
+   },
+   {
+    "date": "2025-07-21",
+    "ticker": "ABVX",
+    "net": 489.09191837161916,
+    "reason": "target"
+   },
+   {
+    "date": "2026-08-06",
+    "ticker": "SION",
+    "net": -90.48307178468406,
+    "reason": "trail_stop"
+   }
+  ]
+ },
+ "design": {
+  "verdict": "FAIL",
+  "checks": {
+   "1_trades": true,
+   "2_edge": false,
+   "3_halves": false,
+   "4_beats_spy": false,
+   "5_no_top10": false,
+   "6_book": false
+  },
+  "all": {
+   "n": 18393,
+   "win": 48.7,
+   "net": -0.067,
+   "median": -0.137,
+   "control": -0.106,
+   "excess": 0.039,
+   "spy": 0.1
+  },
+  "ci975": {
+   "net": [
+    -0.29,
+    0.163
+   ],
+   "excess": [
+    -0.072,
+    0.149
+   ],
+   "vs_spy": [
+    -0.335,
+    0.013
+   ]
+  },
+  "halves": {
+   "2017-2021": {
+    "n": 8786,
+    "win": 49.6,
+    "net": -0.02,
+    "median": -0.038,
+    "control": 0.054,
+    "excess": -0.074,
+    "spy": 0.173
+   },
+   "2022-2026": {
+    "n": 9607,
+    "win": 47.8,
+    "net": -0.109,
+    "median": -0.2,
+    "control": -0.252,
+    "excess": 0.143,
+    "spy": 0.033
+   }
+  },
+  "regime": {
+   "bull": {
+    "n": 16057,
+    "win": 48.2,
+    "net": -0.155,
+    "median": -0.2,
+    "control": -0.176,
+    "excess": 0.021,
+    "spy": 0.064
+   },
+   "choppy": {
+    "n": 2336,
+    "win": 52.1,
+    "net": 0.542,
+    "median": 0.279,
+    "control": 0.373,
+    "excess": 0.169,
+    "spy": 0.345
+   }
+  },
+  "without_top10": {
+   "net": -0.09,
+   "excess": 0.017
+  },
+  "cost25": {
+   "net": -0.369,
+   "excess": 0.034
+  },
+  "by_year": {
+   "2017": {
+    "n": 585,
+    "win": 44.3,
+    "net": -0.613,
+    "median": -0.568,
+    "control": -0.102,
+    "excess": -0.512,
+    "spy": 0.05
+   },
+   "2018": {
+    "n": 588,
+    "win": 46.8,
+    "net": -0.463,
+    "median": -0.2,
+    "control": -0.473,
+    "excess": 0.009,
+    "spy": -0.061
+   },
+   "2019": {
+    "n": 765,
+    "win": 52.3,
+    "net": 0.028,
+    "median": 0.157,
+    "control": 0.123,
+    "excess": -0.095,
+    "spy": 0.202
+   },
+   "2020": {
+    "n": 4097,
+    "win": 51.3,
+    "net": 0.228,
+    "median": 0.167,
+    "control": 0.33,
+    "excess": -0.102,
+    "spy": 0.241
+   },
+   "2021": {
+    "n": 2751,
+    "win": 48.1,
+    "net": -0.182,
+    "median": -0.2,
+    "control": -0.231,
+    "excess": 0.05,
+    "spy": 0.14
+   },
+   "2022": {
+    "n": 2091,
+    "win": 48.3,
+    "net": -0.295,
+    "median": -0.145,
+    "control": -0.61,
+    "excess": 0.315,
+    "spy": -0.226
+   },
+   "2023": {
+    "n": 1387,
+    "win": 49.2,
+    "net": 0.063,
+    "median": -0.089,
+    "control": -0.074,
+    "excess": 0.137,
+    "spy": 0.245
+   },
+   "2024": {
+    "n": 1320,
+    "win": 46.1,
+    "net": -0.199,
+    "median": -0.315,
+    "control": -0.365,
+    "excess": 0.166,
+    "spy": 0.056
+   },
+   "2025": {
+    "n": 2108,
+    "win": 47.8,
+    "net": -0.077,
+    "median": -0.2,
+    "control": -0.047,
+    "excess": -0.03,
+    "spy": 0.055
+   },
+   "2026": {
+    "n": 2701,
+    "win": 47.7,
+    "net": -0.035,
+    "median": -0.2,
+    "control": -0.172,
+    "excess": 0.137,
+    "spy": 0.097
+   }
+  },
+  "reasons": {
+   "stop": [
+    568,
+    -7.1
+   ],
+   "target": [
+    230,
+    8.94
+   ],
+   "time_stop": [
+    2101,
+    -4.92
+   ],
+   "trading_ended": [
+    2,
+    2.13
+   ],
+   "trail_stop": [
+    15492,
+    0.72
+   ]
+  },
+  "avg_win": 3.55,
+  "avg_loss": -3.5,
+  "mean_hold": 1.99,
+  "book": {
+   "trades": 2584,
+   "total": -90.9,
+   "cagr": -21.86,
+   "sharpe": -0.67,
+   "maxdd": -92.4,
+   "spy_cagr": 13.47,
+   "spy_sharpe": 0.79,
+   "spy_maxdd": -34.1
+  },
+  "no_control": 0,
+  "no_entry": 145,
+  "over50": [
+   {
+    "date": "2020-05-28",
+    "ticker": "NERV",
+    "net": -52.12592564657177,
+    "reason": "stop"
+   },
+   {
+    "date": "2025-12-04",
+    "ticker": "WVE",
+    "net": 67.09367655842851,
+    "reason": "target"
+   },
+   {
+    "date": "2026-08-06",
+    "ticker": "SION",
+    "net": -90.48307178468406,
+    "reason": "trail_stop"
+   },
+   {
+    "date": "2026-08-17",
+    "ticker": "MRNA",
+    "net": 83.67416213228397,
+    "reason": "trail_stop"
+   }
+  ]
+ }
+}
