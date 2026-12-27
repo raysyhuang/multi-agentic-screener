@@ -10,7 +10,8 @@
 | 2. Delisting-return citations | Supported, see below. No new version needed |
 | 3a. Denominator from local vendor data | First pass done, see below |
 | 3b. Links, releases found, 200-name check | **Pass so far**, see below |
-| 4 to 8 | Pilot being prepared |
+| 5. Pilot | Releases fetched, prompt drafted. **BLOCKED: the Anthropic key on the build machine is rejected (HTTP 401).** $0 spent |
+| 4, 6 to 8 | Not started |
 
 ## Delisting returns (section 5)
 
@@ -65,3 +66,12 @@ A company-quarter counts as linked if the vendor's CIK filed 8-K, 10-Q, 10-K, 6-
 - **Weak spot:** links for names that later stopped trading are below 95% in 2017-2021. The approved rule is on the total, so it passes, but the unlinked rows lean towards dead companies.
 - **200-name check: 200 of 200 right (needs 190).** Random linked companies that later stopped trading, seed 20261227. 195 have the ticker printed in their own report from that time;
   I read all 195 quotes. For 5 (GGP, SSRI, AGU, NVDQ, SLW) the document gave no ticker, and I accepted the matching company name. `identity_check_200.csv`.
+
+Answer to `reviews/2026-12-27-claude-on-sec-link-check.md`: today's tickers were not used. Links use dated names and filing dates; the 200-name check uses tickers printed in old reports.
+Confirmed 98.2%; contradicted or differently named 0.4%; could not be checked 1.5% (counted as not linked).
+
+## Pilot, prepared but not run
+
+- 300 releases: 75 random companies, their first Item 2.02 filing in each calendar quarter of 2016. 12 other companies (48 releases) are for tuning the prompt only.
+- No fetch errors. 235 of the 300 have a passage that could hold guidance; 6 have no readable EX-99.
+- Code: `filings.py`, `pilot_select.py`, `extract.py`, `prompt.txt`. `extract.py` reserves the worst case, including one full retry, before sending.
