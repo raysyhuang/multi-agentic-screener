@@ -1,0 +1,10 @@
+{"policy_id": "G-v1.0", "status": "DRAFT_NOT_APPROVED", "capital": 0,
+ "universe": {"min_price_as_traded": 5, "min_dollar_volume_20d": 5000000, "types": ["CS"]},
+ "signal": {"metric": "full_year_revenue_midpoint", "raise_min": 0.01, "cut_max": -0.01, "max_prior_age_days": 200, "eps_cut_disqualifies": true, "deal_excluded": true},
+ "claims": {"C10": {"exit": "close_of_10th_session", "min_effect": 0.005}, "CNE": {"exit": "close_of_next_release_reaction_session", "cap_sessions": 75, "min_effect": 0.015}},
+ "entry": "open_after_reaction_session",
+ "costs_round_trip": {"high_dv": 0.002, "mid_dv": 0.004, "low_dv": 0.008, "stress_multiple": 2},
+ "peers": {"max": 5, "reaction_session_window": [-3, 0], "caliper_sd": 0.5, "match_on": ["vol20_pre", "reaction_return"], "same_dollar_volume_third": true, "exclude_classes": ["RAISE", "DEAL", "MIXED"]},
+ "stage0": {"cik_link_min": 0.95, "release_found_min_any_year": 0.80, "audit_n": 300, "audit_range_accuracy_min": 0.95, "audit_class_accuracy_min": 0.95, "filter_audit_n": 100, "filter_misses_max": 3, "raise_events_min": 3000, "months_min": 75, "peer_coverage_min": 0.85},
+ "stage1": {"window": ["2017-01-01", "2023-12-31"], "halves": [["2017-01-01", "2019-12-31"], ["2020-01-01", "2023-12-31"]], "ci": 0.975, "block_months": 3, "draws": 10000, "seed": 20261227, "drop_top_companies": 10},
+ "stage2_locked": {"window": ["2024-01-01", "2026-09-30"], "min_share_of_stage1_effect": 0.5, "pooled_ci": 0.975}}

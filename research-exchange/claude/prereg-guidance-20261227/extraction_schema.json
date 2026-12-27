@@ -1,0 +1,31 @@
+{
+  "$comment": "One object per release. The model copies text; code decides the class. Unknown = null, never a guess.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["accession", "items"],
+  "properties": {
+    "accession": {"type": "string"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["metric", "period_type", "fiscal_year_label", "basis", "form", "low", "high", "unit", "currency", "attributed_to_deal", "quote", "deal_quote"],
+        "properties": {
+          "metric": {"enum": ["revenue", "eps"]},
+          "period_type": {"enum": ["full_year", "quarter", "other"]},
+          "fiscal_year_label": {"type": ["string", "null"], "description": "As written, e.g. 'fiscal 2022'"},
+          "basis": {"enum": ["gaap", "non_gaap", "organic_or_constant_currency", "unstated"]},
+          "form": {"enum": ["range", "point", "at_least", "up_to", "growth_only", "withdrawn", "reaffirmed_no_number"]},
+          "low": {"type": ["number", "null"]},
+          "high": {"type": ["number", "null"], "description": "Equal to low for a point"},
+          "unit": {"enum": ["units", "thousands", "millions", "billions", "percent", null]},
+          "currency": {"type": ["string", "null"]},
+          "attributed_to_deal": {"type": "boolean", "description": "True only if the text itself says so"},
+          "quote": {"type": "string", "description": "Exact text containing every number above"},
+          "deal_quote": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}
