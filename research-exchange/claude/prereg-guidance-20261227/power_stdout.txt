@@ -1,0 +1,17 @@
+C10 half97.5 0.40% floor80 0.65%
+  true 0.00%  interval-only 0.01  floor-only 0.00  gates1-4 0.001
+  true 0.50%  interval-only 0.72  floor-only 0.50  gates1-4 0.442
+  true 0.65%  interval-only 0.93  floor-only 0.80  gates1-4 0.773
+  true 0.70%  interval-only 0.96  floor-only 0.87  gates1-4 0.849
+  true 0.75%  interval-only 0.98  floor-only 0.92  gates1-4 0.909
+  true 0.80%  interval-only 0.99  floor-only 0.95  gates1-4 0.948
+  true effect for 80% on gates 1-4: 0.67%
+  rho .3/.9: [np.float64(0.78), np.float64(0.82)]
+CNE half97.5 0.99% floor80 1.87%
+  true 0.00%  interval-only 0.01  floor-only 0.00  gates1-4 0.000
+  true 1.50%  interval-only 0.88  floor-only 0.50  gates1-4 0.484
+  true 1.85%  interval-only 0.97  floor-only 0.79  gates1-4 0.783
+  true 2.00%  interval-only 0.99  floor-only 0.87  gates1-4 0.866
+  true 2.20%  interval-only 1.00  floor-only 0.94  gates1-4 0.943
+  true effect for 80% on gates 1-4: 1.88%
+  rho .3/.9: [np.float64(0.79), np.float64(0.8)]

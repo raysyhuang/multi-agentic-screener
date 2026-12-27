@@ -1,0 +1,110 @@
+{
+ "policy_id": "G-v1.1",
+ "status": "DRAFT_NOT_APPROVED",
+ "capital": 0,
+ "universe": {
+  "min_price_as_traded": 5,
+  "min_dollar_volume_20d": 5000000,
+  "types": [
+   "CS"
+  ]
+ },
+ "signal": {
+  "metric": "full_year_revenue_midpoint",
+  "raise_min": 0.01,
+  "cut_max": -0.01,
+  "max_prior_age_days": 200,
+  "eps_cut_disqualifies": true,
+  "deal_excluded": true
+ },
+ "claims": {
+  "C10": {
+   "exit": "close_of_10th_session",
+   "min_effect": 0.005
+  },
+  "CNE": {
+   "exit": "close_of_next_release_reaction_session",
+   "cap_sessions": 75,
+   "min_effect": 0.015
+  }
+ },
+ "entry": "open_after_reaction_session",
+ "costs_round_trip": {
+  "high_dv": 0.002,
+  "mid_dv": 0.004,
+  "low_dv": 0.008,
+  "stress_multiple": 2
+ },
+ "peers": {
+  "max": 5,
+  "reaction_session_window": [
+   -3,
+   0
+  ],
+  "caliper_sd": 0.5,
+  "match_on": [
+   "vol20_pre",
+   "reaction_return"
+  ],
+  "same_dollar_volume_third": true,
+  "include_classes": [
+   "HOLD",
+   "NONE"
+  ]
+ },
+ "stage0": {
+  "cik_link_min": 0.95,
+  "release_found_min_any_year": 0.8,
+  "filter_audit_n": 100,
+  "filter_misses_max": 3,
+  "raise_events_min": 3000,
+  "months_min": 72,
+  "peer_coverage_min": 0.85,
+  "last_price_allowed": "close_of_R",
+  "audit_raise_n": 150,
+  "audit_raise_precision_min": 0.95,
+  "audit_raise_change_within_points": 0.2,
+  "audit_raise_change_accuracy_min": 0.95,
+  "audit_random_n": 150,
+  "audit_random_missed_raise_max": 0.1,
+  "audit_random_range_accuracy_min": 0.95
+ },
+ "stage1": {
+  "window": [
+   "2017-01-01",
+   "2023-08-31"
+  ],
+  "halves": [
+   [
+    "2017-01-01",
+    "2019-12-31"
+   ],
+   [
+    "2020-01-01",
+    "2023-08-31"
+   ]
+  ],
+  "ci": 0.975,
+  "block_months": 3,
+  "draws": 10000,
+  "seed": 20261227,
+  "drop_top_companies": 10,
+  "doubled_cost_gate_on": "D2"
+ },
+ "stage2_locked": {
+  "window": [
+   "2024-01-01",
+   "2026-09-30"
+  ],
+  "min_share_of_stage1_effect": 0.5,
+  "pooled_ci": 0.975
+ },
+ "previous_guidance_items": [
+  "2.02",
+  "7.01",
+  "8.01"
+ ],
+ "event_items": [
+  "2.02"
+ ]
+}
