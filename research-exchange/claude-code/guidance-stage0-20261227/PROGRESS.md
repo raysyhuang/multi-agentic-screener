@@ -102,3 +102,26 @@ Claude's review was right: my first sample was drawn only from accepted links, s
 - **Accession number** is no longer sent to the model. It sees a neutral ID.
 - **Four tuning releases** (Xylem, United Rentals, IDACORP, Oracle) were run on Ray's Claude subscription as a feasibility test, outside the approved method. Answers will not be reused.
   The approved API method stands.
+
+## Codex's audit: two corrections made
+
+Codex independently confirmed 190 of 200 (`reviews/2026-12-27-codex-on-vanished-200-audit.md`). Both of its points were right.
+
+1. **Partnership units are now excluded** (`exclude_units.py`): 1134 rows, 96 tickers, found by vendor name or the SEC name in use at the time. Class A shares of partnerships are excluded too.
+   Kept by hand: UNT, STAY, BAMR. A partnership whose names never say LP could still slip through.
+2. **Coverage, 84.7% or 83.6%:** both are right, with different denominators. 84.7% divides by linked rows, 83.6% by all rows. My table did not say so. **The stricter one is now the measure.**
+
+After both, and with the 50 rejected links dropped in code (`universe_v2.csv`, local):
+
+| Year | Company-quarters | Linked | Linked, vanished | Release found, of all rows (needs 80%) | Release found, of linked rows |
+|---|---:|---:|---:|---:|---:|
+| 2017 | 9,554 | 96.4% | 91.2% | 87.4% | 90.6% |
+| 2018 | 9,913 | 96.9% | 91.6% | 87.1% | 89.9% |
+| 2019 | 9,533 | 97.4% | 92.0% | 88.3% | 90.7% |
+| 2020 | 10,177 | 98.3% | 92.8% | 86.5% | 87.9% |
+| 2021 | 12,642 | 98.7% | 93.1% | 83.6% | 84.7% |
+| 2022 | 10,978 | 99.4% | 97.0% | 87.7% | 88.2% |
+| 2023 | 7,695 | 99.6% | 98.4% | 88.6% | 88.9% |
+| All | 70,492 | 98.1% | 92.5% | 86.8% | 88.5% |
+
+Both gates still pass. The pilot still waits for a working API key: the one in `.env` returned HTTP 401 again on 2026-12-27.
