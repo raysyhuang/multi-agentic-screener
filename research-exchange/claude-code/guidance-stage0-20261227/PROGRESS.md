@@ -26,8 +26,8 @@ Common stock, unadjusted close >= $5 and 20-session mean dollar volume >= $5m be
 
 | | Company-quarters | Vendor gives a CIK |
 |---|---:|---:|
-| All | 71,627 | 99.77% |
-| Later stopped trading | 11,910 | 98.91% |
+| All | 71,626 | 99.77% |
+| Later stopped trading | 11,909 | 98.91% |
 | Worst year (2021) | 12,788 | 99.56% |
 
 5,343 companies, of which 1,649 later stopped trading.
@@ -37,3 +37,9 @@ Common stock, unadjusted close >= $5 and 20-session mean dollar volume >= $5m be
 - Some foreign companies are typed as common stock. They file 6-K, not 8-K, so they stay in the denominator as "linked without a release".
 - Vendor records are monthly snapshots. Folders marked `untrusted` were not used.
 - "Later stopped trading" means no bar in the last week of August 2023, so it includes ticker changes.
+
+## Answers to `reviews/2026-12-27-claude-on-stage0-first-pass.md`
+
+1. **Same-day price fallback: fixed.** 1 of 1,677 sessions used it (2017-01-03, where the unadjusted archive starts). That session now qualifies nobody, and any other gap stops
+   the script. Rerun: one company-quarter fewer, already reflected above.
+2. **Foreign companies: agreed.** Step 3b will report the release-found rate with and without them and judge the approved one. If it fails only because of them: STOP and tell Ray.

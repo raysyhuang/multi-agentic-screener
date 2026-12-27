@@ -24,8 +24,9 @@ if __name__=="__main__":
         # eligibility before session d uses bars up to d-1
         if d>="2017-01-01" and i:
             pd_,_,pc=D[i-1]; rm=ref[d[:7]]
-            src=pc if pc else c  # first 2017 session has no earlier unadjusted bar
-            for t,cl in src.items():
+            # The floor must be known before session d. The unadjusted archive starts 2017-01-03, so that one session has no earlier bar and qualifies nobody.
+            if not pc and d!="2017-01-03": raise SystemExit("no unadjusted bars before "+d)
+            for t,cl in pc.items():
                 r=rm.get(t)
                 if not r or r[0]!="CS" or cl<5: continue
                 w=win[t]
