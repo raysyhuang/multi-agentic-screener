@@ -11,3 +11,8 @@ Committed 2026-12-27 before any of the 600 releases was opened. Approved files' 
 - Both fixes and the rules were tested on made-up data only.
 
 Labels: the first 100 of the 600 in random order (seed 20261232) that have a passage. No price is read anywhere.
+
+## Labels frozen (before the reader saw any of the 600)
+
+600 releases fetched, no errors; 6 have no exhibit, 484 have a passage. Three fresh Claude sub-agents labelled 100: 36 with full-year EPS guidance, 64 without.
+`labels.json` SHA-256 (file stays local): `744c1a35d7f0d482268fbb5340780df2a802f5ac7ff17578eaed1f0dba8d6b67`. The 20 for Ray are drawn with seed 20261233, 10 with and 10 without. **No score is computed until that check is settled.**
