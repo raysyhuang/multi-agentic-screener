@@ -1,0 +1,96 @@
+scope,breakdown,key,rows,flat_ending_ge3,flat_ending_ge5,flat_ending_ge10,flat_covering_ge3,flat_covering_ge5,flat_covering_ge10,volume_is_zero,volume_is_null,is_carried_patch,count,missing_close
+month_end_member_months,all,all,55000,200.0,9.0,0.0,508.0,32.0,0.0,14.0,21497.0,3.0,,
+month_end_member_months,year,1995,500,10.0,0.0,0.0,19.0,2.0,0.0,1.0,274.0,0.0,,
+month_end_member_months,year,1996,6000,112.0,7.0,0.0,255.0,21.0,0.0,11.0,3161.0,1.0,,
+month_end_member_months,year,1997,6000,34.0,1.0,0.0,106.0,7.0,0.0,0.0,3028.0,0.0,,
+month_end_member_months,year,1998,6000,7.0,1.0,0.0,33.0,2.0,0.0,1.0,2777.0,1.0,,
+month_end_member_months,year,1999,6000,14.0,0.0,0.0,38.0,0.0,0.0,1.0,2525.0,1.0,,
+month_end_member_months,year,2000,6000,10.0,0.0,0.0,31.0,0.0,0.0,0.0,2305.0,0.0,,
+month_end_member_months,year,2001,6000,1.0,0.0,0.0,7.0,0.0,0.0,0.0,2018.0,0.0,,
+month_end_member_months,year,2002,6000,2.0,0.0,0.0,5.0,0.0,0.0,0.0,1847.0,0.0,,
+month_end_member_months,year,2003,6000,9.0,0.0,0.0,10.0,0.0,0.0,0.0,1747.0,0.0,,
+month_end_member_months,year,2004,6000,1.0,0.0,0.0,3.0,0.0,0.0,0.0,1679.0,0.0,,
+month_end_member_months,year,2005,500,0.0,0.0,0.0,1.0,0.0,0.0,0.0,136.0,0.0,,
+month_end_member_months,source,carried-patch,3,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,3.0,,
+month_end_member_months,source,crsp,20310,104.0,2.0,0.0,265.0,17.0,0.0,0.0,20310.0,0.0,,
+month_end_member_months,source,crsp-patch,773,0.0,0.0,0.0,7.0,0.0,0.0,0.0,3.0,0.0,,
+month_end_member_months,source,crsp-splice,1184,8.0,0.0,0.0,13.0,0.0,0.0,0.0,1184.0,0.0,,
+month_end_member_months,source,kaggle-splice,106,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,
+month_end_member_months,source,tiingo,5070,13.0,1.0,0.0,35.0,3.0,0.0,0.0,0.0,0.0,,
+month_end_member_months,source,wiki,2123,3.0,0.0,0.0,8.0,0.0,0.0,11.0,0.0,0.0,,
+month_end_member_months,source,yahoo,25431,72.0,6.0,0.0,180.0,12.0,0.0,0.0,0.0,0.0,,
+daily_member_days,all,all,1153500,4321.0,162.0,0.0,11505.0,668.0,6.0,273.0,452170.0,29.0,,
+daily_member_days,year,1995,10000,142.0,2.0,0.0,384.0,14.0,0.0,20.0,5512.0,0.0,,
+daily_member_days,year,1996,127000,2176.0,113.0,0.0,5644.0,457.0,0.0,212.0,66986.0,1.0,,
+daily_member_days,year,1997,126500,973.0,37.0,0.0,2552.0,149.0,6.0,15.0,63978.0,8.0,,
+daily_member_days,year,1998,126000,296.0,5.0,0.0,825.0,21.0,0.0,4.0,58482.0,3.0,,
+daily_member_days,year,1999,126000,302.0,0.0,0.0,872.0,2.0,0.0,2.0,53180.0,2.0,,
+daily_member_days,year,2000,126000,285.0,4.0,0.0,802.0,20.0,0.0,10.0,48548.0,9.0,,
+daily_member_days,year,2001,124000,51.0,1.0,0.0,148.0,5.0,0.0,5.0,41823.0,4.0,,
+daily_member_days,year,2002,126000,23.0,0.0,0.0,67.0,0.0,0.0,1.0,38924.0,1.0,,
+daily_member_days,year,2003,126000,39.0,0.0,0.0,112.0,0.0,0.0,4.0,36718.0,1.0,,
+daily_member_days,year,2004,126000,32.0,0.0,0.0,92.0,0.0,0.0,0.0,35298.0,0.0,,
+daily_member_days,year,2005,10000,2.0,0.0,0.0,7.0,0.0,0.0,0.0,2721.0,0.0,,
+daily_member_days,source,<no price row>,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,0.0,,
+daily_member_days,source,carried-patch,29,7.0,1.0,0.0,11.0,4.0,0.0,29.0,0.0,29.0,,
+daily_member_days,source,crsp,427249,2374.0,102.0,0.0,6286.0,425.0,6.0,0.0,427249.0,0.0,,
+daily_member_days,source,crsp-patch,12696,23.0,0.0,0.0,108.0,2.0,0.0,11.0,69.0,0.0,,
+daily_member_days,source,crsp-splice,24844,135.0,8.0,0.0,345.0,36.0,0.0,0.0,24844.0,0.0,,
+daily_member_days,source,kaggle-splice,2247,2.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0,,
+daily_member_days,source,tiingo,107249,325.0,19.0,0.0,816.0,65.0,0.0,1.0,0.0,0.0,,
+daily_member_days,source,wiki,44504,90.0,0.0,0.0,245.0,0.0,0.0,229.0,0.0,0.0,,
+daily_member_days,source,yahoo,534674,1365.0,32.0,0.0,3688.0,136.0,0.0,3.0,0.0,0.0,,
+month_end_member_months,overlap,flat_ending_ge5 & zero_volume,55000,,,,,,,,,,0.0,
+month_end_member_months,overlap,flat_ending_ge5 & null_volume,55000,,,,,,,,,,2.0,
+month_end_member_months,overlap,flat_ending_ge5 & carried_patch,55000,,,,,,,,,,0.0,
+month_end_member_months,overlap,zero_volume & carried_patch,55000,,,,,,,,,,3.0,
+month_end_member_months,overlap,null_volume & carried_patch,55000,,,,,,,,,,0.0,
+month_end_member_months,overlap,zero_volume & null_volume,55000,,,,,,,,,,0.0,
+month_end_member_months,overlap,flat_covering_ge5 & carried_patch,55000,,,,,,,,,,0.0,
+month_end_member_months,overlap,any_of_flat_ending_ge5_zero_carried,55000,,,,,,,,,,23.0,
+daily_member_days,overlap,flat_ending_ge5 & zero_volume,1153500,,,,,,,,,,1.0,
+daily_member_days,overlap,flat_ending_ge5 & null_volume,1153500,,,,,,,,,,110.0,
+daily_member_days,overlap,flat_ending_ge5 & carried_patch,1153500,,,,,,,,,,1.0,
+daily_member_days,overlap,zero_volume & carried_patch,1153500,,,,,,,,,,29.0,
+daily_member_days,overlap,null_volume & carried_patch,1153500,,,,,,,,,,0.0,
+daily_member_days,overlap,zero_volume & null_volume,1153500,,,,,,,,,,0.0,
+daily_member_days,overlap,flat_covering_ge5 & carried_patch,1153500,,,,,,,,,,4.0,
+daily_member_days,overlap,any_of_flat_ending_ge5_zero_carried,1153500,,,,,,,,,,434.0,
+execution_first_session_all_members,all,all,48500,90.0,4.0,0.0,270.0,11.0,0.0,5.0,18180.0,4.0,,30.0
+execution_first_session_all_members,year,1997,6000,41.0,3.0,0.0,133.0,10.0,0.0,3.0,3046.0,2.0,,2.0
+execution_first_session_all_members,year,1998,6000,14.0,1.0,0.0,40.0,1.0,0.0,0.0,2796.0,0.0,,4.0
+execution_first_session_all_members,year,1999,6000,17.0,0.0,0.0,42.0,0.0,0.0,0.0,2548.0,0.0,,9.0
+execution_first_session_all_members,year,2000,6000,9.0,0.0,0.0,34.0,0.0,0.0,2.0,2322.0,2.0,,4.0
+execution_first_session_all_members,year,2001,6000,3.0,0.0,0.0,6.0,0.0,0.0,0.0,2033.0,0.0,,3.0
+execution_first_session_all_members,year,2002,6000,2.0,0.0,0.0,3.0,0.0,0.0,0.0,1861.0,0.0,,2.0
+execution_first_session_all_members,year,2003,6000,1.0,0.0,0.0,4.0,0.0,0.0,0.0,1750.0,0.0,,0.0
+execution_first_session_all_members,year,2004,6000,3.0,0.0,0.0,8.0,0.0,0.0,0.0,1688.0,0.0,,6.0
+execution_first_session_all_members,year,2005,500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,136.0,0.0,,0.0
+execution_first_session_all_members,source,<no price row>,30,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,,30.0
+execution_first_session_all_members,source,carried-patch,4,0.0,0.0,0.0,2.0,0.0,0.0,4.0,0.0,4.0,,0.0
+execution_first_session_all_members,source,crsp,17156,50.0,4.0,0.0,136.0,11.0,0.0,0.0,17156.0,0.0,,0.0
+execution_first_session_all_members,source,crsp-patch,379,1.0,0.0,0.0,2.0,0.0,0.0,1.0,4.0,0.0,,0.0
+execution_first_session_all_members,source,crsp-splice,990,2.0,0.0,0.0,7.0,0.0,0.0,0.0,990.0,0.0,,0.0
+execution_first_session_all_members,source,kaggle-splice,97,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_all_members,source,tiingo,4741,5.0,0.0,0.0,18.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_all_members,source,wiki,2000,2.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_all_members,source,yahoo,23103,30.0,0.0,0.0,99.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_eligible,all,all,45543,85.0,4.0,0.0,256.0,11.0,0.0,5.0,16969.0,4.0,,29.0
+execution_first_session_eligible,year,1997,5701,38.0,3.0,0.0,127.0,10.0,0.0,3.0,2900.0,2.0,,2.0
+execution_first_session_eligible,year,1998,5620,12.0,1.0,0.0,36.0,1.0,0.0,0.0,2642.0,0.0,,4.0
+execution_first_session_eligible,year,1999,5534,17.0,0.0,0.0,41.0,0.0,0.0,0.0,2341.0,0.0,,8.0
+execution_first_session_eligible,year,2000,5457,9.0,0.0,0.0,32.0,0.0,0.0,2.0,2058.0,2.0,,4.0
+execution_first_session_eligible,year,2001,5428,3.0,0.0,0.0,6.0,0.0,0.0,0.0,1801.0,0.0,,3.0
+execution_first_session_eligible,year,2002,5652,2.0,0.0,0.0,3.0,0.0,0.0,0.0,1749.0,0.0,,2.0
+execution_first_session_eligible,year,2003,5798,1.0,0.0,0.0,3.0,0.0,0.0,0.0,1705.0,0.0,,0.0
+execution_first_session_eligible,year,2004,5872,3.0,0.0,0.0,8.0,0.0,0.0,0.0,1645.0,0.0,,6.0
+execution_first_session_eligible,year,2005,481,0.0,0.0,0.0,0.0,0.0,0.0,0.0,128.0,0.0,,0.0
+execution_first_session_eligible,source,<no price row>,29,0.0,0.0,0.0,0.0,0.0,0.0,0.0,29.0,0.0,,29.0
+execution_first_session_eligible,source,carried-patch,4,0.0,0.0,0.0,2.0,0.0,0.0,4.0,0.0,4.0,,0.0
+execution_first_session_eligible,source,crsp,16024,46.0,4.0,0.0,125.0,11.0,0.0,0.0,16024.0,0.0,,0.0
+execution_first_session_eligible,source,crsp-patch,341,1.0,0.0,0.0,2.0,0.0,0.0,1.0,4.0,0.0,,0.0
+execution_first_session_eligible,source,crsp-splice,912,2.0,0.0,0.0,7.0,0.0,0.0,0.0,912.0,0.0,,0.0
+execution_first_session_eligible,source,kaggle-splice,97,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_eligible,source,tiingo,4352,5.0,0.0,0.0,17.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_eligible,source,wiki,1752,2.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0,,0.0
+execution_first_session_eligible,source,yahoo,22032,29.0,0.0,0.0,97.0,0.0,0.0,0.0,0.0,0.0,,0.0
