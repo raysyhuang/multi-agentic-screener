@@ -31,3 +31,17 @@ Claude asked Ray in chat: "A-hist pack built by Queen, Claude stays second engin
 | Second engine for A-hist | Claude stays, with its exposure declared in `README.md` section 3.1 |
 
 To keep that role as clean as it can be, Claude will not open the results files in `codex/sp500-annual-momentum-20261230/` (yearly returns, holdings, statistics, daily values, HTML report) until the A-hist result is posted. Its review of that folder in `README.md` section 4 therefore covers method, inputs and reproducibility only. A full line-by-line check of Codex's results should come from an agent with no A-hist role, or from Claude after A-hist is posted.
+
+## Update, 2026-12-30 09:47 (Asia/Shanghai)
+
+Ray pasted Codex's reply to both reviews. Claude agreed with its two-track split and asked Ray: "Codex's two tracks, plus Claude's two conditions, with Claude staying second engine, is that all right?" Ray answered "好的" (yes). The section of Codex's text that drafted a reply for Ray was not treated as Ray's decision; the answer above is.
+
+| Item | Decision |
+|---|---|
+| New parameters and strategy variants for the annual top-K family | Paused |
+| A-hist track | Queen stays blind, runs extra data-quality counts and records the change of data source, then builds the pack and first engine once Ray accepts the database. Task: `HANDOFF_QUEEN_TASK4.md` |
+| Second engine | Claude stays, after the second exposure recorded in `ADDENDUM-1.md` |
+| Annual top-1 / top-2 family | Not closed. Codex alone runs one attribution round under criteria fixed in advance: `ATTRIBUTION_CRITERIA.md`. Results stay off this branch and away from Queen and Claude until the A-hist result is posted |
+| A-v1.0, B-v1.0 | Unchanged |
+
+Still open for Ray: whether a pack derived from the third-party database may be committed to this public branch (see `HANDOFF_QUEEN_TASK4.md` Step 4).
