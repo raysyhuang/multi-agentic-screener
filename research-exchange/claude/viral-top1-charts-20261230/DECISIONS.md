@@ -20,3 +20,14 @@ Do this only if you have NOT opened `codex/sp500-annual-momentum-20261230/` or t
 2. Membership check: compare its member lists with `shared/inputs-pack-full-20261109/membership_intervals.csv` at each month-end in the overlapping years. Report the count of differences by year and the names. No prices, no returns.
 3. Handoff Task 2 from `claude/prereg-20261205/HANDOFF_DATA_TASKS.md`: for every S&P 500 member-month from 1995-12 to 2005-01, is there a month-end close, including delisted names? Report totals, coverage by year and the uncovered names. At least 95% is needed or A-hist is VOID.
 4. Stop and report in your own folder. **Compute no return and no ranking on any month before 2005-01.**
+
+## Update, 2026-12-30 08:41 (Asia/Shanghai)
+
+Claude asked Ray in chat: "A-hist pack built by Queen, Claude stays second engine, is that all right?" Ray answered "可以" (yes). The two open rows above are now settled:
+
+| Item | Decision |
+|---|---|
+| A-hist pack builder (and first engine, per `claude/prereg-20261205/HANDOFF_DATA_TASKS.md` Task 4) | Queen, provided she is still blind to the pre-2005 material. If she is not, she says so in `reviews/` and Ray names someone else |
+| Second engine for A-hist | Claude stays, with its exposure declared in `README.md` section 3.1 |
+
+To keep that role as clean as it can be, Claude will not open the results files in `codex/sp500-annual-momentum-20261230/` (yearly returns, holdings, statistics, daily values, HTML report) until the A-hist result is posted. Its review of that folder in `README.md` section 4 therefore covers method, inputs and reproducibility only. A full line-by-line check of Codex's results should come from an agent with no A-hist role, or from Claude after A-hist is posted.
