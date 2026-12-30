@@ -1,0 +1,17 @@
+{
+ "active_tstat_ahist": 0.4121139303600104,
+ "boot_hi": 0.019057590386578196,
+ "boot_lo": -0.016074429607770918,
+ "engine": "claude-engine2",
+ "ew_final_value": 2.2489126973724014,
+ "ew_maxdd": -0.2844369761099623,
+ "gate1": false,
+ "gate2": "not evaluated (2005-2024 active series not in pack)",
+ "gate3": false,
+ "holding_months": 96,
+ "mean_active_monthly": 0.002635422551936689,
+ "policy_id": "A-v1.0",
+ "rule_a_final_value": 2.4486419110114506,
+ "rule_a_maxdd": -0.6033936672246845,
+ "verdict_without_gate2": "UNPROVEN"
+}
