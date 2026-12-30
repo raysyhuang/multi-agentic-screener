@@ -1,0 +1,2901 @@
+{
+ "note": "Research only. NOT the official 12/31/2026 selection; not a pick card.",
+ "as_of": "2026-12-23",
+ "base_12m": "2025-12-23",
+ "base_ytd": "2025-12-31",
+ "source": "Massive per-ticker daily bars adjusted=true; screen from cached grouped 2026-12-23 + data.npz base",
+ "membership": "sp500_hist_upd.csv (to 2026-08-18) + Wikipedia changes through 2026-12-21; 503 members, 477 seasoned",
+ "ranked_bars": [
+  {
+   "ticker": "MRNA",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 32.29,
+   "close_2025_12_31": 29.49,
+   "close_2026_12_23": 252.12,
+   "grouped_2026_12_23": 252.12,
+   "ret_12m_pct": 680.8,
+   "ytd_pct": 754.9,
+   "vs_ma50_pct": 9.0,
+   "vs_ma200_pct": 107.8,
+   "ma50": 231.2506,
+   "ma200": 121.3459,
+   "seasoned_365d": true,
+   "rank_seasoned": 1,
+   "rank_all": 1,
+   "oct30_rank_seasoned": 1,
+   "oct30_ret_12m_pct": 687.9
+  },
+  {
+   "ticker": "SNDK",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 30.6125,
+   "close_2025_12_31": 29.6725,
+   "close_2026_12_23": 87.315,
+   "grouped_2026_12_23": 87.315,
+   "ret_12m_pct": 185.2,
+   "ytd_pct": 194.3,
+   "vs_ma50_pct": -24.2,
+   "vs_ma200_pct": -46.2,
+   "ma50": 115.1239,
+   "ma200": 162.1901,
+   "seasoned_365d": true,
+   "rank_seasoned": 2,
+   "rank_all": 2,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "DELL",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 127.62,
+   "close_2025_12_31": 125.88,
+   "close_2026_12_23": 360.77,
+   "grouped_2026_12_23": 360.77,
+   "ret_12m_pct": 182.7,
+   "ytd_pct": 186.6,
+   "vs_ma50_pct": -3.1,
+   "vs_ma200_pct": -2.7,
+   "ma50": 372.157,
+   "ma200": 370.7252,
+   "seasoned_365d": true,
+   "rank_seasoned": 3,
+   "rank_all": 3,
+   "oct30_rank_seasoned": 4,
+   "oct30_ret_12m_pct": 163.5
+  },
+  {
+   "ticker": "MU",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 276.27,
+   "close_2025_12_31": 285.41,
+   "close_2026_12_23": 771.03,
+   "grouped_2026_12_23": 771.03,
+   "ret_12m_pct": 179.1,
+   "ytd_pct": 170.1,
+   "vs_ma50_pct": -1.1,
+   "vs_ma200_pct": -4.6,
+   "ma50": 779.3197,
+   "ma200": 808.3309,
+   "seasoned_365d": true,
+   "rank_seasoned": 4,
+   "rank_all": 4,
+   "oct30_rank_seasoned": 2,
+   "oct30_ret_12m_pct": 295.0
+  },
+  {
+   "ticker": "PANW",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 188.12,
+   "close_2025_12_31": 184.2,
+   "close_2026_12_23": 496.6,
+   "grouped_2026_12_23": 496.6,
+   "ret_12m_pct": 164.0,
+   "ytd_pct": 169.6,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 59.1,
+   "ma50": 387.2404,
+   "ma200": 312.0448,
+   "seasoned_365d": true,
+   "rank_seasoned": 5,
+   "rank_all": 5,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "OKTA",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 89.06,
+   "close_2025_12_31": 86.47,
+   "close_2026_12_23": 231.07,
+   "grouped_2026_12_23": 231.07,
+   "ret_12m_pct": 159.5,
+   "ytd_pct": 167.2,
+   "vs_ma50_pct": 13.9,
+   "vs_ma200_pct": 57.9,
+   "ma50": 202.7823,
+   "ma200": 146.3076,
+   "seasoned_365d": false,
+   "rank_seasoned": null,
+   "rank_all": 6,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "FTNT",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 80.66,
+   "close_2025_12_31": 79.41,
+   "close_2026_12_23": 199.41,
+   "grouped_2026_12_23": 199.41,
+   "ret_12m_pct": 147.2,
+   "ytd_pct": 151.1,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 41.2,
+   "ma50": 155.6049,
+   "ma200": 141.2052,
+   "seasoned_365d": true,
+   "rank_seasoned": 6,
+   "rank_all": 7,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "BE",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 91.43,
+   "close_2025_12_31": 86.89,
+   "close_2026_12_23": 217.51,
+   "grouped_2026_12_23": 217.51,
+   "ret_12m_pct": 137.9,
+   "ytd_pct": 150.3,
+   "vs_ma50_pct": 9.8,
+   "vs_ma200_pct": -4.7,
+   "ma50": 198.1462,
+   "ma200": 228.2375,
+   "seasoned_365d": false,
+   "rank_seasoned": null,
+   "rank_all": 8,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "AMD",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 214.9,
+   "close_2025_12_31": 214.16,
+   "close_2026_12_23": 487.62,
+   "grouped_2026_12_23": 487.62,
+   "ret_12m_pct": 126.9,
+   "ytd_pct": 127.7,
+   "vs_ma50_pct": 0.1,
+   "vs_ma200_pct": 6.8,
+   "ma50": 487.2388,
+   "ma200": 456.6965,
+   "seasoned_365d": true,
+   "rank_seasoned": 7,
+   "rank_all": 9,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "VLO",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 164.77,
+   "close_2025_12_31": 162.79,
+   "close_2026_12_23": 367.29,
+   "grouped_2026_12_23": 367.29,
+   "ret_12m_pct": 122.9,
+   "ytd_pct": 125.6,
+   "vs_ma50_pct": -0.6,
+   "vs_ma200_pct": 17.0,
+   "ma50": 369.4518,
+   "ma200": 313.937,
+   "seasoned_365d": true,
+   "rank_seasoned": 8,
+   "rank_all": 10,
+   "oct30_rank_seasoned": 7,
+   "oct30_ret_12m_pct": 135.0
+  },
+  {
+   "ticker": "MPC",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 166.4,
+   "close_2025_12_31": 162.63,
+   "close_2026_12_23": 364.73,
+   "grouped_2026_12_23": 364.73,
+   "ret_12m_pct": 119.2,
+   "ytd_pct": 124.3,
+   "vs_ma50_pct": -8.1,
+   "vs_ma200_pct": 12.6,
+   "ma50": 396.9478,
+   "ma200": 323.7776,
+   "seasoned_365d": true,
+   "rank_seasoned": 9,
+   "rank_all": 11,
+   "oct30_rank_seasoned": 8,
+   "oct30_ret_12m_pct": 127.3
+  },
+  {
+   "ticker": "SN",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 113.57,
+   "close_2025_12_31": 111.9,
+   "close_2026_12_23": 244.66,
+   "grouped_2026_12_23": 244.66,
+   "ret_12m_pct": 115.4,
+   "ytd_pct": 118.6,
+   "vs_ma50_pct": 8.6,
+   "vs_ma200_pct": 49.5,
+   "ma50": 225.3518,
+   "ma200": 163.6,
+   "seasoned_365d": false,
+   "rank_seasoned": null,
+   "rank_all": 12,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "CRWD",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 119.71,
+   "close_2025_12_31": 117.19,
+   "close_2026_12_23": 257.07,
+   "grouped_2026_12_23": 257.07,
+   "ret_12m_pct": 114.7,
+   "ytd_pct": 119.4,
+   "vs_ma50_pct": 7.7,
+   "vs_ma200_pct": 34.3,
+   "ma50": 238.7744,
+   "ma200": 191.4645,
+   "seasoned_365d": true,
+   "rank_seasoned": 10,
+   "rank_all": 13,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "STX",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 282.8,
+   "close_2025_12_31": 275.39,
+   "close_2026_12_23": 606.11,
+   "grouped_2026_12_23": 606.11,
+   "ret_12m_pct": 114.3,
+   "ytd_pct": 120.1,
+   "vs_ma50_pct": 6.0,
+   "vs_ma200_pct": -15.7,
+   "ma50": 571.8746,
+   "ma200": 719.3096,
+   "seasoned_365d": true,
+   "rank_seasoned": 11,
+   "rank_all": 14,
+   "oct30_rank_seasoned": 5,
+   "oct30_ret_12m_pct": 140.2
+  },
+  {
+   "ticker": "WDC",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 178.25,
+   "close_2025_12_31": 172.27,
+   "close_2026_12_23": 362.62,
+   "grouped_2026_12_23": 362.62,
+   "ret_12m_pct": 103.4,
+   "ytd_pct": 110.5,
+   "vs_ma50_pct": 11.4,
+   "vs_ma200_pct": -15.2,
+   "ma50": 325.3882,
+   "ma200": 427.5271,
+   "seasoned_365d": true,
+   "rank_seasoned": 12,
+   "rank_all": 15,
+   "oct30_rank_seasoned": 3,
+   "oct30_ret_12m_pct": 165.0
+  },
+  {
+   "ticker": "HPE",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 24.58,
+   "close_2025_12_31": 24.02,
+   "close_2026_12_23": 49.95,
+   "grouped_2026_12_23": 49.95,
+   "ret_12m_pct": 103.2,
+   "ytd_pct": 108.0,
+   "vs_ma50_pct": 1.4,
+   "vs_ma200_pct": 10.3,
+   "ma50": 49.2772,
+   "ma200": 45.3042,
+   "seasoned_365d": true,
+   "rank_seasoned": 13,
+   "rank_all": 16,
+   "oct30_rank_seasoned": 9,
+   "oct30_ret_12m_pct": 125.7
+  },
+  {
+   "ticker": "PSX",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 129.12,
+   "close_2025_12_31": 129.04,
+   "close_2026_12_23": 251.76,
+   "grouped_2026_12_23": 251.76,
+   "ret_12m_pct": 95.0,
+   "ytd_pct": 95.1,
+   "vs_ma50_pct": -2.5,
+   "vs_ma200_pct": 16.1,
+   "ma50": 258.2778,
+   "ma200": 216.7547,
+   "seasoned_365d": true,
+   "rank_seasoned": 14,
+   "rank_all": 17,
+   "oct30_rank_seasoned": 11,
+   "oct30_ret_12m_pct": 106.3
+  },
+  {
+   "ticker": "ROIV",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 22.45,
+   "close_2025_12_31": 21.7,
+   "close_2026_12_23": 43.24,
+   "grouped_2026_12_23": 43.24,
+   "ret_12m_pct": 92.6,
+   "ytd_pct": 99.3,
+   "vs_ma50_pct": 7.4,
+   "vs_ma200_pct": 25.4,
+   "ma50": 40.2639,
+   "ma200": 34.4852,
+   "seasoned_365d": false,
+   "rank_seasoned": null,
+   "rank_all": 18,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "MRVL",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 87.68,
+   "close_2025_12_31": 84.98,
+   "close_2026_12_23": 164.58,
+   "grouped_2026_12_23": 164.58,
+   "ret_12m_pct": 87.7,
+   "ytd_pct": 93.7,
+   "vs_ma50_pct": -5.1,
+   "vs_ma200_pct": -16.2,
+   "ma50": 173.4689,
+   "ma200": 196.4854,
+   "seasoned_365d": false,
+   "rank_seasoned": null,
+   "rank_all": 19,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "NTAP",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 109.84,
+   "close_2025_12_31": 107.09,
+   "close_2026_12_23": 202.83,
+   "grouped_2026_12_23": 202.83,
+   "ret_12m_pct": 84.7,
+   "ytd_pct": 89.4,
+   "vs_ma50_pct": 8.4,
+   "vs_ma200_pct": 23.4,
+   "ma50": 187.1078,
+   "ma200": 164.3123,
+   "seasoned_365d": true,
+   "rank_seasoned": 15,
+   "rank_all": 20,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  },
+  {
+   "ticker": "ANET",
+   "last_bar": "2026-12-23",
+   "n": 268,
+   "close_2025_12_23": 131.32,
+   "close_2025_12_31": 131.03,
+   "close_2026_12_23": 231.83,
+   "grouped_2026_12_23": 231.83,
+   "ret_12m_pct": 76.5,
+   "ytd_pct": 76.9,
+   "vs_ma50_pct": 22.9,
+   "vs_ma200_pct": 32.2,
+   "ma50": 188.565,
+   "ma200": 175.3403,
+   "seasoned_365d": true,
+   "rank_seasoned": 16,
+   "rank_all": 21,
+   "oct30_rank_seasoned": null,
+   "oct30_ret_12m_pct": null
+  }
+ ],
+ "MU_rank_seasoned": 4,
+ "SNDK_rank_seasoned": 2,
+ "screen_cache_base": [
+  {
+   "ticker": "MRNA",
+   "ret_12m_pct": 680.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "SNDK",
+   "ret_12m_pct": 185.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "DELL",
+   "ret_12m_pct": 182.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "MU",
+   "ret_12m_pct": 179.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "PANW",
+   "ret_12m_pct": 164.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "OKTA",
+   "ret_12m_pct": 159.5,
+   "seasoned": false
+  },
+  {
+   "ticker": "FTNT",
+   "ret_12m_pct": 147.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "BE",
+   "ret_12m_pct": 137.9,
+   "seasoned": false
+  },
+  {
+   "ticker": "AMD",
+   "ret_12m_pct": 126.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "VLO",
+   "ret_12m_pct": 122.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "MPC",
+   "ret_12m_pct": 119.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "SN",
+   "ret_12m_pct": 115.4,
+   "seasoned": false
+  },
+  {
+   "ticker": "CRWD",
+   "ret_12m_pct": 114.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "STX",
+   "ret_12m_pct": 114.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "WDC",
+   "ret_12m_pct": 103.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "HPE",
+   "ret_12m_pct": 103.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "PSX",
+   "ret_12m_pct": 95.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "ROIV",
+   "ret_12m_pct": 92.6,
+   "seasoned": false
+  },
+  {
+   "ticker": "MRVL",
+   "ret_12m_pct": 87.7,
+   "seasoned": false
+  },
+  {
+   "ticker": "NTAP",
+   "ret_12m_pct": 84.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ANET",
+   "ret_12m_pct": 76.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "CRL",
+   "ret_12m_pct": 73.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "FFIV",
+   "ret_12m_pct": 72.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "BIIB",
+   "ret_12m_pct": 72.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "APA",
+   "ret_12m_pct": 70.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "ILMN",
+   "ret_12m_pct": 70.3,
+   "seasoned": false
+  },
+  {
+   "ticker": "TGT",
+   "ret_12m_pct": 70.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "HUM",
+   "ret_12m_pct": 69.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "TRGP",
+   "ret_12m_pct": 68.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "CSCO",
+   "ret_12m_pct": 68.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "NUE",
+   "ret_12m_pct": 67.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "LITE",
+   "ret_12m_pct": 66.2,
+   "seasoned": false
+  },
+  {
+   "ticker": "TXN",
+   "ret_12m_pct": 65.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "VTRS",
+   "ret_12m_pct": 62.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "RVTY",
+   "ret_12m_pct": 61.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "LNG",
+   "ret_12m_pct": 61.4,
+   "seasoned": false
+  },
+  {
+   "ticker": "CNC",
+   "ret_12m_pct": 61.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "GNRC",
+   "ret_12m_pct": 60.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "INTC",
+   "ret_12m_pct": 59.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "DGX",
+   "ret_12m_pct": 54.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "MPWR",
+   "ret_12m_pct": 53.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "PWR",
+   "ret_12m_pct": 52.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "KEYS",
+   "ret_12m_pct": 52.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "CPAY",
+   "ret_12m_pct": 50.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "LH",
+   "ret_12m_pct": 50.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "MSI",
+   "ret_12m_pct": 49.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "COP",
+   "ret_12m_pct": 46.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "AMGN",
+   "ret_12m_pct": 43.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "IRM",
+   "ret_12m_pct": 42.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "DVA",
+   "ret_12m_pct": 42.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "EOG",
+   "ret_12m_pct": 40.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "WELL",
+   "ret_12m_pct": 40.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "CF",
+   "ret_12m_pct": 40.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "CASY",
+   "ret_12m_pct": 39.8,
+   "seasoned": false
+  },
+  {
+   "ticker": "EQIX",
+   "ret_12m_pct": 39.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "HPQ",
+   "ret_12m_pct": 39.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "BAX",
+   "ret_12m_pct": 39.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "GWW",
+   "ret_12m_pct": 39.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "CVX",
+   "ret_12m_pct": 38.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "GRMN",
+   "ret_12m_pct": 38.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "URI",
+   "ret_12m_pct": 38.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "DDOG",
+   "ret_12m_pct": 38.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "VRSN",
+   "ret_12m_pct": 37.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "DE",
+   "ret_12m_pct": 36.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "WST",
+   "ret_12m_pct": 36.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "COHR",
+   "ret_12m_pct": 36.4,
+   "seasoned": false
+  },
+  {
+   "ticker": "LYV",
+   "ret_12m_pct": 35.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "SWK",
+   "ret_12m_pct": 35.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ABNB",
+   "ret_12m_pct": 34.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "CSX",
+   "ret_12m_pct": 34.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "NDSN",
+   "ret_12m_pct": 34.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "CAH",
+   "ret_12m_pct": 34.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "KO",
+   "ret_12m_pct": 33.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "CDW",
+   "ret_12m_pct": 33.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "FLEX",
+   "ret_12m_pct": 33.8,
+   "seasoned": false
+  },
+  {
+   "ticker": "XOM",
+   "ret_12m_pct": 33.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "BBY",
+   "ret_12m_pct": 32.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "REGN",
+   "ret_12m_pct": 32.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "A",
+   "ret_12m_pct": 32.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "EXPD",
+   "ret_12m_pct": 32.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "HAS",
+   "ret_12m_pct": 32.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "WAB",
+   "ret_12m_pct": 31.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "AKAM",
+   "ret_12m_pct": 31.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ZBRA",
+   "ret_12m_pct": 31.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "MCK",
+   "ret_12m_pct": 31.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "Q",
+   "ret_12m_pct": 31.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "MRK",
+   "ret_12m_pct": 31.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "ADI",
+   "ret_12m_pct": 31.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "TRV",
+   "ret_12m_pct": 31.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "DOC",
+   "ret_12m_pct": 31.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "HST",
+   "ret_12m_pct": 30.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "MO",
+   "ret_12m_pct": 30.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "SJM",
+   "ret_12m_pct": 30.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "DRI",
+   "ret_12m_pct": 30.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "OXY",
+   "ret_12m_pct": 29.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "GILD",
+   "ret_12m_pct": 29.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "CHD",
+   "ret_12m_pct": 29.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "BEN",
+   "ret_12m_pct": 29.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "TDY",
+   "ret_12m_pct": 29.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "JBL",
+   "ret_12m_pct": 28.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "LMT",
+   "ret_12m_pct": 28.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "IEX",
+   "ret_12m_pct": 27.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "VZ",
+   "ret_12m_pct": 27.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "ABBV",
+   "ret_12m_pct": 27.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "MAR",
+   "ret_12m_pct": 27.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "OKE",
+   "ret_12m_pct": 26.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "AIZ",
+   "ret_12m_pct": 25.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "WAT",
+   "ret_12m_pct": 25.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "AAPL",
+   "ret_12m_pct": 25.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "SBUX",
+   "ret_12m_pct": 25.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "PSA",
+   "ret_12m_pct": 25.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "STLD",
+   "ret_12m_pct": 25.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "FIX",
+   "ret_12m_pct": 25.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "FAST",
+   "ret_12m_pct": 24.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "V",
+   "ret_12m_pct": 24.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "IBKR",
+   "ret_12m_pct": 24.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ALL",
+   "ret_12m_pct": 24.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "JNJ",
+   "ret_12m_pct": 24.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ON",
+   "ret_12m_pct": 24.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "TMO",
+   "ret_12m_pct": 24.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "LLY",
+   "ret_12m_pct": 24.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "DLTR",
+   "ret_12m_pct": 23.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "TWLO",
+   "ret_12m_pct": 23.6,
+   "seasoned": false
+  },
+  {
+   "ticker": "KIM",
+   "ret_12m_pct": 23.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "WMB",
+   "ret_12m_pct": 23.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "UNP",
+   "ret_12m_pct": 23.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "GEV",
+   "ret_12m_pct": 23.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "KMI",
+   "ret_12m_pct": 23.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "DD",
+   "ret_12m_pct": 22.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "EW",
+   "ret_12m_pct": 22.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "BALL",
+   "ret_12m_pct": 22.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "COST",
+   "ret_12m_pct": 22.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "PG",
+   "ret_12m_pct": 22.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "GLW",
+   "ret_12m_pct": 22.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "EXR",
+   "ret_12m_pct": 21.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "ADP",
+   "ret_12m_pct": 21.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "SLB",
+   "ret_12m_pct": 21.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "VEEV",
+   "ret_12m_pct": 21.4,
+   "seasoned": false
+  },
+  {
+   "ticker": "EMR",
+   "ret_12m_pct": 21.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "SWKS",
+   "ret_12m_pct": 21.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "IQV",
+   "ret_12m_pct": 21.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "HLT",
+   "ret_12m_pct": 20.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "STT",
+   "ret_12m_pct": 20.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "DXCM",
+   "ret_12m_pct": 20.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "MAS",
+   "ret_12m_pct": 20.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "APD",
+   "ret_12m_pct": 19.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "CL",
+   "ret_12m_pct": 19.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "NXPI",
+   "ret_12m_pct": 19.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "DIS",
+   "ret_12m_pct": 19.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "KDP",
+   "ret_12m_pct": 18.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "LIN",
+   "ret_12m_pct": 18.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "DAL",
+   "ret_12m_pct": 18.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "HON",
+   "ret_12m_pct": 18.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "ZBH",
+   "ret_12m_pct": 18.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "SPG",
+   "ret_12m_pct": 18.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "IFF",
+   "ret_12m_pct": 18.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "HWM",
+   "ret_12m_pct": 18.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "MTD",
+   "ret_12m_pct": 18.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "CTAS",
+   "ret_12m_pct": 18.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "EG",
+   "ret_12m_pct": 18.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "DVN",
+   "ret_12m_pct": 17.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "ED",
+   "ret_12m_pct": 17.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "JCI",
+   "ret_12m_pct": 17.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "AMZN",
+   "ret_12m_pct": 17.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "GEN",
+   "ret_12m_pct": 17.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "EBAY",
+   "ret_12m_pct": 17.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "MDLZ",
+   "ret_12m_pct": 16.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "MA",
+   "ret_12m_pct": 16.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "NDAQ",
+   "ret_12m_pct": 16.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "AWK",
+   "ret_12m_pct": 16.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "FTV",
+   "ret_12m_pct": 16.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "FANG",
+   "ret_12m_pct": 16.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "AMAT",
+   "ret_12m_pct": 16.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "CME",
+   "ret_12m_pct": 16.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "VTR",
+   "ret_12m_pct": 16.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "MMM",
+   "ret_12m_pct": 15.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "RSG",
+   "ret_12m_pct": 15.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "AME",
+   "ret_12m_pct": 15.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "EVRG",
+   "ret_12m_pct": 15.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "AMT",
+   "ret_12m_pct": 15.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "ECL",
+   "ret_12m_pct": 15.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "CB",
+   "ret_12m_pct": 15.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "D",
+   "ret_12m_pct": 14.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "AVGO",
+   "ret_12m_pct": 14.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "MNST",
+   "ret_12m_pct": 14.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "CIEN",
+   "ret_12m_pct": 14.2,
+   "seasoned": false
+  },
+  {
+   "ticker": "ETR",
+   "ret_12m_pct": 14.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "TER",
+   "ret_12m_pct": 14.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "JBHT",
+   "ret_12m_pct": 14.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "XYZ",
+   "ret_12m_pct": 13.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "UPS",
+   "ret_12m_pct": 13.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "OMC",
+   "ret_12m_pct": 13.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "VRTX",
+   "ret_12m_pct": 13.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "PM",
+   "ret_12m_pct": 13.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "VLTO",
+   "ret_12m_pct": 13.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "INCY",
+   "ret_12m_pct": 13.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "PPG",
+   "ret_12m_pct": 13.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "NSC",
+   "ret_12m_pct": 13.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "DLR",
+   "ret_12m_pct": 12.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "GE",
+   "ret_12m_pct": 12.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "MET",
+   "ret_12m_pct": 12.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "RTX",
+   "ret_12m_pct": 12.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ALLE",
+   "ret_12m_pct": 12.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "VRT",
+   "ret_12m_pct": 12.5,
+   "seasoned": false
+  },
+  {
+   "ticker": "DOW",
+   "ret_12m_pct": 12.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "HSIC",
+   "ret_12m_pct": 12.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "PNW",
+   "ret_12m_pct": 12.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "ELV",
+   "ret_12m_pct": 11.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "PTC",
+   "ret_12m_pct": 11.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "GPN",
+   "ret_12m_pct": 11.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "PKG",
+   "ret_12m_pct": 11.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "ICE",
+   "ret_12m_pct": 11.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "WMT",
+   "ret_12m_pct": 11.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "NTRS",
+   "ret_12m_pct": 11.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "WEC",
+   "ret_12m_pct": 11.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "KLAC",
+   "ret_12m_pct": 10.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "MSCI",
+   "ret_12m_pct": 10.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ITW",
+   "ret_12m_pct": 10.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "EME",
+   "ret_12m_pct": 10.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "GD",
+   "ret_12m_pct": 10.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "SOLV",
+   "ret_12m_pct": 10.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "META",
+   "ret_12m_pct": 9.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "LYB",
+   "ret_12m_pct": 9.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "KR",
+   "ret_12m_pct": 9.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "GM",
+   "ret_12m_pct": 9.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "PFG",
+   "ret_12m_pct": 9.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "AEE",
+   "ret_12m_pct": 9.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "AJG",
+   "ret_12m_pct": 9.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "DUK",
+   "ret_12m_pct": 9.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "TSN",
+   "ret_12m_pct": 9.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "AEP",
+   "ret_12m_pct": 9.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "ROST",
+   "ret_12m_pct": 8.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "ODFL",
+   "ret_12m_pct": 8.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "WM",
+   "ret_12m_pct": 8.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "HAL",
+   "ret_12m_pct": 8.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "FRT",
+   "ret_12m_pct": 8.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "SO",
+   "ret_12m_pct": 8.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "LNT",
+   "ret_12m_pct": 7.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "CINF",
+   "ret_12m_pct": 7.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "BDX",
+   "ret_12m_pct": 7.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "PH",
+   "ret_12m_pct": 7.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "J",
+   "ret_12m_pct": 7.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "HCA",
+   "ret_12m_pct": 7.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "XEL",
+   "ret_12m_pct": 7.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "YUM",
+   "ret_12m_pct": 7.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "EIX",
+   "ret_12m_pct": 7.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "ESS",
+   "ret_12m_pct": 7.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "PLTR",
+   "ret_12m_pct": 7.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "BKR",
+   "ret_12m_pct": 6.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "ADM",
+   "ret_12m_pct": 6.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "UNH",
+   "ret_12m_pct": 6.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "CNP",
+   "ret_12m_pct": 6.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "CLX",
+   "ret_12m_pct": 6.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "PFE",
+   "ret_12m_pct": 6.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "SHW",
+   "ret_12m_pct": 6.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "FERG",
+   "ret_12m_pct": 6.2,
+   "seasoned": false
+  },
+  {
+   "ticker": "IDXX",
+   "ret_12m_pct": 6.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "COR",
+   "ret_12m_pct": 6.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "RCL",
+   "ret_12m_pct": 5.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "DTE",
+   "ret_12m_pct": 5.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "SYY",
+   "ret_12m_pct": 5.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "O",
+   "ret_12m_pct": 5.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ACGL",
+   "ret_12m_pct": 5.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "REG",
+   "ret_12m_pct": 5.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "WTW",
+   "ret_12m_pct": 5.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "WRB",
+   "ret_12m_pct": 5.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "UDR",
+   "ret_12m_pct": 5.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "FDX",
+   "ret_12m_pct": 4.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "DG",
+   "ret_12m_pct": 4.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "NEE",
+   "ret_12m_pct": 4.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "IR",
+   "ret_12m_pct": 4.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "RL",
+   "ret_12m_pct": 4.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ES",
+   "ret_12m_pct": 4.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "FDS",
+   "ret_12m_pct": 4.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "AFL",
+   "ret_12m_pct": 4.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "ETN",
+   "ret_12m_pct": 4.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "BLK",
+   "ret_12m_pct": 4.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "NI",
+   "ret_12m_pct": 3.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "TKO",
+   "ret_12m_pct": 3.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "CCI",
+   "ret_12m_pct": 3.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "LRCX",
+   "ret_12m_pct": 3.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "LUV",
+   "ret_12m_pct": 3.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "IVZ",
+   "ret_12m_pct": 3.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "BMY",
+   "ret_12m_pct": 3.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "INVH",
+   "ret_12m_pct": 3.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "PLD",
+   "ret_12m_pct": 3.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "DHR",
+   "ret_12m_pct": 2.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "NEM",
+   "ret_12m_pct": 2.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "MCHP",
+   "ret_12m_pct": 2.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "FE",
+   "ret_12m_pct": 1.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "CVS",
+   "ret_12m_pct": 1.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ULTA",
+   "ret_12m_pct": 1.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "KMB",
+   "ret_12m_pct": 1.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "ROK",
+   "ret_12m_pct": 1.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "NWSA",
+   "ret_12m_pct": 1.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "TT",
+   "ret_12m_pct": 0.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "KHC",
+   "ret_12m_pct": 0.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "FOX",
+   "ret_12m_pct": 0.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "CAT",
+   "ret_12m_pct": 0.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "EXC",
+   "ret_12m_pct": 0.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "NWS",
+   "ret_12m_pct": 0.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "SW",
+   "ret_12m_pct": 0.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "CMS",
+   "ret_12m_pct": 0.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "PGR",
+   "ret_12m_pct": -0.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "NOC",
+   "ret_12m_pct": -0.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "GL",
+   "ret_12m_pct": -0.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "SNA",
+   "ret_12m_pct": -0.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "ROP",
+   "ret_12m_pct": -0.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "FCX",
+   "ret_12m_pct": -0.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "AMCR",
+   "ret_12m_pct": -0.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "RMD",
+   "ret_12m_pct": -1.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "T",
+   "ret_12m_pct": -1.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "FOXA",
+   "ret_12m_pct": -1.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "BG",
+   "ret_12m_pct": -1.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "SBAC",
+   "ret_12m_pct": -1.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ATO",
+   "ret_12m_pct": -1.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "TDG",
+   "ret_12m_pct": -1.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "STE",
+   "ret_12m_pct": -1.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "L",
+   "ret_12m_pct": -1.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "CMG",
+   "ret_12m_pct": -2.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "DOV",
+   "ret_12m_pct": -2.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "EL",
+   "ret_12m_pct": -2.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "FITB",
+   "ret_12m_pct": -2.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "VRSK",
+   "ret_12m_pct": -2.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "USB",
+   "ret_12m_pct": -2.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "PEP",
+   "ret_12m_pct": -2.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "HUBB",
+   "ret_12m_pct": -2.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "PAYX",
+   "ret_12m_pct": -2.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "VMC",
+   "ret_12m_pct": -3.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "STZ",
+   "ret_12m_pct": -3.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "PRU",
+   "ret_12m_pct": -3.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "PHM",
+   "ret_12m_pct": -3.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ORLY",
+   "ret_12m_pct": -3.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "HD",
+   "ret_12m_pct": -3.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "AMP",
+   "ret_12m_pct": -4.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "CCL",
+   "ret_12m_pct": -4.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "CI",
+   "ret_12m_pct": -4.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "AVY",
+   "ret_12m_pct": -4.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "MDT",
+   "ret_12m_pct": -4.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "GPC",
+   "ret_12m_pct": -4.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "PPL",
+   "ret_12m_pct": -4.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "PCAR",
+   "ret_12m_pct": -4.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "PNC",
+   "ret_12m_pct": -4.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "PYPL",
+   "ret_12m_pct": -5.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "GEHC",
+   "ret_12m_pct": -5.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "TPR",
+   "ret_12m_pct": -5.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "JPM",
+   "ret_12m_pct": -5.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "CARR",
+   "ret_12m_pct": -5.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "F",
+   "ret_12m_pct": -5.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "MSFT",
+   "ret_12m_pct": -5.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "UAL",
+   "ret_12m_pct": -5.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "WSM",
+   "ret_12m_pct": -5.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "SCHW",
+   "ret_12m_pct": -5.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "HSY",
+   "ret_12m_pct": -5.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "QCOM",
+   "ret_12m_pct": -6.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "TEL",
+   "ret_12m_pct": -6.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "MCO",
+   "ret_12m_pct": -6.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "MS",
+   "ret_12m_pct": -6.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "ALGN",
+   "ret_12m_pct": -6.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "C",
+   "ret_12m_pct": -6.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "PEG",
+   "ret_12m_pct": -6.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "PCG",
+   "ret_12m_pct": -6.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "CVNA",
+   "ret_12m_pct": -6.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "CFG",
+   "ret_12m_pct": -7.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "CPT",
+   "ret_12m_pct": -7.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "TPL",
+   "ret_12m_pct": -7.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "RJF",
+   "ret_12m_pct": -7.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "MTB",
+   "ret_12m_pct": -7.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "CMCSA",
+   "ret_12m_pct": -7.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "IBM",
+   "ret_12m_pct": -7.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "LHX",
+   "ret_12m_pct": -7.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "GOOGL",
+   "ret_12m_pct": -7.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "BXP",
+   "ret_12m_pct": -8.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "HIG",
+   "ret_12m_pct": -8.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "MCD",
+   "ret_12m_pct": -8.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "VST",
+   "ret_12m_pct": -8.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "BRO",
+   "ret_12m_pct": -8.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "AON",
+   "ret_12m_pct": -9.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "TXT",
+   "ret_12m_pct": -9.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "DHI",
+   "ret_12m_pct": -9.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "GS",
+   "ret_12m_pct": -9.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "GOOG",
+   "ret_12m_pct": -9.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "AOS",
+   "ret_12m_pct": -9.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "TROW",
+   "ret_12m_pct": -9.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "LOW",
+   "ret_12m_pct": -9.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "CHRW",
+   "ret_12m_pct": -10.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "HII",
+   "ret_12m_pct": -10.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "SPGI",
+   "ret_12m_pct": -10.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "TJX",
+   "ret_12m_pct": -10.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "MAA",
+   "ret_12m_pct": -10.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "SMCI",
+   "ret_12m_pct": -10.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "MGM",
+   "ret_12m_pct": -11.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "SNPS",
+   "ret_12m_pct": -11.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "SRE",
+   "ret_12m_pct": -11.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "EQT",
+   "ret_12m_pct": -11.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ERIE",
+   "ret_12m_pct": -11.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "RF",
+   "ret_12m_pct": -11.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "AIG",
+   "ret_12m_pct": -11.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "MLM",
+   "ret_12m_pct": -11.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "CDNS",
+   "ret_12m_pct": -12.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "TYL",
+   "ret_12m_pct": -12.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "CMI",
+   "ret_12m_pct": -12.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "DPZ",
+   "ret_12m_pct": -12.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "CHTR",
+   "ret_12m_pct": -12.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "BR",
+   "ret_12m_pct": -13.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "CPRT",
+   "ret_12m_pct": -13.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "UHS",
+   "ret_12m_pct": -14.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "AZO",
+   "ret_12m_pct": -14.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "KEY",
+   "ret_12m_pct": -14.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "TMUS",
+   "ret_12m_pct": -14.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "ABT",
+   "ret_12m_pct": -14.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "VICI",
+   "ret_12m_pct": -14.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "TTWO",
+   "ret_12m_pct": -15.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "JKHY",
+   "ret_12m_pct": -15.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "CBRE",
+   "ret_12m_pct": -15.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "WFC",
+   "ret_12m_pct": -15.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "TFC",
+   "ret_12m_pct": -15.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "BAC",
+   "ret_12m_pct": -16.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "SYK",
+   "ret_12m_pct": -16.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "ACN",
+   "ret_12m_pct": -17.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "WY",
+   "ret_12m_pct": -18.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "TSLA",
+   "ret_12m_pct": -18.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "GDDY",
+   "ret_12m_pct": -18.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "OTIS",
+   "ret_12m_pct": -19.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "EXPE",
+   "ret_12m_pct": -19.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "RKT",
+   "ret_12m_pct": -19.5,
+   "seasoned": false
+  },
+  {
+   "ticker": "NCLH",
+   "ret_12m_pct": -20.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "AXP",
+   "ret_12m_pct": -20.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "APO",
+   "ret_12m_pct": -22.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "CEG",
+   "ret_12m_pct": -22.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "EFX",
+   "ret_12m_pct": -22.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "ARES",
+   "ret_12m_pct": -22.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "HRL",
+   "ret_12m_pct": -23.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "EXE",
+   "ret_12m_pct": -23.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "UBER",
+   "ret_12m_pct": -24.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "WDAY",
+   "ret_12m_pct": -24.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "HBAN",
+   "ret_12m_pct": -24.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ISRG",
+   "ret_12m_pct": -24.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "DASH",
+   "ret_12m_pct": -25.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "IP",
+   "ret_12m_pct": -25.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "DECK",
+   "ret_12m_pct": -25.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "LDOS",
+   "ret_12m_pct": -25.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "FISV",
+   "ret_12m_pct": -25.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "NVDA",
+   "ret_12m_pct": -25.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "BA",
+   "ret_12m_pct": -25.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "SYF",
+   "ret_12m_pct": -25.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "BX",
+   "ret_12m_pct": -26.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "ADSK",
+   "ret_12m_pct": -27.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "AXON",
+   "ret_12m_pct": -28.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "COO",
+   "ret_12m_pct": -28.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "LII",
+   "ret_12m_pct": -28.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "KKR",
+   "ret_12m_pct": -29.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "XYL",
+   "ret_12m_pct": -29.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "CTSH",
+   "ret_12m_pct": -29.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "TRMB",
+   "ret_12m_pct": -29.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "BKNG",
+   "ret_12m_pct": -30.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "CRH",
+   "ret_12m_pct": -30.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "NFLX",
+   "ret_12m_pct": -30.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "TSCO",
+   "ret_12m_pct": -30.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "COF",
+   "ret_12m_pct": -31.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "MKC",
+   "ret_12m_pct": -31.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "NRG",
+   "ret_12m_pct": -31.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "IT",
+   "ret_12m_pct": -31.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "APP",
+   "ret_12m_pct": -31.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "ZTS",
+   "ret_12m_pct": -32.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "NVR",
+   "ret_12m_pct": -34.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "GIS",
+   "ret_12m_pct": -35.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "WYNN",
+   "ret_12m_pct": -36.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "ROL",
+   "ret_12m_pct": -36.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "HOOD",
+   "ret_12m_pct": -37.0,
+   "seasoned": true
+  },
+  {
+   "ticker": "PNR",
+   "ret_12m_pct": -37.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "LEN",
+   "ret_12m_pct": -39.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "ORCL",
+   "ret_12m_pct": -39.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "CRM",
+   "ret_12m_pct": -41.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "ADBE",
+   "ret_12m_pct": -41.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "NKE",
+   "ret_12m_pct": -42.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "APH",
+   "ret_12m_pct": -42.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "ALB",
+   "ret_12m_pct": -43.7,
+   "seasoned": true
+  },
+  {
+   "ticker": "FSLR",
+   "ret_12m_pct": -44.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "LVS",
+   "ret_12m_pct": -46.8,
+   "seasoned": true
+  },
+  {
+   "ticker": "RDDT",
+   "ret_12m_pct": -48.9,
+   "seasoned": false
+  },
+  {
+   "ticker": "NOW",
+   "ret_12m_pct": -49.4,
+   "seasoned": true
+  },
+  {
+   "ticker": "PODD",
+   "ret_12m_pct": -50.3,
+   "seasoned": true
+  },
+  {
+   "ticker": "APTV",
+   "ret_12m_pct": -51.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "BSX",
+   "ret_12m_pct": -51.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "CSGP",
+   "ret_12m_pct": -52.9,
+   "seasoned": true
+  },
+  {
+   "ticker": "LULU",
+   "ret_12m_pct": -55.1,
+   "seasoned": true
+  },
+  {
+   "ticker": "INTU",
+   "ret_12m_pct": -58.6,
+   "seasoned": true
+  },
+  {
+   "ticker": "COIN",
+   "ret_12m_pct": -59.5,
+   "seasoned": true
+  },
+  {
+   "ticker": "FIS",
+   "ret_12m_pct": -63.2,
+   "seasoned": true
+  },
+  {
+   "ticker": "FICO",
+   "ret_12m_pct": -63.8,
+   "seasoned": true
+  }
+ ],
+ "not_screened_seasoned": [
+  "BF.B",
+  "BRK.B",
+  "CBOE",
+  "SKYD"
+ ],
+ "massive_calls": {
+  "successful_bar_calls": 21,
+  "rate_limited_429": 15,
+  "total_requests": 36,
+  "grouped_calls": 0
+ }
+}
