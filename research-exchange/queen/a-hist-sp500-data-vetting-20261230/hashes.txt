@@ -1,0 +1,48 @@
+# A-hist vetting hashes. Queen, 2026-12-30 (Asia/Shanghai). Raw parquet files are NOT committed.
+
+## Johnbrick123/sp500-data releases
+repo HEAD main: 425c001236fed1ba41e3cb8a280a0b72ebf76793 (2026-12-29 14:53 Asia/Shanghai)
+release 'data' (rolling, overwritten nightly): assets updated 2026-12-29T05:40:36Z = 2026-12-29 13:40 Asia/Shanghai
+release 'snapshot-2026-12' (immutable): published 2026-12-01T05:19:39Z = 2026-12-01 13:19 Asia/Shanghai
+downloaded 2026-12-30 about 09:01 Asia/Shanghai; local sha256 equals the GitHub asset digest for every file
+URL pattern: https://github.com/Johnbrick123/sp500-data/releases/download/<release>/<file>
+
+## SHA-256 of downloaded release files and inputs
+b99e82ba903eae4014ba31ba11018fc4062306e07d6a86ba209c9911ed8d789c  raw/data/prices.parquet
+d9b348568659a29f76b2ea3fb494f3d7a30126fdfd76a971f1e5367f68e60ef3  raw/data/members.parquet
+a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b  raw/data/membership_intervals.parquet
+e571766f6f362e38d61d7c24d16e5d99db3776b7faea1b94d0c7b0e202d327a0  raw/data/renames.csv
+58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375  raw/data/recycled_tickers.csv
+ff704569655905ded8b25272aab50f477c5c89c66f6e8276b0c3a38a5fa17826  raw/data/verification_report.txt
+d078a56d7b1c36ebe5119023adc65dbce778eabf29304529607d8be417e6b395  raw/snapshot-2026-12/prices.parquet
+d36206ec1565084529e4fd49021bdde403766699ad937d33746877a149975c10  raw/snapshot-2026-12/members.parquet
+c6397dfba383aa5eee97caaf6bed2f4a84d6f94224c1988915651086fbe8dd9a  raw/snapshot-2026-12/membership_intervals.parquet
+9b61a8b72f5cf2f9b283f6ce55770335d604972e9a813a14e01641c03828fce2  raw/snapshot-2026-12/verification_report.txt
+
+## Shared pack input, raysyhuang/multi-agentic-screener research/momentum-exchange @ 51c41d7 (matches pack MANIFEST.sha256)
+aa688ffbcc799065025534529423e5e45d00f0755193730ac9909a4ac1d34863  src/membership_intervals.csv
+
+## Documents read
+e05a662819504a4b59c8fdf935d70cfb03abbcce1f0797514e02c9c0c2a33751  src/START_HERE.md
+23f3faa849a2f63a1aa715c0dfec07bc402de7a1bb419c4a09ea935b2704b0b9  src/DECISIONS.md
+6c71fb1a75040f59ff915255b36c8c26a3ea9aff3ffe8b77e73b70c20da6b8ac  src/HANDOFF_DATA_TASKS.md
+0dcd586cd5995311bd37410a478e7c16d1ff3e9482524891aab9d2226cb37c43  src/SPEC.md
+
+## Outputs and script
+9822edd2ab223f8137e2cd815f8cc2d4c38529129de5a76d6d40929284459266  REPORT.md
+f90d0063d8631e4f579972aa61ddf419429fcb1893bba4c8b970c940491b1ddc  vet_sp500_data.py
+3fd48b2177a8c4229da5004c48fa66eebf4304c6f264de6bfeac711e365e8d4b  membership_diff_by_year.csv
+837292e0d43a7bf06d528e94061f73fad23d2c43ff4f56614255e17dd2f1a1c5  membership_diff_by_month.csv
+df61cb457fac941fca76416d3685446658731a0bcf7b8be74ba17bd7dedc837f  membership_diff_names.csv
+8541deba99cceb963cd76f3530fc4885984496258c5d47d6a83a18df7365e9e3  task2_coverage_by_year.csv
+602e17884e402ffd1503afc8babc7d30d36d207249ae0e085cea34a7795a24c2  task2_uncovered_names.csv
+7d323d17c588f372ce31d7a3279cd5a79ce591c740f5109070676f1a7bd2d36e  task2_member_months.csv
+450f1f05131e3a3e2f1b28d6f0d3f37b14975fa279980c3b0dc74ba63d94024c  schema_summary.csv
+7b372b9d56178ab6338484380576de49f7e9297ef96f5e975c69a7d2c8200c9f  publish/reviews/2026-12-30-queen-on-a-hist-blindness.md
+
+## File sizes (bytes)
+237401806 raw/data/prices.parquet
+509121 raw/data/members.parquet
+236762845 raw/snapshot-2026-12/prices.parquet
+513895 raw/snapshot-2026-12/members.parquet
+96600 src/membership_intervals.csv

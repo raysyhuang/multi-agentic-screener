@@ -1,0 +1,6 @@
+file,rows,nulls_date,nulls_ticker,date_min,date_max,distinct_tickers,nulls_start,nulls_end,start_min,start_max,nulls_close,nulls_source
+data/members.parquet,1525212,0.0,0,1970-01-02,2026-12-29,1747,,,,,,
+data/membership_intervals.parquet,1806,,0,,,1747,0.0,503.0,1970-01-02,2026-12-21,,
+data/prices.parquet,12339324,0.0,0,1968-01-02,2026-12-28,1900,,,,,0.0,0.0
+snapshot-2026-12/members.parquet,1523703,0.0,0,1970-01-02,2026-12-01,1743,,,,,,
+snapshot-2026-12/membership_intervals.parquet,1802,,0,,,1743,0.0,503.0,1970-01-02,2026-11-04,,
