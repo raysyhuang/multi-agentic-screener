@@ -1,0 +1,25 @@
+{
+  "policy_id": "A-v1.0",
+  "window": [
+    "1997-01",
+    "2004-12"
+  ],
+  "months": 96,
+  "mean_active_monthly": 0.0026354225519366775,
+  "bootstrap_lb_95": -0.0160744296077709,
+  "bootstrap_ub_95": 0.019057590386578182,
+  "bootstrap": {
+    "type": "moving block",
+    "block_months": 12,
+    "draws": 10000,
+    "seed": 20261205
+  },
+  "mdd_rule_month_end": -0.6033936672246843,
+  "mdd_benchmark_month_end": -0.2844369761099623,
+  "gate1_mean_positive_and_lb_positive": false,
+  "gate2_pooled_t": "NOT_EVALUATED_NEEDS_2005_2024",
+  "gate3_drawdown": false,
+  "verdict": "UNPROVEN",
+  "unranked_eligible_count": 0,
+  "pack_manifest_sha256": "8cddbe1efbde4cf6394f4e52572e9673ba91627431be9d74e6bbed902200ec45"
+}
