@@ -1,0 +1,576 @@
+{
+ "note": "Research only. NOT the official month-end/12-31 selection; not a pick card.",
+ "as_of_close": "2026-12-23",
+ "bases": {
+  "lead_month_end_convention": {
+   "W10": "2026-02-27",
+   "W11": "2026-01-30",
+   "W12": "2025-12-31"
+  },
+  "crosscheck_exact_calendar_months": {
+   "W10": "2026-02-23",
+   "W11": "2026-01-23",
+   "W12": "2025-12-23"
+  }
+ },
+ "universe": "current S&P 500 rebuilt list 503; 477 seasoned >=365d; 473 screened",
+ "W10H2_top10_lead": [
+  {
+   "rank": 1,
+   "ticker": "MRNA",
+   "W10_ME": 370.64,
+   "W10_EX": 401.33,
+   "W11_ME": 472.09,
+   "W11_EX": 417.59,
+   "W12_ME": 754.93,
+   "W12_EX": 680.8,
+   "vs_ma50_pct": 9.0,
+   "vs_ma200_pct": 107.8,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 2,
+   "ticker": "PANW",
+   "W10_ME": 233.47,
+   "W10_EX": 244.53,
+   "W11_ME": 180.61,
+   "W11_EX": 175.61,
+   "W12_ME": 169.6,
+   "W12_EX": 163.98,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 59.1,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 3,
+   "ticker": "CRWD",
+   "W10_ME": 176.43,
+   "W10_EX": 193.52,
+   "W11_ME": 132.96,
+   "W11_EX": 127.25,
+   "W12_ME": 119.36,
+   "W12_EX": 114.74,
+   "vs_ma50_pct": 7.7,
+   "vs_ma200_pct": 34.3,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 4,
+   "ticker": "FTNT",
+   "W10_ME": 152.32,
+   "W10_EX": 163.77,
+   "W11_ME": 145.4,
+   "W11_EX": 144.26,
+   "W12_ME": 151.11,
+   "W12_EX": 147.22,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 41.2,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 5,
+   "ticker": "DELL",
+   "W10_ME": 143.63,
+   "W10_EX": 202.81,
+   "W11_ME": 215.25,
+   "W11_EX": 212.54,
+   "W12_ME": 186.6,
+   "W12_EX": 182.69,
+   "vs_ma50_pct": -3.1,
+   "vs_ma200_pct": -2.7,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 6,
+   "ticker": "AMD",
+   "W10_ME": 143.55,
+   "W10_EX": 148.03,
+   "W11_ME": 105.98,
+   "W11_EX": 87.78,
+   "W12_ME": 127.69,
+   "W12_EX": 126.91,
+   "vs_ma50_pct": 0.1,
+   "vs_ma200_pct": 6.8,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 7,
+   "ticker": "HPE",
+   "W10_ME": 132.65,
+   "W10_EX": 149.75,
+   "W11_ME": 132.11,
+   "W11_EX": 137.29,
+   "W12_ME": 107.95,
+   "W12_EX": 103.21,
+   "vs_ma50_pct": 1.4,
+   "vs_ma200_pct": 10.3,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 8,
+   "ticker": "HUM",
+   "W10_ME": 128.17,
+   "W10_EX": 139.99,
+   "W11_ME": 122.73,
+   "W11_EX": 63.14,
+   "W12_ME": 69.74,
+   "W12_EX": 69.09,
+   "vs_ma50_pct": 3.3,
+   "vs_ma200_pct": 24.6,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 9,
+   "ticker": "NTAP",
+   "W10_ME": 104.82,
+   "W10_EX": 101.76,
+   "W11_ME": 110.51,
+   "W11_EX": 108.2,
+   "W12_ME": 89.4,
+   "W12_EX": 84.66,
+   "vs_ma50_pct": 8.4,
+   "vs_ma200_pct": 23.4,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 10,
+   "ticker": "CRL",
+   "W10_ME": 97.62,
+   "W10_EX": 115.71,
+   "W11_ME": 67.58,
+   "W11_EX": 60.62,
+   "W12_ME": 76.82,
+   "W12_EX": 73.87,
+   "vs_ma50_pct": 4.2,
+   "vs_ma200_pct": 41.3,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  }
+ ],
+ "W10_top10_exact_base": [
+  {
+   "rank": 1,
+   "ticker": "MRNA",
+   "W10_ME": 370.64,
+   "W10_EX": 401.33,
+   "W11_ME": 472.09,
+   "W11_EX": 417.59,
+   "W12_ME": 754.93,
+   "W12_EX": 680.8,
+   "vs_ma50_pct": 9.0,
+   "vs_ma200_pct": 107.8,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 2,
+   "ticker": "PANW",
+   "W10_ME": 233.47,
+   "W10_EX": 244.53,
+   "W11_ME": 180.61,
+   "W11_EX": 175.61,
+   "W12_ME": 169.6,
+   "W12_EX": 163.98,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 59.1,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 3,
+   "ticker": "DELL",
+   "W10_ME": 143.63,
+   "W10_EX": 202.81,
+   "W11_ME": 215.25,
+   "W11_EX": 212.54,
+   "W12_ME": 186.6,
+   "W12_EX": 182.69,
+   "vs_ma50_pct": -3.1,
+   "vs_ma200_pct": -2.7,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 4,
+   "ticker": "CRWD",
+   "W10_ME": 176.43,
+   "W10_EX": 193.52,
+   "W11_ME": 132.96,
+   "W11_EX": 127.25,
+   "W12_ME": 119.36,
+   "W12_EX": 114.74,
+   "vs_ma50_pct": 7.7,
+   "vs_ma200_pct": 34.3,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 5,
+   "ticker": "FTNT",
+   "W10_ME": 152.32,
+   "W10_EX": 163.77,
+   "W11_ME": 145.4,
+   "W11_EX": 144.26,
+   "W12_ME": 151.11,
+   "W12_EX": 147.22,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 41.2,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 6,
+   "ticker": "HPE",
+   "W10_ME": 132.65,
+   "W10_EX": 149.75,
+   "W11_ME": 132.11,
+   "W11_EX": 137.29,
+   "W12_ME": 107.95,
+   "W12_EX": 103.21,
+   "vs_ma50_pct": 1.4,
+   "vs_ma200_pct": 10.3,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 7,
+   "ticker": "AMD",
+   "W10_ME": 143.55,
+   "W10_EX": 148.03,
+   "W11_ME": 105.98,
+   "W11_EX": 87.78,
+   "W12_ME": 127.69,
+   "W12_EX": 126.91,
+   "vs_ma50_pct": 0.1,
+   "vs_ma200_pct": 6.8,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 8,
+   "ticker": "HUM",
+   "W10_ME": 128.17,
+   "W10_EX": 139.99,
+   "W11_ME": 122.73,
+   "W11_EX": 63.14,
+   "W12_ME": 69.74,
+   "W12_EX": 69.09,
+   "vs_ma50_pct": 3.3,
+   "vs_ma200_pct": 24.6,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 9,
+   "ticker": "CRL",
+   "W10_ME": 97.62,
+   "W10_EX": 115.71,
+   "W11_ME": 67.58,
+   "W11_EX": 60.62,
+   "W12_ME": 76.82,
+   "W12_EX": 73.87,
+   "vs_ma50_pct": 4.2,
+   "vs_ma200_pct": 41.3,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 10,
+   "ticker": "NTAP",
+   "W10_ME": 104.82,
+   "W10_EX": 101.76,
+   "W11_ME": 110.51,
+   "W11_EX": 108.2,
+   "W12_ME": 89.4,
+   "W12_EX": 84.66,
+   "vs_ma50_pct": 8.4,
+   "vs_ma200_pct": 23.4,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  }
+ ],
+ "W12H4_top5_lead": [
+  {
+   "rank": 1,
+   "ticker": "MRNA",
+   "W10_ME": 370.64,
+   "W10_EX": 401.33,
+   "W11_ME": 472.09,
+   "W11_EX": 417.59,
+   "W12_ME": 754.93,
+   "W12_EX": 680.8,
+   "vs_ma50_pct": 9.0,
+   "vs_ma200_pct": 107.8,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 2,
+   "ticker": "SNDK",
+   "W10_ME": 9.94,
+   "W10_EX": 4.81,
+   "W11_ME": 21.22,
+   "W11_EX": 47.42,
+   "W12_ME": 194.26,
+   "W12_EX": 185.23,
+   "vs_ma50_pct": -24.2,
+   "vs_ma200_pct": -46.2,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 3,
+   "ticker": "DELL",
+   "W10_ME": 143.63,
+   "W10_EX": 202.81,
+   "W11_ME": 215.25,
+   "W11_EX": 212.54,
+   "W12_ME": 186.6,
+   "W12_EX": 182.69,
+   "vs_ma50_pct": -3.1,
+   "vs_ma200_pct": -2.7,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 4,
+   "ticker": "MU",
+   "W10_ME": 86.98,
+   "W10_EX": 83.16,
+   "W11_ME": 85.84,
+   "W11_EX": 92.93,
+   "W12_ME": 170.15,
+   "W12_EX": 179.09,
+   "vs_ma50_pct": -1.1,
+   "vs_ma200_pct": -4.6,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 5,
+   "ticker": "PANW",
+   "W10_ME": 233.47,
+   "W10_EX": 244.53,
+   "W11_ME": 180.61,
+   "W11_EX": 175.61,
+   "W12_ME": 169.6,
+   "W12_EX": 163.98,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 59.1,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  }
+ ],
+ "W12_top5_exact_base": [
+  {
+   "rank": 1,
+   "ticker": "MRNA",
+   "W10_ME": 370.64,
+   "W10_EX": 401.33,
+   "W11_ME": 472.09,
+   "W11_EX": 417.59,
+   "W12_ME": 754.93,
+   "W12_EX": 680.8,
+   "vs_ma50_pct": 9.0,
+   "vs_ma200_pct": 107.8,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 2,
+   "ticker": "SNDK",
+   "W10_ME": 9.94,
+   "W10_EX": 4.81,
+   "W11_ME": 21.22,
+   "W11_EX": 47.42,
+   "W12_ME": 194.26,
+   "W12_EX": 185.23,
+   "vs_ma50_pct": -24.2,
+   "vs_ma200_pct": -46.2,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 3,
+   "ticker": "DELL",
+   "W10_ME": 143.63,
+   "W10_EX": 202.81,
+   "W11_ME": 215.25,
+   "W11_EX": 212.54,
+   "W12_ME": 186.6,
+   "W12_EX": 182.69,
+   "vs_ma50_pct": -3.1,
+   "vs_ma200_pct": -2.7,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 4,
+   "ticker": "MU",
+   "W10_ME": 86.98,
+   "W10_EX": 83.16,
+   "W11_ME": 85.84,
+   "W11_EX": 92.93,
+   "W12_ME": 170.15,
+   "W12_EX": 179.09,
+   "vs_ma50_pct": -1.1,
+   "vs_ma200_pct": -4.6,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  },
+  {
+   "rank": 5,
+   "ticker": "PANW",
+   "W10_ME": 233.47,
+   "W10_EX": 244.53,
+   "W11_ME": 180.61,
+   "W11_EX": 175.61,
+   "W12_ME": 169.6,
+   "W12_EX": 163.98,
+   "vs_ma50_pct": 28.2,
+   "vs_ma200_pct": 59.1,
+   "seasoned_365d": true,
+   "verified_massive_bars": true
+  }
+ ],
+ "avg_rank_top_lead": [
+  {
+   "rank": 1,
+   "ticker": "MRNA",
+   "avg_rank": 1.0,
+   "rank_W10": 1,
+   "rank_W11": 1,
+   "rank_W12": 1
+  },
+  {
+   "rank": 2,
+   "ticker": "DELL",
+   "avg_rank": 3.333,
+   "rank_W10": 5,
+   "rank_W11": 2,
+   "rank_W12": 3
+  },
+  {
+   "rank": 3,
+   "ticker": "PANW",
+   "avg_rank": 3.333,
+   "rank_W10": 2,
+   "rank_W11": 3,
+   "rank_W12": 5
+  },
+  {
+   "rank": 4,
+   "ticker": "FTNT",
+   "avg_rank": 4.667,
+   "rank_W10": 4,
+   "rank_W11": 4,
+   "rank_W12": 6
+  },
+  {
+   "rank": 5,
+   "ticker": "CRWD",
+   "avg_rank": 6.333,
+   "rank_W10": 3,
+   "rank_W11": 5,
+   "rank_W12": 11
+  },
+  {
+   "rank": 6,
+   "ticker": "AMD",
+   "avg_rank": 7.667,
+   "rank_W10": 6,
+   "rank_W11": 10,
+   "rank_W12": 7
+  },
+  {
+   "rank": 7,
+   "ticker": "HPE",
+   "avg_rank": 8.667,
+   "rank_W10": 7,
+   "rank_W11": 6,
+   "rank_W12": 13
+  }
+ ],
+ "avg_rank_top_exact": [
+  {
+   "rank": 1,
+   "ticker": "MRNA",
+   "avg_rank": 1.0,
+   "rank_W10": 1,
+   "rank_W11": 1,
+   "rank_W12": 1
+  },
+  {
+   "rank": 2,
+   "ticker": "DELL",
+   "avg_rank": 2.667,
+   "rank_W10": 3,
+   "rank_W11": 2,
+   "rank_W12": 3
+  },
+  {
+   "rank": 3,
+   "ticker": "PANW",
+   "avg_rank": 3.333,
+   "rank_W10": 2,
+   "rank_W11": 3,
+   "rank_W12": 5
+  },
+  {
+   "rank": 4,
+   "ticker": "FTNT",
+   "avg_rank": 5.0,
+   "rank_W10": 5,
+   "rank_W11": 4,
+   "rank_W12": 6
+  },
+  {
+   "rank": 5,
+   "ticker": "CRWD",
+   "avg_rank": 6.667,
+   "rank_W10": 4,
+   "rank_W11": 6,
+   "rank_W12": 10
+  },
+  {
+   "rank": 6,
+   "ticker": "HPE",
+   "avg_rank": 8.0,
+   "rank_W10": 6,
+   "rank_W11": 5,
+   "rank_W12": 13
+  },
+  {
+   "rank": 7,
+   "ticker": "AMD",
+   "avg_rank": 8.333,
+   "rank_W10": 7,
+   "rank_W11": 11,
+   "rank_W12": 7
+  }
+ ],
+ "massive_calls": {
+  "new_bar_calls": 3,
+  "tickers": [
+   "HUM",
+   "CRL",
+   "DDOG"
+  ],
+  "rate_limited_429": 0
+ },
+ "not_screened_seasoned": [
+  "BF.B",
+  "BRK.B",
+  "CBOE",
+  "SKYD"
+ ]
+}
